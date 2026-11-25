@@ -1,0 +1,96 @@
+{
+  "step1": "Tiêu đề Paternity Leave và sapo (\"đàn ông từ lâu bị cản trở khỏi vai trò ngang bằng ở nhà, nay điều đó đang bắt đầu thay đổi\") cho biết mạch bài: hiện trạng nghỉ thai sản cho mẹ → gần như không có quy định cho cha → vì sao quan điểm đang đổi → hệ quả ngoài ý muốn của nghỉ thai sản dài → chính sách nghỉ phép chung → vì sao các ông bố không nghỉ → các biện pháp thúc đẩy. Q14–19 là Matching Headings nên phải đọc xong từng đoạn mới chốt; Q22–26 là tóm tắt về \"khuyến khích các ông bố nghỉ phép\" nên nằm dồn ở nửa sau bài (các đoạn nói về lý do ít nghỉ và các biện pháp).",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["14–19", "Matching Headings (i–viii), 6 đoạn A–F", "Không – chỉ chốt được sau khi đọc hết đoạn", "Ý chính của đoạn, không phải từ khóa lẻ"],
+    ["22–26", "Summary completion (ONE WORD ONLY)", "Có, đi đúng thứ tự bài", "easy to get / few fathers, traditional views of male and female roles, Chile, Poland, child"]
+  ],
+  "typesNote": "Hai nhóm chạy song song trên cùng một mạch bài: đọc đến đoạn nào thì vừa chốt heading của đoạn đó, vừa điền ngay chỗ trống của phần tóm tắt nếu bằng chứng nằm trong đoạn.",
+  "walk": [
+    {
+      "para": "Đoạn 1",
+      "idea": "Hai ông bố ở New York lập nhóm City Dads vì mọi nhóm hỗ trợ cha mẹ đều chỉ nhắm tới các bà mẹ; nhóm nay đã lan ra 17 thành phố.",
+      "answers": [
+        { "q": 14, "ans": "iv", "quote": "the friends set up their own group, which has spread to 17 cities in the USA", "how": "Đoạn A: sức ép đòi thay đổi đến từ chính các ông bố – một nguồn \"không ngờ tới\" vì xã hội vẫn nghĩ chỗ của họ là ngoài gia đình ↔ heading iv \"Pressure for change from an unlikely source\". Không chọn vi vì đoạn này chưa so sánh chính sách cho mẹ và cho cha." }
+      ],
+      "note": "Đoạn 4 cũng nói về \"nguồn không ngờ\" (phụ nữ đòi thay đổi) nên rất dễ muốn để dành iv cho đoạn đó. Theo đáp án chính thức, iv thuộc đoạn A."
+    },
+    {
+      "para": "Đoạn 2",
+      "idea": "Hỗ trợ pháp lý và tài chính cho các bà mẹ mới sinh đang tốt hơn bao giờ hết: 85% nước cho nghỉ ít nhất 12 tuần, gần như nước nào cũng có chế độ nghỉ có lương.",
+      "answers": [
+        { "q": 15, "ans": "viii", "quote": "85% of countries now provide at least 12 weeks' maternity leave...the picture is improving", "how": "Đoạn B toàn bộ nói về chế độ nghỉ thai sản của người mẹ và tác động/ý nghĩa của nó trên thế giới ↔ heading viii \"The implications of maternity leave\". Không chọn v (\"cooperation at a global level\") vì bài chỉ nêu số liệu của ILO chứ không kêu gọi hợp tác toàn cầu." }
+      ],
+      "note": "Câu dài \"Although only a third of countries meet the ILO's recommended minimum...the picture is improving\" có bộ khung: WHO = một phần ba số nước, DOES WHAT = đạt chuẩn tối thiểu của ILO; mệnh đề nhượng bộ \"Although...\" nhường chỗ cho mệnh đề chính rất ngắn ở cuối \"the picture is improving\" – đó mới là ý chính."
+    },
+    {
+      "para": "Đoạn 3",
+      "idea": "Ngược lại, ILO không hề có khuyến nghị nào cho người cha, chính phủ cũng ít quan tâm, và đa số vẫn xem việc nuôi con là của mẹ.",
+      "answers": [
+        { "q": 16, "ans": "vi", "quote": "Though it published detailed advice regarding female employees, the organization has drawn up no formal recommendations on fathers' rights and duties.", "how": "Đoạn C đặt cạnh nhau \"hướng dẫn chi tiết cho lao động nữ\" và \"không có khuyến nghị nào cho người cha\", kết lại bằng \"responsibility...still falls squarely on the mother\" ↔ heading vi \"The contrast in attitudes towards leave for mothers and fathers\"." }
+      ]
+    },
+    {
+      "para": "Đoạn 4",
+      "idea": "Một quan điểm khác đang hình thành vì có bằng chứng trẻ được lợi khi gần cha; phần lớn đòi hỏi thay đổi lại đến từ chính phụ nữ.",
+      "answers": [],
+      "note": "Đoạn này là bẫy của heading iv: \"an unlikely source\" nghe rất khớp với \"much of the demand...has come from women\". Nhưng theo key, đoạn A mới giữ iv, nên đoạn này đi cùng đoạn C trong phần đã chốt."
+    },
+    {
+      "para": "Đoạn 5",
+      "idea": "Nghe có vẻ nghịch lý: chế độ nghỉ thai sản tử tế làm tăng tỉ lệ nữ đi làm, nhưng nghỉ quá dài lại gây hệ quả ngoài ý muốn – kỹ năng mai một, mất cơ hội thăng tiến, khó lên quản lý cấp cao, càng nặng hơn khi đi kèm chính sách làm bán thời gian.",
+      "answers": [
+        { "q": 17, "ans": "iii", "quote": "But it turns out that long maternity breaks have unintended consequences.", "how": "Đoạn D giải thích vì sao chính sách của nhà nước (nghỉ thai sản dài, khuyến khích làm bán thời gian) không đạt được điều nó nhắm tới – phụ nữ quay lại làm việc nhưng bị giữ ở vị trí thấp ↔ heading iii \"An explanation for the limited success of government initiatives\"." }
+      ],
+      "note": "Câu về quản lý cấp cao rất dài: khung chính là \"Moving into senior management becomes particularly hard\"; sau đó hai mệnh đề \"partly because...\" nối nhau nêu hai nguyên nhân (định kiến của sếp/hội đồng tuyển dụng, và việc chức vụ cao khó kết hợp với nghỉ nhiều lần). Đọc khung trước, nguyên nhân sau."
+    },
+    {
+      "para": "Đoạn 6",
+      "idea": "Thay vì cắt bớt nghỉ thai sản, nhiều chính phủ gộp nghỉ của mẹ và cha thành một khối \"parental leave\" để hai người tự chia (Anh, nhiều nước châu Âu, Úc, New Zealand).",
+      "answers": []
+    },
+    {
+      "para": "Đoạn 7",
+      "idea": "Vấn đề là các ông bố hầu như không dùng quyền đó: khoảng 3% ở Áo, Séc, Ba Lan; Anh ước tính chỉ 2–8%.",
+      "answers": [],
+      "note": "Đây mới là chỗ nói rõ nhất về việc sáng kiến của chính phủ ít hiệu quả, nên nhiều người muốn đặt heading iii ở đoạn E. Theo key, iii thuộc đoạn D còn đoạn E nhận heading i."
+    },
+    {
+      "para": "Đoạn 8",
+      "idea": "Hai lý do khiến các ông bố ít nghỉ: tài chính (lương nữ vốn thấp hơn nên bỏ lương của mẹ dễ hơn) và áp lực văn hóa (mẹ vẫn bị coi là người chăm chính, cha bị khắc họa như trợ thủ vụng về).",
+      "answers": [
+        { "q": 18, "ans": "i", "quote": "The main reason for low take-up by fathers is financial", "how": "Đoạn E nêu những rào cản khiến đàn ông không nghỉ – tiền lương và khuôn mẫu \"đàn ông kiếm tiền\" trong môi trường làm việc ↔ key chọn heading i \"Opposition by employers to parental leave\"." },
+        { "q": 22, "ans": "financial", "quote": "The main reason for low take-up by fathers is financial", "how": "\"few fathers make use of it chiefly for ___ reasons\" ↔ \"The main reason for low take-up by fathers is financial\"; chỗ trống cần một tính từ nên lấy đúng từ financial." },
+        { "q": 23, "ans": "culture", "quote": "But pressure related to culture also weighs heavily.", "how": "\"issues connected with ___, including traditional views of male and female roles\" ↔ \"pressure related to culture\"; câu sau trong bài chính là ví dụ về khuôn mẫu giới (mẹ là người chăm, cha là buffoon). Chỉ một từ nên viết culture, không viết cultural pressure." }
+      ],
+      "note": "Key cho đoạn E là heading i, nhưng bài không hề nói giới chủ phản đối chế độ nghỉ phép (chỉ nói lương thấp và định kiến văn hóa); nếu bạn phân vân giữa i và iii thì đó là chỗ đề ra không chặt – vẫn chốt theo key."
+    },
+    {
+      "para": "Đoạn 9",
+      "idea": "Một số nước \"hích\" các ông bố: Chile, Ý, Bồ Đào Nha bắt buộc nghỉ; Thụy Điển thưởng tiền cho cặp chia phép đều hơn.",
+      "answers": [
+        { "q": 19, "ans": "vii", "quote": "In a few, including Chile, Italy and Portugal, paternity leave is compulsory...Sweden grants a bonus to parents who share leave more equally.", "how": "Đoạn F liệt kê nhiều biện pháp khác nhau (bắt buộc, ưu đãi, thưởng, hạn ngạch theo giới) để cha mẹ chia sẻ trách nhiệm ↔ heading vii \"A range of measures to encourage more equal responsibility\"." },
+        { "q": 24, "ans": "compulsory", "quote": "In a few, including Chile, Italy and Portugal, paternity leave is compulsory.", "how": "\"such as Chile, have made it ___ for men to take paternity leave\" ↔ \"paternity leave is compulsory\"; tên nước Chile là mốc định vị chắc chắn nhất." }
+      ]
+    },
+    {
+      "para": "Đoạn 10",
+      "idea": "Kết quả thực tế: cha ở Thụy Điển nay chiếm hơn một phần năm tổng thời gian nghỉ, Đức tăng từ 3% (2006) lên 32% (2013), Ba Lan chuyển sang hạn ngạch riêng theo giới.",
+      "answers": [
+        { "q": 25, "ans": "quotas", "quote": "Poland has switched to gender-specific quotas", "how": "\"mothers and fathers each have ___ of leave which are specified for them\" ↔ \"gender-specific quotas\": phần nghỉ được ấn định riêng cho từng giới. Chỉ điền một từ nên viết quotas (số nhiều như trong bài)." }
+      ]
+    },
+    {
+      "para": "Đoạn 11",
+      "idea": "Khi phép nghỉ được trả lương tốt và không bị coi là \"của mẹ\", các ông bố sẵn sàng xin nghỉ; chia sẻ việc nuôi con có lợi cho sự nghiệp của mẹ, sự phát triển của con và cả sự hài lòng của cha.",
+      "answers": [
+        { "q": 26, "ans": "development", "quote": "shared involvement by parents stands to improve women's careers, children's development", "how": "\"may also support the ___ of the child\" ↔ \"improve...children's development\"; bài viết ở dạng sở hữu children's development, câu tóm tắt đảo thành \"the development of the child\"." }
+      ]
+    }
+  ],
+  "tips": [
+    "Với Matching Headings, đừng chọn theo một từ trùng nhau: heading v (\"global level\") rất hợp với số liệu ILO ở đoạn B nhưng bài không bàn chuyện hợp tác quốc tế, còn heading iv (\"unlikely source\") trùng ý với cả đoạn A lẫn đoạn 4.",
+    "Phần tóm tắt Q22–26 chỉ cho ONE WORD ONLY: financial, culture, compulsory, quotas, development đều là từ lấy nguyên trong bài – không đổi sang cultural, quota hay developing.",
+    "Bài có rất nhiều con số (12 tuần, 85%, 185 nước, 3%, 2–8%, 32%) nhưng không câu nào hỏi số: đừng dừng lại dò số, hãy bám ý chính của đoạn."
+  ]
+}

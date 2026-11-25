@@ -1,0 +1,101 @@
+{
+  "step1": "Tiêu đề \"The Father of English Geology\" cho thấy đây là bài tiểu sử về một nhà địa chất (William Smith), nên bài sẽ đi theo mốc thời gian: tuổi thơ – học nghề đo đạc – khám phá về lớp đá và hóa thạch – các bản đồ 1799, 1801, 1815 – Geological Atlas – được công nhận 1831 – công việc cuối đời – ý nghĩa đến hôm nay. Q1–6 (TFNG) bám nửa đầu bài, Q7–13 (điền câu) bám nửa sau; cả hai nhóm đều theo thứ tự bài.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["1–6", "True / False / Not Given", "Có, nhờ số liệu và tên riêng", "demand for surveyors, 18, partnership, rocks and fossils, school, same types of rocks, order of strata, Bath Agricultural Society"],
+    ["7–13", "Sentence completion (ONE WORD ONLY)", "Có, nhờ mốc năm", "1799, 1815, Geological Atlas, 1831, 1838 Houses of Parliament, speeches, nowadays"]
+  ],
+  "typesNote": "Bài tiểu sử có mốc năm rõ ràng nên mỗi câu hỏi gần như gắn với một đoạn: đọc tới mốc nào thì chốt câu của mốc đó rồi đi tiếp.",
+  "walk": [
+    {
+      "para": "Đoạn 1",
+      "idea": "Giới thiệu William Smith (1769–1839), người được gọi là \"cha đẻ của địa chất Anh\", với bản đồ địa chất tiên phong năm 1815.",
+      "answers": []
+    },
+    {
+      "para": "Đoạn 2",
+      "idea": "Sinh ở nông thôn Oxfordshire, con bác thợ rèn; sau tiểu học ông tự học nghề đo đạc vì nghề này đang có nhiều cơ hội, rồi 18 tuổi đi làm thuê cho Edward Webb và năm 1791 tự lập công ty riêng.",
+      "answers": [
+        { "q": 1, "ans": "TRUE", "quote": "he decided to teach himself the skills of surveying, possibly because there were an increasing number of openings for that profession", "how": "\"a growing demand for surveyors\" ↔ \"an increasing number of openings for that profession\", và điều này xảy ra ngay sau \"elementary education at the village school\" → TRUE." },
+        { "q": 2, "ans": "FALSE", "quote": "At the age of 18, he was employed by Edward Webb, a surveyor in a nearby town, and subsequently, in 1791, he set up a business on his own.", "how": "Backbone: he was employed by Edward Webb (18 tuổi) + and subsequently he set up a business on his own (1791). Câu hỏi nói \"formed a partnership\" — bài nói ông được THUÊ, rồi sau mới tự mở công ty MỘT MÌNH → mâu thuẫn, FALSE. Bẫy: \"a surveyor in a nearby town\" khiến dễ tưởng là cộng sự." }
+      ]
+    },
+    {
+      "para": "Đoạn 3",
+      "idea": "Từ nhỏ Smith đã thích các vỉa đá lộ thiên và hóa thạch; khi trưởng thành, công việc khảo sát đất cho kênh đào, đá xây dựng và than giúp kiến thức địa chất của ông tăng lên nhiều.",
+      "answers": [
+        { "q": 3, "ans": "NOT GIVEN", "how": "Bài chỉ nói \"As a boy, Smith had developed an interest in the exposures of rock and the fossils\", không nói ai hay điều gì khơi gợi sở thích đó → NOT GIVEN. Bẫy: đoạn 2 có \"the village school\" nhưng chỉ gắn với hình học và vẽ, không phải đá và hóa thạch." }
+      ]
+    },
+    {
+      "para": "Đoạn 4",
+      "idea": "Đi nhiều nơi, Smith thấy các lớp đá quen thuộc ở miền nam lặp lại ở vùng khác; ông nhận ra đá trầm tích có thể nhận dạng qua hóa thạch và các lớp luôn xếp theo cùng một thứ tự – ý tưởng mà giới địa chất thời đó gần như chưa biết.",
+      "answers": [
+        { "q": 4, "ans": "TRUE", "quote": "he found the strata ... that he was familiar with in the south of England were repeated in other areas", "how": "\"the same types of rocks were visible in a number of places\" ↔ \"strata... were repeated in other areas\" và \"outcrops – the rocks emerging above ground – stretching right across the country\" (visible = emerging above ground) → TRUE." },
+        { "q": 5, "ans": "FALSE", "quote": "these rocks were always arranged in the same order", "how": "Câu hỏi nói thứ tự các lớp \"varied from locality to locality\"; bài khẳng định LUÔN cùng một thứ tự → ngược hẳn, FALSE." }
+      ],
+      "note": "Câu 4 và 5 nằm sát nhau trong cùng một đoạn và cùng nói về \"strata\": phân biệt bằng ý — câu 4 về việc lặp lại ở nhiều nơi (đúng), câu 5 về thứ tự (bài nói bất biến)."
+    },
+    {
+      "para": "Đoạn 5",
+      "idea": "Từ nguyên tắc đó, Smith lập được bảng các lớp đá kế tiếp nhau áp dụng được ở bất cứ đâu – phiên bản đầu của cột địa tầng.",
+      "answers": []
+    },
+    {
+      "para": "Đoạn 6",
+      "idea": "Năm 1799 ông vẽ bản đồ địa chất đầu tiên, hình tròn, về vùng quanh Bath và trưng bày tại Bath Agricultural Society; ông muốn xuất bản một chuyên luận về các khám phá nhưng không tìm được tài trợ; năm 1801 ra bản đồ nhỏ về England và Wales với bảy thành hệ.",
+      "answers": [
+        { "q": 6, "ans": "NOT GIVEN", "how": "Bài chỉ nói bản đồ \"was exhibited at the Bath Agricultural Society\" — trưng bày ở đó, hoàn toàn không nói ai đặt hàng → NOT GIVEN. Bẫy: tên hội xuất hiện đúng nguyên văn nên dễ vội chọn TRUE." },
+        { "q": 7, "ans": "discoveries", "quote": "Smith continued to plan the publication of a treatise describing his discoveries, but financial support proved difficult to find", "how": "\"struggled to raise money for a publication about his ___\" ↔ \"financial support proved difficult to find\" + \"a treatise describing his discoveries\"." }
+      ]
+    },
+    {
+      "para": "Đoạn 7",
+      "idea": "Mãi tới năm 1815, với sự hỗ trợ của nhà xuất bản bản đồ John Cary, bản đồ lớn đầu tiên của Smith mới ra đời, với một tựa đề rất dài.",
+      "answers": [
+        { "q": 8, "ans": "publisher", "quote": "it was not until 1815 that, with input from the enterprising map publisher John Cary, Smith's first major map actually appeared", "how": "\"produced with help from a ___\" ↔ \"with input from the... map publisher\"; chỉ một từ nên lấy \"publisher\"." }
+      ]
+    },
+    {
+      "para": "Đoạn 8",
+      "idea": "Bản đồ 1815 dựa trên nền địa hình mới của Cary, thể hiện khoảng hai mươi thành hệ; tiếp theo là \"Geological Atlas\" gồm bản đồ của 21 hạt, xuất bản 1819–1824, là nỗ lực đầu tiên lập bản đồ theo tờ một cách hệ thống.",
+      "answers": [
+        { "q": 9, "ans": "counties", "quote": "his major mapping publication 'Geological Atlas', comprising maps of 21 counties", "how": "\"maps of a number of the ___ of England and Wales\" ↔ \"maps of 21 counties\"; \"a number of\" thay cho con số 21." }
+      ]
+    },
+    {
+      "para": "Đoạn 9",
+      "idea": "Dù ý tưởng quan trọng, Smith vẫn khó được công nhận; mãi năm 1831 Hội Địa chất mới trao cho ông Huy chương Wollaston đầu tiên, và Adam Sedgwick gọi ông là \"Founder of English Geology\".",
+      "answers": [
+        { "q": 10, "ans": "recognition", "quote": "Smith continued to find recognition elusive and it was not until 1831, when the Geological Society awarded him the first Wollaston Medal", "how": "\"did not receive ___ for his work until 1831\" ↔ \"find recognition elusive\" + \"it was not until 1831\"; danh từ cần điền là recognition." }
+      ]
+    },
+    {
+      "para": "Đoạn 10",
+      "idea": "Năm 1838 ông được mời cùng Henry De la Beche và Sir Charles Barry đi khảo sát các mỏ đá chính để khuyến nghị loại đá dùng xây lại Nhà Quốc hội bị cháy năm 1835.",
+      "answers": [
+        { "q": 11, "ans": "stone", "quote": "a tour of the principal stone quarries to recommend the stone to be used in the rebuilding of the Houses of Parliament", "how": "\"advised on the most suitable ___ for rebuilding\" ↔ \"to recommend the stone to be used\"; advised = recommend." }
+      ],
+      "note": "Năm 1838 là năm nhận nhiệm vụ, 1835 là năm xảy ra hỏa hoạn — đừng lẫn hai mốc khi dò câu 11."
+    },
+    {
+      "para": "Đoạn 11",
+      "idea": "Trọng tâm công việc của Smith là phục vụ nhu cầu thực tế của người đào kênh, chủ mỏ đá, chủ mỏ than, chủ đất và nông dân; ông dự đoán được nơi có than hay đá và diễn thuyết về đóng góp của địa chất cho kinh tế quốc gia.",
+      "answers": [
+        { "q": 12, "ans": "economy", "quote": "He talked at meetings about geology and its valuable contribution to the national economy.", "how": "\"made speeches about how the country's ___ benefited from geology\" ↔ \"talked at meetings\" + \"valuable contribution to the national economy\"; country's = national." }
+      ]
+    },
+    {
+      "para": "Đoạn 12",
+      "idea": "Cách làm và cách tiếp cận bản đồ đã thay đổi nhiều, nhưng niềm tin của Smith rằng lập bản đồ địa chất có tầm quan trọng sống còn với xã hội, khoa học và công nghiệp vẫn đúng tới ngày nay.",
+      "answers": [
+        { "q": 13, "ans": "importance", "quote": "his conviction that geological mapping is of vital importance at many levels... is as true today as it was two centuries ago", "how": "\"still have the ___ that Smith believed they had\" ↔ \"conviction that geological mapping is of vital importance... is as true today\"; từ cần điền là danh từ importance." }
+      ]
+    }
+  ],
+  "tips": [
+    "Mốc năm là la bàn của bài tiểu sử: 1799, 1801, 1815, 1819–1824, 1831, 1838. Dò đúng năm là gần như chạm tới đáp án.",
+    "Hai câu NOT GIVEN (3 và 6) đều có từ khóa xuất hiện nguyên văn trong bài (village school, Bath Agricultural Society) nhưng bài không nói đến đúng khía cạnh được hỏi (ai khơi gợi, ai đặt hàng) — đây là bẫy quen thuộc.",
+    "Phần điền từ chỉ cho ONE WORD ONLY nên hãy chọn danh từ gốc trong bài (discoveries, publisher, counties, recognition, stone, economy, importance), không thêm tính từ như \"vital\" hay \"map\"."
+  ]
+}

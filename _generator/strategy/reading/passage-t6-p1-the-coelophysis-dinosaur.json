@@ -1,0 +1,82 @@
+{
+  "step1": "Tiêu đề \"The Coelophysis dinosaur\" cho thấy bài khoa học về một loài khủng long, và ngay đoạn mở đầu thường nêu quan niệm cũ rồi phát hiện mới. Dự đoán mạch bài: niềm tin cũ (ăn thịt đồng loại) → phát hiện xương trong dạ dày là của cá sấu → khai quật 1947 ở New Mexico → hai mẫu vật nổi tiếng → Nesbitt phát hiện điều lạ ở ga tàu điện ngầm → mở tủ kính kiểm tra → xem lại mẫu thứ hai → bảo tàng London phải sửa triển lãm. Q1–6 (TRUE/FALSE/NOT GIVEN) bám đoạn 1–3; Q7–13 là flow-chart nên đi đúng trình tự sự kiện từ đoạn 5 đến đoạn 8.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["1–6", "True / False / Not Given", "Có (từ khóa), nhưng phải đọc hết câu mới kết luận", "ate their own young, conclusions from fossilised bones, a long time to unearth, mostly broken up, drowned, prehistoric plants"],
+    ["7–13", "Flow-chart completion (NO MORE THAN TWO WORDS)", "Có: flow-chart kể lại chuỗi sự kiện theo đúng thứ tự bài", "subway station walls, top of the ___, reported to the ___, used ___ to take out the bone, species of ___, had not been ___, described as a ___"]
+  ],
+  "typesNote": "Hai nhóm nối tiếp nhau rất gọn: TRUE/FALSE/NOT GIVEN nằm ở nửa đầu bài, flow-chart nằm ở nửa sau, nên chỉ cần đọc một lượt và chốt dần theo đoạn.",
+  "walk": [
+    {
+      "para": "Đoạn 1",
+      "idea": "Coelophysis là loài khủng long giống chim sống ở New Mexico; người ta từng tin nó ăn thịt chính con non của mình, nhưng phân tích mới cho thấy các nhà khoa học có thể đã nhầm.",
+      "answers": [
+        { "q": 1, "ans": "TRUE", "quote": "it was thought that this species was cannibalistic, meaning that it preyed on its own offspring", "how": "\"In the past, people believed the Coelophysis ate their own young\" ↔ \"Until recently, it was thought that this species was cannibalistic... preyed on its own offspring\": in the past ↔ until recently, ate their own young ↔ preyed on its own offspring → TRUE. Việc bài nói niềm tin đó sai không làm câu này sai, vì câu chỉ nói trước đây người ta TIN như vậy." }
+      ],
+      "note": "Bẫy lớn nhất của Q1: thấy đoạn 1 kết luận \"scientists may have been mistaken\" là vội chọn FALSE. Hãy đọc kỹ câu hỏi – nó nói về niềm tin trong quá khứ, không nói niềm tin đó đúng."
+    },
+    {
+      "para": "Đoạn 2",
+      "idea": "Xương trong dạ dày một con Coelophysis trưởng thành – bằng chứng chính cho thuyết ăn thịt đồng loại – nay được chứng minh là xương một loài cá sấu; điều này nhắc ta rằng suy ra hành vi động vật từ mẩu xương hóa thạch là rất khó, nhưng khoa học thì được phép sửa sai.",
+      "answers": [
+        { "q": 2, "ans": "TRUE", "quote": "This discovery is a reminder of the difficulty of inferring animal behaviours from bits of fossilised bones", "how": "\"It can be hard to produce reliable conclusions about how animals lived based on the evidence from fossilised bones\" ↔ \"the difficulty of inferring animal behaviours from bits of fossilised bones\": hard ↔ difficulty, conclusions about how animals lived ↔ inferring animal behaviours → TRUE." }
+      ]
+    },
+    {
+      "para": "Đoạn 3",
+      "idea": "Năm 1947, các nhà khoa học của American Museum of Natural History khai quật một lớp xương chứa hơn 1.000 bộ xương Coelophysis gần như nguyên vẹn, dài tới chín feet, nhiều bộ chồng lên nhau; họ cho rằng cả đàn bị lũ quét xóa sổ rồi bị vùi trong bùn cát.",
+      "answers": [
+        { "q": 3, "ans": "NOT GIVEN", "how": "Bài cho biết năm khai quật (1947), ai khai quật và số lượng xương, nhưng tuyệt nhiên không nói việc khai quật mất bao lâu. Số 1.000 bộ xương khiến người đọc tự suy ra \"chắc phải lâu lắm\" – đúng là bẫy suy diễn → NOT GIVEN." },
+        { "q": 4, "ans": "FALSE", "quote": "The largely whole skeletons, which were up to nine feet long from tail tip to nose, were in many cases stacked on top of one another", "how": "Câu hỏi nói các bộ xương \"mostly broken up\"; bài mô tả chúng là \"largely whole\" (gần như nguyên vẹn) → mâu thuẫn trực tiếp, FALSE. Bẫy là cụm \"stacked on top of one another\" (chồng lên nhau) dễ bị hiểu nhầm thành vỡ vụn." },
+        { "q": 5, "ans": "TRUE", "quote": "Scientists suspect that a huge herd was wiped out in a flash flood", "how": "\"The herd of Coelophysis probably drowned\" ↔ \"Scientists suspect that a huge herd was wiped out in a flash flood\": probably ↔ suspect, drowned ↔ wiped out in a flash flood → TRUE. Chữ \"probably\" khớp đúng mức độ chắc chắn của \"suspect\", nên không phải NOT GIVEN." }
+      ],
+      "note": "Câu dài chứa Q4: xương sống là \"The largely whole skeletons... were in many cases stacked on top of one another\" (CÁI GÌ + Ở TÌNH TRẠNG NÀO). Mệnh đề quan hệ \"which were up to nine feet long from tail tip to nose\" chỉ chen vào để cho biết kích thước – tách nó ra thì thấy ngay \"largely whole\" là mấu chốt."
+    },
+    {
+      "para": "Đoạn 4",
+      "idea": "Trong kho xương ấy, hai mẫu vật trở nên nổi tiếng vì đều là Coelophysis trưởng thành dường như có xương con non trong dạ dày, lâu dần được coi là bằng chứng chắc chắn cho việc ăn thịt con mình.",
+      "answers": [
+        { "q": 6, "ans": "NOT GIVEN", "how": "Bài chỉ nói tới xương (bones) trong dạ dày ở đoạn 2, 4, 6 và 7, không một lần nhắc tới thực vật thời tiền sử trong dạ dày. Không có thông tin để khẳng định hay bác bỏ → NOT GIVEN." }
+      ],
+      "note": "Đoạn 4 không chứa từ khóa nào của flow-chart; chuỗi sự kiện Q7–13 bắt đầu từ đoạn 5 với chữ \"Then, in recent years\"."
+    },
+    {
+      "para": "Đoạn 5",
+      "idea": "Gần đây, Nesbitt đứng ở ga tàu điện ngầm 81st Street – nơi tường trang trí bằng bản sao các hiện vật bảo tàng – sờ vào xương trong bụng mẫu Coelophysis và không tìm thấy đầu xương đùi đặc trưng, nên báo cho người hướng dẫn rằng cần kiểm tra lại mẫu gốc.",
+      "answers": [
+        { "q": 7, "ans": "replicas", "quote": "its walls are decorated with replicas of the actual museum exhibits", "how": "\"a subway station which had ___ of dinosaurs and other exhibits... on its walls\" ↔ \"its walls are decorated with replicas of the actual museum exhibits\": chỗ trống cần danh từ số nhiều chỉ bản sao → replicas." },
+        { "q": 8, "ans": "femur", "quote": "trying to feel the distinctive head of the femur - a small knob characteristic of these particular dinosaurs' bones", "how": "\"feeling for the unusual top of the ___\" ↔ \"to feel the distinctive head of the femur\": unusual ↔ distinctive, top ↔ head. Phần sau dấu gạch ngang chỉ giải thích \"head\" là cái mấu nhỏ, không phải đáp án." },
+        { "q": 9, "ans": "supervisor", "quote": "Nesbitt told his supervisor that they should definitely re-examine the original", "how": "\"reported to the ___ of his research that the genuine bones should be inspected again\" ↔ \"told his supervisor that they should definitely re-examine the original\": reported ↔ told, inspected again ↔ re-examine, genuine ↔ original." }
+      ],
+      "note": "Đoạn này dài và nhiều danh từ gây nhiễu (station, walls, exhibits, glass, knob). Hãy bám trình tự flow-chart: cái trên tường (replicas) → cái ông sờ (femur) → người ông báo (supervisor)."
+    },
+    {
+      "para": "Đoạn 6",
+      "idea": "Người ta tháo kính tủ trưng bày vào sáng sớm, dùng dụng cụ chuyên dụng lấy chiếc xương quan trọng ra khỏi mẫu vật 210 triệu năm tuổi, và kết luận rõ ràng: bữa ăn cuối của con khủng long đó không phải Coelophysis con, cũng không phải khủng long, mà nhiều khả năng là một loài cá sấu chưa xác định.",
+      "answers": [
+        { "q": 10, "ans": "specialised tools", "quote": "Employing specialised tools, the researchers removed the key bone", "how": "\"Researchers used ___ to take out the bone\" ↔ \"Employing specialised tools, the researchers removed the key bone\": used ↔ employing, take out ↔ removed. Đề cho phép hai từ nên giữ cả \"specialised tools\"." },
+        { "q": 11, "ans": "crocodile", "quote": "but was most likely a kind of crocodile, although the precise species remains unknown", "how": "\"probably came from a species of ___ rather than from a dinosaur\" ↔ \"was not any kind of dinosaur - but was most likely a kind of crocodile\": probably ↔ most likely. Mệnh đề nhượng bộ \"although the precise species remains unknown\" là lý do câu hỏi dùng \"a species of\" chứ không nêu tên loài." }
+      ]
+    },
+    {
+      "para": "Đoạn 7",
+      "idea": "Mẫu thứ hai thì xương con non đúng là của Coelophysis, nhưng một chiếc quá to để nuốt trọn và hướng nằm của chúng cho thấy con non bị đè bẹp dưới con lớn chứ chưa bao giờ nằm trong dạ dày; nhóm nghiên cứu kết luận không có bằng chứng ăn thịt đồng loại.",
+      "answers": [
+        { "q": 12, "ans": "swallowed", "quote": "but one bone is far too large to have been swallowed intact", "how": "\"the young Coelophysis's bones had not been ___\" ↔ \"far too large to have been swallowed intact\" và \"was never inside the larger dinosaur's gut\": xương không hề bị nuốt → swallowed." }
+      ],
+      "note": "Câu dài mang đáp án Q12 cần tách mạch: xương sống là \"other details... make it virtually certain that they are from a small dinosaur\" (CHI TIẾT + CHO THẤY GÌ); mệnh đề quan hệ \"that was crushed beneath the larger animal when disaster struck\" nêu nguyên nhân xương nằm ở đó, còn \"and was never inside the larger dinosaur's gut\" là kết luận – ghép lại mới thấy rõ \"not swallowed\"."
+    },
+    {
+      "para": "Đoạn 8",
+      "idea": "Cùng lúc đó, Natural History Museum ở London đang chạy triển lãm \"Dino Jaws\" với mô hình Coelophysis ngậm con non; nhà cổ sinh vật học Paul Barrett không thấy xấu hổ, vui vẻ bổ sung thông tin cho triển lãm và website, gọi nghiên cứu mới là một câu chuyện thuyết phục.",
+      "answers": [
+        { "q": 13, "ans": "convincing story", "quote": "'It's a convincing story,' he said of the new work, and he was happy to accept it", "how": "\"describing the new discovery as a ___\" ↔ \"'It's a convincing story,' he said of the new work\": the new discovery ↔ the new work. Lấy đúng hai từ \"convincing story\", không lấy \"not embarrassing\" vì đó là nói về cảm giác của bảo tàng, không phải cách mô tả phát hiện." }
+      ]
+    }
+  ],
+  "tips": [
+    "Khi bài mở đầu bằng \"người ta từng tin X, nhưng nay đã rõ là sai\", câu TRUE/FALSE/NOT GIVEN hỏi về niềm tin cũ (\"In the past, people believed...\") vẫn là TRUE – xem Q1.",
+    "Flow-chart là dạng dễ ăn điểm nhất vì các bước bám sát trình tự bài; hãy đọc trước toàn bộ sơ đồ để biết mình đang chờ từ loại gì (vật, người, dụng cụ, loài, tính từ + danh từ), rồi chỉ cần điền khi đọc tới.",
+    "Phân biệt NOT GIVEN với suy diễn hợp lý: Q3 (mất bao lâu để khai quật) và Q6 (thực vật trong dạ dày) đều là những điều nghe rất có lý nhưng bài không hề nói."
+  ]
+}

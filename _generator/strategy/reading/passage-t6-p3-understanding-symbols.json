@@ -1,0 +1,98 @@
+{
+  "step1": "Tiêu đề Understanding symbols và sapo (Judy Deloache kể về nghiên cứu của bà với khó khăn của trẻ khi hiểu biểu tượng) cho biết bài sẽ đi theo trình tự các thí nghiệm: thí nghiệm 1 (phòng mô hình và Snoopy) → nhận ra đó là nghiên cứu về biểu tượng → tranh ảnh và tính \"hai mặt\" → thí nghiệm với trẻ 9 tháng → thí nghiệm 3 với đồ vật thu nhỏ → ứng dụng trong dạy học (khối gỗ, sách 3D). Q27–32 là MCQ theo thứ tự bài và đề còn ghi sẵn \"in the first paragraph\", \"in the fourth paragraph\"; Q33–35 gắn với từng thí nghiệm; Q36–40 là Yes/No/Not Given rải đều, cũng theo thứ tự.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["27–32", "MCQ (A–D)", "Có – theo thứ tự bài, đề chỉ rõ đoạn cho Q27, Q29", "first paragraph, first experiment, fourth paragraph, third experiment, mathematical problem, Chong"],
+    ["33–35", "Matching sentence endings (A–F)", "Một phần: tên thí nghiệm trong vế đầu", "9-month-old babies, third experiment, maths experiment"],
+    ["36–40", "Yes / No / Not Given", "Có (từ khóa), nhưng phải đọc hết đoạn mới kết luận", "unexpected, drawings and photographs, used to failing, educational practice, enjoy 3-D books"]
+  ],
+  "typesNote": "Cả ba nhóm đều chạy theo thứ tự bài, nên đọc xong mỗi thí nghiệm là chốt luôn MCQ, ending và câu Yes/No/Not Given thuộc thí nghiệm đó rồi đi tiếp.",
+  "walk": [
+    {
+      "para": "Đoạn 1",
+      "idea": "Tác giả dựng một mô hình thu nhỏ của căn phòng thật trong phòng thí nghiệm, giấu con chó nhựa Little Snoopy trong mô hình rồi bảo trẻ đi tìm Big Snoopy ở \"cùng chỗ đó\" trong phòng thật.",
+      "answers": [
+        { "q": 27, "ans": "D", "quote": "We then encouraged the child to find 'Big Snoopy,' a large version of the toy", "how": "Nhiệm vụ của trẻ là tìm đồ chơi lớn trong căn phòng thật ↔ D \"locate a toy in a life-sized room\". A sai vì trẻ không được yêu cầu tìm điểm khác nhau giữa hai phòng (chính tác giả làm mô hình giống hết); B sai vì người lớn dựng mô hình, không phải trẻ; C là bẫy đảo vai – đồ chơi nhỏ mới được giấu trong phòng nhỏ, còn trẻ thì đi tìm chứ không giấu." }
+      ],
+      "note": "\"The miniature version was as similar as possible to its larger counterpart\" là chi tiết nền, không phải nhiệm vụ của trẻ – đừng lấy nó để chọn A."
+    },
+    {
+      "para": "Đoạn 2",
+      "idea": "Trẻ ba tuổi tìm được ngay sau khi xem đồ chơi nhỏ bị giấu sau ghế mô hình, còn trẻ hai tuổi rưỡi thất bại hoàn toàn dù vẫn nhớ chỗ giấu trong mô hình.",
+      "answers": [
+        { "q": 28, "ans": "B", "quote": "After they observed the small toy being placed behind the miniature couch, they ran into the room and found the large toy behind the real couch.", "how": "Trẻ ba tuổi nối được phòng mô hình với phòng thật trong đầu ↔ B \"could mentally relate the two rooms\". A sai vì nhóm hai tuổi rưỡi \"failed abysmally\"; D là bẫy lớn nhất – bài nói rõ nhóm nhỏ \"remembered where the tiny toy was hidden\", tức trí nhớ không phải vấn đề; C ngược với kết quả." }
+      ]
+    },
+    {
+      "para": "Đoạn 3",
+      "idea": "Thất bại đó cho thấy trẻ chưa nắm được quan hệ giữa mô hình và phòng thật, nên nghiên cứu về trí nhớ hóa ra lại là nghiên cứu về khả năng hiểu biểu tượng.",
+      "answers": [
+        { "q": 36, "ans": "YES", "quote": "I realised my memory study was instead a study of symbolic understanding", "how": "\"revealed unexpected information\" ↔ ngay đoạn 1 tác giả gọi đây là \"an unexpected but fruitful turn\", và ở đây bà thừa nhận nghiên cứu hóa ra lại nói về chuyện khác hẳn. Người viết tự khẳng định nên là YES." }
+      ]
+    },
+    {
+      "para": "Đoạn 4",
+      "idea": "Biểu tượng đầu tiên trẻ phải làm quen là tranh ảnh; người lớn thấy đơn giản nhưng trẻ sơ sinh thấy khó hiểu vì mọi vật biểu tượng đều có tính hai mặt: vừa là vật thật, vừa đại diện cho thứ khác.",
+      "answers": [
+        { "q": 29, "ans": "A", "quote": "The problem stems from the duality inherent in all symbolic objects: they are real in themselves and also representations of something else", "how": "\"serve a double purpose\" ↔ \"duality...real in themselves and also representations of something else\", và bài nói \"infants do not appreciate this duality\" ↔ \"are unable to understand\". B ngược (người lớn mới thấy tranh đơn giản); C ngược hẳn vì có chuyện trẻ cố nhặt đồ chơi trong tranh; D (lời khuyên cho người lớn) hoàn toàn không có trong đoạn." }
+      ]
+    },
+    {
+      "para": "Đoạn 5",
+      "idea": "Cho trẻ 9 tháng xem sách ảnh màu rất thật thì em nào cũng đưa tay sờ, cào lên hình; nhầm lẫn là ở mặt khái niệm chứ không phải thị giác, còn với hình vẽ đen trắng ít giống vật thật thì trẻ hầu như không sờ; đến 18 tháng trẻ chỉ trỏ và gọi tên.",
+      "answers": [
+        { "q": 33, "ans": "E", "quote": "We began testing infants' understanding of pictures by putting a book of highly realistic colour photographs of individual objects in front of nine-month-olds.", "how": "Vế đầu nhắc \"9-month-old babies\" nên định vị thẳng vào đây; mục đích là xem trẻ có bị tranh ảnh làm bối rối không ↔ ending E \"whether young children are puzzled by pictures\". Ending A (trẻ ba tuổi) thuộc chuyện bát bỏng ngô ở đoạn sau, không phải thí nghiệm này." },
+        { "q": 37, "ans": "NO", "quote": "when depicted objects bear little resemblance to the real thing - as in a black and white drawing - infants rarely explore them", "how": "Câu hỏi nói trẻ phản ứng giống nhau với hình vẽ và ảnh chụp; bài nói ngược: với ảnh màu thật thì \"every child...reached out to feel or scratch\", còn với hình vẽ đen trắng thì \"rarely explore them\" → mâu thuẫn, chọn NO." }
+      ],
+      "note": "Đừng vội kết luận Q37 khi mới đọc nửa đầu đoạn (chỉ nói về ảnh chụp). Câu trả lời nằm ở mệnh đề \"However, when depicted objects bear little resemblance...\" gần cuối đoạn."
+    },
+    {
+      "para": "Đoạn 6",
+      "idea": "Đến tận bốn tuổi, nhiều trẻ vẫn nghĩ lật ngược bức tranh chụp bát bỏng ngô thì bỏng ngô trong tranh sẽ đổ ra.",
+      "answers": [],
+      "note": "Đây là nơi \"sinh ra\" ending A (\"a three-year-old may still expect an image to perform a real task\") – một mồi nhử rất hợp lý cho Q33/Q34 nhưng không câu nào trong key dùng tới."
+    },
+    {
+      "para": "Đoạn 7",
+      "idea": "Thí nghiệm 3: sau khi trẻ 18–30 tháng chơi với cầu trượt, ghế và ô tô cỡ thật, nhóm nghiên cứu lén thay bằng bản thu nhỏ y hệt; phần lớn trẻ vẫn cố ngồi lên ghế, trèo vào ô tô và gần như không phản ứng khi thất bại.",
+      "answers": [
+        { "q": 30, "ans": "D", "quote": "most of the children showed little or no reaction to their failed attempts", "how": "\"little or no reaction\" ↔ D \"behaved the same whether they were successful or not\". C ngược hẳn (không hề bực bội); A sai vì hành vi của trẻ lại rất dễ đoán – đều cố làm như với đồ cỡ thật; B bịa thêm chuyện trẻ chỉ thoải mái với việc quen thuộc." },
+        { "q": 34, "ans": "F", "quote": "Most children attempted to perform the same actions with the miniature items that they had with the larger ones", "how": "\"The third experiment revealed\" ↔ kết quả là trẻ tưởng đồ thu nhỏ dùng được y như đồ cỡ thật ↔ ending F. Lưu ý F nói về đồ vật thu nhỏ, còn A nói về hình ảnh – hai chuyện khác nhau." },
+        { "q": 38, "ans": "YES", "quote": "toddlers' daily lives are full of unsuccessful attempts to do one thing or another", "how": "\"are used to failing in many of the tasks they try\" ↔ \"daily lives are full of unsuccessful attempts\"; đây đúng là cách người viết giải thích (\"We think this probably reflects the fact that...\") nên chọn YES dù câu có từ \"probably\"." }
+      ]
+    },
+    {
+      "para": "Đoạn 8",
+      "idea": "Sự nhầm lẫn này có hệ quả cho việc dạy học: giáo viên khắp nơi dùng khối gỗ để biểu thị số lượng, nhưng nếu trẻ chưa hiểu quan hệ vật – thứ nó đại diện thì cách đó có thể phản tác dụng; nhóm đã dạy trẻ 6–7 tuổi một bài trừ khó bằng khối gỗ.",
+      "answers": [
+        { "q": 35, "ans": "D", "quote": "we taught six- and seven-year-olds a difficult subtraction problem using blocks", "how": "Thí nghiệm toán đặt ra để xem dùng vật biểu tượng (khối gỗ) làm công cụ dạy có hiệu quả không ↔ ending D \"the effectiveness of symbolic objects as teaching tools\". Không phải C (tuổi vào lớp) hay B (học bảng chữ cái – đó là thí nghiệm sách)." },
+        { "q": 39, "ans": "NO", "quote": "This confusion has implications for educational practice.", "how": "Câu hỏi nói sự nhầm lẫn \"has little significance for educational practice\"; bài khẳng định ngược lại là nó có hệ quả, thậm chí có thể \"counterproductive\" → NO." }
+      ]
+    },
+    {
+      "para": "Đoạn 9",
+      "idea": "Nhóm đối chứng học cùng khái niệm bằng bút và giấy: hai nhóm đều học được như nhau nhưng nhóm dùng khối gỗ mất thời gian gấp ba lần.",
+      "answers": [
+        { "q": 31, "ans": "C", "quote": "the group using blocks took three times as long to do so", "how": "Cùng kết quả nhưng lâu gấp ba ↔ C \"Using blocks can make it harder for children to learn new concepts\". B ngược (nhóm bút giấy học tốt, lại còn nhanh hơn); D là lời khuyên trái với phát hiện; A không phải điều thí nghiệm muốn chứng minh." }
+      ]
+    },
+    {
+      "para": "Đoạn 10",
+      "idea": "Thí nghiệm với sách: nhóm của Chong dạy chữ cái cho trẻ 30 tháng bằng sách chữ cái 2-D kiểu cũ và bằng sách 3-D có nắp gập; trẻ dùng sách truyền thống nhận ra được nhiều chữ cái hơn.",
+      "answers": []
+    },
+    {
+      "para": "Đoạn 11",
+      "idea": "Lý do có lẽ là trẻ tập trung dễ hơn với sách 2-D phẳng, còn sách 3-D làm trẻ phân tâm vì các hoạt động; với sách giáo dục cho trẻ nhỏ thì \"ít lại có khi là nhiều hơn\".",
+      "answers": [
+        { "q": 32, "ans": "C", "quote": "Less may be more when it comes to educational books for young children.", "how": "Kết luận của Deloache là sách càng đơn giản càng dạy hiệu quả ↔ C \"Simpler books may be better learning tools\". A ngược hẳn; B bịa thêm yêu cầu \"hình ảnh thực tế\" cho sách 2-D; D ngược vì sách 3-D làm trẻ phân tâm." },
+        { "q": 40, "ans": "NOT GIVEN", "how": "Bài chỉ so sánh số chữ cái trẻ nhớ được và nói sách 3-D gây phân tâm, hoàn toàn không nói trẻ thích loại sách nào hơn. Bẫy là chữ \"encourage children to interact directly with the book\" ở đoạn 10 – khuyến khích tương tác không có nghĩa là trẻ thấy thích hơn." }
+      ]
+    }
+  ],
+  "tips": [
+    "Nhiều phương án sai là chuyện có thật trong bài nhưng đặt nhầm chỗ: trí nhớ (Q28 D), hình ảnh thay vì đồ vật (Q34 A), trẻ ba tuổi và bát bỏng ngô. Luôn hỏi \"chi tiết này thuộc thí nghiệm nào?\".",
+    "Với Yes/No/Not Given, bám vào điều người viết khẳng định: Q38 vẫn là YES dù bài dùng \"We think this probably reflects...\", còn Q40 là NOT GIVEN vì sở thích của trẻ chưa bao giờ được nhắc tới.",
+    "Bài có bốn thí nghiệm nối nhau (phòng mô hình, sách ảnh, đồ thu nhỏ, khối gỗ/sách chữ cái); ghi nhanh ra lề tên từng thí nghiệm khi đọc để nối Q33–35 không bị lẫn."
+  ]
+}

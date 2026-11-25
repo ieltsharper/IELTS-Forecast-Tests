@@ -1,0 +1,81 @@
+{
+  "step1": "Tiêu đề The peopling of Patagonia và sapo cho biết bài bàn về việc con người di cư tới cực nam Nam Mỹ. Đoán mạch bài: vì sao Patagonia quan trọng → tranh luận về mốc thời gian (20.000 hay 8.000 năm) → hai mô hình 'late' và 'early' → bằng chứng Monte Verde → băng hà rút và các hang đá → lần lượt từng di chỉ (Chinchihuapi, Los Toldos, El Ceibo, Arroyo Feo, Las Buitreras, Cueva Fell) → kết luận 11.000 năm. Q27–31 (MCQ) hỏi theo từng đoạn mở đầu nên đi đúng thứ tự đoạn 1–4; Q32–35 (YES/NO/NOT GIVEN) dồn ở đoạn 5; Q36–40 (summary với bank từ) nằm ở đoạn 6–7 theo đúng thứ tự các di chỉ.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["27–31", "Multiple choice (A–D)", "Có: đề ghi rõ 'first paragraph', 'second paragraph', 'late model', 'early model', Monte Verde", "first paragraph, second paragraph, ‘late’ model, ‘early’ model, Monte Verde"],
+    ["32–35", "Yes / No / Not Given", "Có (từ khóa), nhưng phải đọc kỹ ý người viết", "conditions unique, high country hunted, rock shelters Argentina and Chile, moved from place to place"],
+    ["36–40", "Summary completion với bank từ A–J", "Có, theo thứ tự các di chỉ", "Chinchihuapi Creek, Los Toldos, El Ceibo, Arroyo Feo, Las Buitreras, Cueva Fell"]
+  ],
+  "typesNote": "Cả ba dạng đều chạy xuôi theo bài nên đọc một lượt là chốt được hết: MCQ ở đoạn 1–4, YNNG ở đoạn 5, summary ở đoạn 6–7.",
+  "walk": [
+    {
+      "para": "Đoạn 1",
+      "idea": "Việc con người định cư ở cực nam châu Mỹ hấp dẫn giới tiền sử học vì đây là vùng lục địa lớn cuối cùng loài người đặt chân tới, và mốc đó là cơ sở cho mọi tính toán về tốc độ lan tỏa của con người khắp hai châu Mỹ.",
+      "answers": [
+        { "q": 27, "ans": "C", "quote": "it gives a baseline that all calculations regarding the rate of dispersion of humans throughout both continents must take into account", "how": "\"impacts on research into the wider region\" ↔ mốc Patagonia là \"baseline\" cho mọi tính toán về cả hai châu lục. A sai: đoạn 1 không nói nó sớm hơn người ta tưởng. B sai: bài nói các nhà tiền sử luôn bị cuốn hút, tức không hề bỏ qua. D sai: không có gì về tác động môi trường." }
+      ]
+    },
+    {
+      "para": "Đoạn 2",
+      "idea": "Lâu nay người ta hình dung con người tiến dần từ cực bắc xuống Patagonia, nhưng bất đồng lớn nằm ở khoảng thời gian: có người nhận 20.000 năm, người khác chỉ 8.000 năm, và tranh luận vẫn còn.",
+      "answers": [
+        { "q": 28, "ans": "C", "quote": "fundamental disagreements developed concerning the length of time involved", "how": "\"to summarise a scholarly debate\" ↔ người viết chỉ thuật lại hai phía (20.000 vs 8.000 năm) và nói \"the debate is still with us today\". A sai: không phản bác nghiên cứu nào. B sai: không đề xuất hướng nghiên cứu mới. D sai: không bàn nguyên nhân di cư." }
+      ]
+    },
+    {
+      "para": "Đoạn 3",
+      "idea": "Mô hình 'muộn' (8.000 năm) buộc phải giả định một làn sóng di cư duy nhất tiến liên tục, điều khó chấp nhận; nhiều học giả nay ủng hộ mô hình 'sớm' với kiểu di cư ít trật tự hơn, hợp thực tế hơn vì người di cư phải thích nghi dần với các môi trường khác nhau.",
+      "answers": [
+        { "q": 29, "ans": "A", "quote": "This has always been difficult to take seriously and many scholars now support the idea of an ‘early’ model", "how": "\"compare it with another theory of migration\" ↔ mô hình 'late' được nêu ra để đặt cạnh và so với mô hình 'early'. B sai: không đánh giá sự 'thành công' của cuộc di cư. C sai: phê phán là nhắm vào giả thuyết, không phải tốc độ nghiên cứu. D sai: không so sánh các khu vực khác trên thế giới." },
+        { "q": 30, "ans": "D", "quote": "this is surely the most realistic scenario as migrants slowly adapted to the diverse natural habitats they would have met while travelling through the continent", "how": "\"more consistent with the physical conditions of the land\" ↔ hợp lý nhất vì người di cư phải thích nghi dần với các môi trường tự nhiên đa dạng. A sai: mô hình 'early' hàm ý di cư chậm, không nhanh. B sai: 'less ordered' là điểm mạnh theo người viết, không phải lý do để bác bỏ – đây là bẫy đảo chiều. C sai: bài không nói Nam Mỹ dễ sống hơn vào thời sớm hơn." }
+      ],
+      "note": "Câu dài mang đáp án Q30: khung là 'this is surely the most realistic scenario' (người viết nêu đánh giá), rồi mệnh đề nguyên nhân 'as migrants slowly adapted to the diverse natural habitats' giải thích vì sao, và 'they would have met while travelling' chỉ bổ nghĩa cho habitats."
+    },
+    {
+      "para": "Đoạn 4",
+      "idea": "Phe ủng hộ mốc sớm vướng chỗ thiếu bằng chứng chắc chắn cho di chỉ cổ hơn 14.000 năm, nhưng Monte Verde ở trung tâm Nam Mỹ đã được định tuổi chắc chắn khoảng 12.500 năm, làm lung lay mô hình 'muộn'; việc thiếu bằng chứng xa hơn về phía nam có thể do các dòng băng hà khổng lồ cản đường.",
+      "answers": [
+        { "q": 31, "ans": "B", "quote": "evidence for human occupation of the centre of South America is now securely dated to around 12,500 years ago at the Monte Verde site, which casts doubt on the ‘late model’", "how": "\"provides supporting evidence for relatively early settlement\" ↔ niên đại 12.500 năm được định chắc chắn và làm lung lay mô hình 'muộn'. A sai: không nói di chỉ trẻ hơn ước tính cũ. C sai: chính Los Toldos (đoạn 6) mới bị nghi ngờ, không phải Monte Verde – bẫy tráo di chỉ. D sai: dòng băng hà là trở ngại cho người đi bộ, không phải thứ làm lộ di chỉ." }
+      ]
+    },
+    {
+      "para": "Đoạn 5",
+      "idea": "Khi băng hà Patagonia rút khoảng 14.000 năm trước, con người mới tiến vào vùng đất nguyên sơ giống châu Âu hậu băng hà; bằng chứng định cư trên vùng cao trơ trụi khá ít ỏi, chủ yếu từ các hang đá ở Argentina và Chile, xác nhận người có mặt khoảng 11.000 năm trước; một số di chỉ tưởng cổ hơn nay bị xem xét lại vì xương có thể do lũ lụt hay thú săn mang vào hang.",
+      "answers": [
+        { "q": 32, "ans": "NOT GIVEN", "how": "Câu hỏi nói điều kiện mà những người di cư đầu tiên gặp là \"unique\". Theo key là NOT GIVEN." },
+        { "q": 33, "ans": "NOT GIVEN", "how": "Bài chỉ nói việc định cư ở vùng cao trơ trụi hẳn rất bấp bênh và bằng chứng ít ỏi, không hề nói họ săn thú hoang để ăn → NOT GIVEN. Bẫy: đoạn 7 có nhắc \"bone remains of various animals\" ở Las Buitreras, nhưng đó là chuyện bằng chứng khảo cổ bị nghi ngờ, không phải thói quen săn bắt ở vùng cao." },
+        { "q": 34, "ans": "NO", "quote": "There is, however, reliable evidence from these sites to confirm the presence of humans by around 11,000 years ago in different habitats", "how": "Câu hỏi nói giới khảo cổ \"failed to draw conclusions\" từ bằng chứng ở hang đá Argentina và Chile; người viết khẳng định bằng chứng ở chính các di chỉ đó đủ tin cậy để xác nhận sự hiện diện của con người → mâu thuẫn, NO. Bẫy: từ \"relatively scant\" ngay trước đó khiến dễ tưởng là không kết luận được." },
+        { "q": 35, "ans": "YES", "quote": "bones or other evidence may be deposited in caves by natural agency, in other words by other forces such as floods or predators", "how": "\"can be moved from place to place in a variety of ways\" ↔ \"deposited in caves by natural agency ... floods or predators\" (nhiều cách khác nhau, do tự nhiên) → YES." }
+      ],
+      "note": "Theo mạch bài, chi tiết \"similar to that of early post-glacial Europe\" ở đầu đoạn 5 có thể khiến nhiều người chọn NO cho câu 32 (vì điều kiện không độc nhất). Đáp án sách ghi NOT GIVEN – vẫn dùng theo key, nhưng nên nhớ ý so sánh với châu Âu."
+    },
+    {
+      "para": "Đoạn 6",
+      "idea": "Bắt đầu điểm qua bằng chứng từng nơi: Chinchihuapi Creek có nền lều và đồ gỗ nằm trong lớp than bùn bảo quản gỗ rất tốt nên định tuổi được 12.500 năm; Los Toldos bị nghi ngờ vì mẫu than được lấy tản mát, thiếu hệ thống; El Ceibo có hiện vật giống Los Toldos nhưng chưa có niên đại phóng xạ nên cần phân tích thêm.",
+      "answers": [
+        { "q": 36, "ans": "D", "quote": "They were buried in layers of peat, which has the property of preserving wood remarkably well", "how": "\"Building remains and other evidence have been found in ___\" ↔ hiện vật nằm trong than bùn giữ gỗ rất tốt, tức trong tình trạng tốt → D (good condition). Bẫy: I (skilled preservation) sai vì việc bảo quản là do tự nhiên của than bùn, không phải tay nghề con người." },
+        { "q": 37, "ans": "B", "quote": "dispersed flecks of carbon used in the test process were taken unsystematically from many different places in the site", "how": "\"the ___ of the samples taken from Los Toldos\" ↔ mẫu lấy tản mát, không có hệ thống, từ nhiều chỗ khác nhau → B (random collection); unsystematically = random." }
+      ],
+      "note": "El Ceibo trong bản tóm tắt ứng với câu không có chỗ trống (\"the examination of artefacts would be beneficial\") – nó xác nhận bạn đang đúng vị trí giữa Q37 và Q38."
+    },
+    {
+      "para": "Đoạn 7",
+      "idea": "Arroyo Feo có hiện vật cùng độ sâu và cùng nguồn gốc với Los Toldos, định tuổi chắc chắn khoảng 9.000 năm; Las Buitreras có mảnh đá và xương thú nhưng vết cắt bị coi là đáng ngờ nên không nối được với con người; Cueva Fell tuy là nơi đầu tiên được nghiên cứu bài bản nhưng do lũ lụt làm biến đổi vùng lân cận, kết quả chỉ dùng được cho khu vực ngay quanh đó.",
+      "answers": [
+        { "q": 38, "ans": "C", "quote": "found at the same depth and have the same origins as those from Los Toldos", "how": "\"The remains found at the Arroyo Feo site show ___\" ↔ cùng độ sâu, cùng nguồn gốc với Los Toldos → C (similar properties). Bẫy: A (fixed date) hấp dẫn vì có \"securely dated\", nhưng chỗ trống đứng sau \"show\" và trước \"and date from around 9,000 years ago\", nên niên đại đã được nói riêng rồi." },
+        { "q": 39, "ans": "H", "quote": "there is no way of securely relating any of these remains with human occupation", "how": "\"no ___ can be made between the samples taken from Las Buitreras and human presence\" ↔ \"no way of securely relating ... with human occupation\" → H (reliable connection); securely = reliable, relating = connection." },
+        { "q": 40, "ans": "J", "quote": "the utility of this site must be restricted to its direct vicinity", "how": "\"cannot provide useful information beyond the ___\" ↔ \"utility ... restricted to its direct vicinity\" → J (immediate surroundings); direct vicinity = immediate surroundings." }
+      ]
+    },
+    {
+      "para": "Đoạn 8",
+      "idea": "Kết luận: dựa trên các di chỉ đáng tin cậy, nhiều khả năng con người đến Patagonia khoảng 11.000 năm trước.",
+      "answers": []
+    }
+  ],
+  "tips": [
+    "Bài có rất nhiều tên di chỉ và con số: khi đọc đoạn 6–7 hãy gắn ngay mỗi tên với một 'vấn đề' (than bùn giữ tốt, mẫu lấy lộn xộn, thiếu niên đại, giống Los Toldos, vết cắt đáng ngờ, chỉ dùng tại chỗ) – bản tóm tắt hỏi đúng các vấn đề đó.",
+    "Với MCQ hỏi 'what is the writer's purpose/main point', hãy nhìn chức năng của cả đoạn chứ không bắt từ khóa lẻ; các phương án sai thường lấy một chi tiết có thật nhưng không phải ý chính.",
+    "Đoạn 5 chứa cả ba câu YNNG 32–35: đọc hết đoạn rồi mới chốt, đặc biệt chú ý chữ 'however' – nó thường đảo chiều thông tin ngay trước đó."
+  ]
+}

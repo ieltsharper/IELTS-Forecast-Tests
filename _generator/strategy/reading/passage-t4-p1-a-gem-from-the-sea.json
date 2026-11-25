@@ -1,0 +1,75 @@
+{
+  "step1": "Tiêu đề A gem from the sea cho biết bài nói về ngọc trai. Đoán mạch bài: lịch sử ngọc trai với giới quyền quý → ba loại ngọc trai → khác biệt giữa tự nhiên và nuôi cấy → nước mặn/nước ngọt, cách nuôi cấy, cách phân biệt, độ bóng và kích cỡ → quy trình nhiều năm và rủi ro → ngọc giả và cách định giá → vùng Vịnh Ba Tư, Bahrain và Ấn Độ. Q1–4 (Matching Information) chỉ chốt được sau khi đọc xong từng đoạn; Q5–10 (summary với bank tên nước) và Q11–13 (TFNG) chạy xuôi theo bài, nhiều câu dồn ở đoạn D.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["1–4", "Matching information (đoạn A–G)", "Không: phải đọc xong đoạn mới gán", "ancient stories, difficulties in cultivating, factors decide value, growth mechanisms"],
+    ["5–10", "Summary completion với bank tên nước A–K", "Có, theo thứ tự bài", "gem for women, medicine and sex drug, imitation pearl industry, glitteriest, larger sized, Gulf"],
+    ["11–13", "True / False / Not Given", "Có (từ khóa)", "centre larger, same price, size Japan vs Australia"]
+  ],
+  "typesNote": "Summary Q5–10 chỉ cần tên quốc gia nên dễ bắt khi đọc xuôi; ngược lại Q1–4 phải tự hỏi sau mỗi đoạn 'đoạn này là ý nào trong bốn ý?' rồi chốt ngay.",
+  "walk": [
+    {
+      "para": "Đoạn A",
+      "idea": "Suốt lịch sử ngọc trai gắn với giới giàu có và quyền lực: phụ nữ La Mã đeo cả khi ngủ, ngọc trai từng quý hơn kim cương, ở phương Đông và Ba Tư được nghiền làm thuốc, luật 1612 của Công tước Saxony cấm quý tộc đeo, và người Mỹ bản địa dùng ngọc trai nước ngọt sông Mississippi làm trang sức.",
+      "answers": [
+        { "q": 1, "ans": "A", "quote": "Throughout history, pearls have held a unique presence within the wealthy and powerful", "how": "\"ancient stories around the pearl and customers\" ↔ cả đoạn A kể chuyện xưa và những nhóm người dùng ngọc trai (La Mã, phương Đông, hoàng gia, người Mỹ bản địa)." },
+        { "q": 5, "ans": "B", "quote": "the pearl was the favored gem of the wealthy during the Roman Empire", "how": "\"treated as gem for women in ___\" ↔ \"favored gem ... during the Roman Empire\" và \"Roman women wore pearls to bed\" → B (Ancient Rome)." },
+        { "q": 6, "ans": "J", "quote": "In the Orient and Persia Empire, pearls were ground into powders to cure anything from heart disease to epilepsy, with possible aphrodisiac uses as well", "how": "\"used as medicine and sex drug\" ↔ \"ground into powders to cure ... with possible aphrodisiac uses\" (aphrodisiac = thuốc kích dục) → J (Persia)." }
+      ],
+      "note": "Bank có cả A (America) vì đoạn A nhắc người Mỹ bản địa – nhưng đó là trang sức, không phải thuốc hay 'gem for women', nên không dùng cho Q5/Q6."
+    },
+    {
+      "para": "Đoạn B",
+      "idea": "Có ba loại ngọc trai: tự nhiên, nuôi cấy và giả; ngọc tự nhiên hình thành khi dị vật lọt vào thân mềm và được phủ lớp dịch tiết chồng lên nhau cho tới khi thành viên ngọc óng ánh.",
+      "answers": []
+    },
+    {
+      "para": "Đoạn C",
+      "idea": "Khác biệt duy nhất giữa ngọc tự nhiên và ngọc nuôi cấy là dị vật được cấy bằng phẫu thuật (hạt hoặc mảnh vỏ Mother of Pearl), nên lõi lớn hơn nhiều; miễn đủ lớp nacre thì kích thước nhân không ảnh hưởng vẻ đẹp hay độ bền.",
+      "answers": [
+        { "q": 4, "ans": "B", "quote": "The only difference between natural pearls and cultured pearls is that the irritant is a surgically implanted bead or piece of shell called Mother of Pearl", "how": "\"Different growth mechanisms that distinguish the cultured pearls from natural ones\" ↔ chính câu nêu khác biệt về cách dị vật xuất hiện (tự nhiên lọt vào ở đoạn B, cấy bằng phẫu thuật ở đoạn C)." },
+        { "q": 11, "ans": "TRUE", "quote": "The resulting core is, therefore, much larger than in a natural pearl", "how": "\"A cultured pearl's centre is often significantly larger\" ↔ \"The resulting core is ... much larger than in a natural pearl\"; centre = core, significantly = much → TRUE." }
+      ],
+      "note": "Bằng chứng cho Q4 nằm ở đoạn C (so sánh cơ chế hình thành), nhưng đáp án sách ghi B – vẫn dùng theo key."
+    },
+    {
+      "para": "Đoạn D",
+      "idea": "Đoạn dài nhất: ngọc nước mặn thường chất lượng cao hơn, ngọc nước ngọt hay méo mó và phần lớn đến từ Trung Quốc; mô tả cách cấy mô để nuôi ngọc, cách chụp x-quang phân biệt nuôi cấy với tự nhiên, ngọc Akoya của Nhật bóng nhất, còn vùng biển South Sea của Úc cho ngọc to hơn nhờ nguồn dinh dưỡng và giống trai ở đó.",
+      "answers": [
+        { "q": 8, "ans": "F", "quote": "Among cultured pearls, Akoya pearls from Japan are some of the most lustrous", "how": "\"manufactures some of the glitteriest cultured ones\" ↔ \"the most lustrous\" (glitteriest = bóng nhất) → F (Japan)." },
+        { "q": 9, "ans": "C", "quote": "The South Sea waters of Australia tend to produce the larger pearls; probably because the water along the coast line is supplied with rich nutrients from the ocean floor", "how": "\"produces the larger sized pearl due to the favorable environment along the coast line\" ↔ \"rich nutrients\" dọc bờ biển → C (Australia)." },
+        { "q": 12, "ans": "FALSE", "quote": "cultured pearls are less valuable than natural pearls, whereas imitation pearls almost have no value", "how": "Câu hỏi nói ngọc giả có giá ngang ngọc tự nhiên; bài nói ngọc giả gần như không có giá trị → mâu thuẫn, FALSE." },
+        { "q": 13, "ans": "TRUE", "quote": "The South Sea waters of Australia tend to produce the larger pearls", "how": "Câu hỏi so sánh kích cỡ ngọc Nhật với ngọc Úc; bài nói vùng biển Úc cho ngọc lớn hơn, còn Nhật chỉ được khen về độ bóng → theo key là TRUE." }
+      ],
+      "note": "Câu 13 dùng chữ \"surely\" rất mạnh và bài không so sánh trực tiếp kích cỡ Nhật – Úc, nên nhiều người sẽ chọn NOT GIVEN; đáp án sách ghi TRUE, vẫn dùng theo key. Đoạn D cũng chứa bẫy Trung Quốc (E): Trung Quốc là ngọc nước ngọt nuôi cấy, không phải ngọc giả (Q7)."
+    },
+    {
+      "para": "Đoạn E",
+      "idea": "Dù theo cách nào, quá trình cũng mất nhiều năm: trai phải trưởng thành tới 3 năm, rồi thêm 3 năm để ngọc đạt kích cỡ; dị vật có thể bị đào thải, ngọc méo, trai chết – sau chu kỳ 5–11 năm chỉ 50% trai sống sót và chỉ khoảng 5% ngọc đủ chất lượng, mỗi con trai tốn hơn 100 đô.",
+      "answers": [
+        { "q": 2, "ans": "E", "quote": "Often, the irritant may be rejected, the pearl will be terrifically misshapen, or the oyster may simply die from disease or countless other complications", "how": "\"Difficulties in cultivating process\" ↔ cả đoạn E liệt kê khó khăn: thời gian dài, tỷ lệ sống 50%, chỉ 5% đạt chất lượng, chi phí trên 100 đô mỗi con." }
+      ]
+    },
+    {
+      "para": "Đoạn F",
+      "idea": "Ngọc giả là chuyện khác hẳn: hạt thủy tinh nhúng dung dịch từ vảy cá, lớp phủ mỏng dễ tróc, cắn thử sẽ thấy trơn chứ không nhám; đảo Mallorca của Tây Ban Nha nổi tiếng về ngọc giả; còn giá trị ngọc tự nhiên được định bằng kích cỡ, hình dáng, màu, bề mặt và độ bóng.",
+      "answers": [
+        { "q": 3, "ans": "D", "quote": "The valuation factors include size, shape, color, quality of surface and luster", "how": "\"Factors can decide the value of natural pearls\" ↔ \"The valuation factors include size, shape, color, quality of surface and luster\" – câu nằm ở đoạn F." },
+        { "q": 7, "ans": "K", "quote": "The Island of Mallorca (in Spain) is known for its imitation pearl industry", "how": "\"is famous for its imitation pearl industry\" ↔ \"is known for its imitation pearl industry\" → K (Spain)." }
+      ],
+      "note": "Bằng chứng cho Q3 rõ ràng nằm ở đoạn F, nhưng đáp án sách ghi D – vẫn dùng theo key."
+    },
+    {
+      "para": "Đoạn G",
+      "idea": "Trong lịch sử ngọc trai đẹp nhất đến từ Vịnh Ba Tư, nhất là quanh Bahrain, do thợ lặn nín thở thu nhặt; ngành này chấm dứt đầu thập niên 1930 khi phát hiện dầu mỏ gây ô nhiễm và đánh bắt bừa bãi; Bahrain vẫn là trung tâm giao thương và cấm bán ngọc nuôi cấy, còn kho ngọc tự nhiên lớn nhất nay ở Ấn Độ.",
+      "answers": [
+        { "q": 10, "ans": "D", "quote": "Historically, the world’s best pearls came from the Persian Gulf, especially around what is now Bahrain", "how": "\"In the past, one country ___ in Gulf produced the world's best pearls\" ↔ \"especially around what is now Bahrain\" → D (Bahrain). Bẫy: J (Persia) chỉ là tên vùng vịnh, còn câu hỏi cần tên nước trong vịnh; Persia đã dùng cho Q6." }
+      ]
+    }
+  ],
+  "tips": [
+    "Summary Q5–10 chỉ hỏi tên quốc gia: vừa đọc vừa ghi ngay mỗi nước gắn với vai trò gì (La Mã – trang sức, Ba Tư – thuốc, Trung Quốc – ngọc nước ngọt, Tây Ban Nha – ngọc giả, Nhật – bóng nhất, Úc – to nhất, Bahrain – tốt nhất xưa kia, Ấn Độ – kho lớn nhất nay).",
+    "Đoạn D rất dài và chứa tới bốn đáp án: đừng bỏ cuộc giữa chừng, phần quan trọng (Akoya, South Sea) nằm ở cuối đoạn.",
+    "Một vài đáp án trong key của bài này lệch so với vị trí bằng chứng (Q3, Q4) và câu 13 dùng từ rất mạnh – khi luyện, cứ ghi theo key nhưng nhớ lại chỗ bằng chứng thật để không hiểu sai bài."
+  ]
+}

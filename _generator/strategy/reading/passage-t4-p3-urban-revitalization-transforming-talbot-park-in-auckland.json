@@ -1,0 +1,74 @@
+{
+  "step1": "Tiêu đề Urban Revitalization: Transforming Talbot Park in Auckland cho biết bài nói về dự án cải tạo một khu nhà ở xã hội ở Auckland. Đoán mạch bài: giới thiệu khu nhà sau cải tạo → lịch sử cộng đồng những năm 1960 → vì sao khu xuống cấp → kế hoạch cải tạo 2002 → ngân sách và bức tranh thu nhập của vùng → thiết kế cho người đa văn hóa → quản lý cư dân chặt chẽ. Q27–33 (Matching Headings) phải gán sau khi đọc xong mỗi đoạn; Q34–36 (nối tên người) locate được nhờ tên riêng ở đoạn F–G; Q37–40 (tóm tắt) nằm ở đoạn D–F theo thứ tự.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["27–33", "Matching headings (i–xi cho đoạn A–G)", "Không: chỉ chốt được sau khi đọc xong đoạn", "unexpected high standard, closer relationship, alienation, plans for makeover, financial background, various ethnic origins, supervision"],
+    ["34–36", "Matching people (A–E)", "Có: tên riêng trong bài", "James Lunday, Graham Bodman, Stuart Bracey, Michael Thompson, Dene Busby"],
+    ["37–40", "Summary completion (NO MORE THAN TWO WORDS)", "Có, theo thứ tự bài", "2002, accommodation limit, mix of architects, finance, conventional house"]
+  ],
+  "typesNote": "Matching Headings là lý do phải đọc theo kỹ thuật one-shot: đọc xong đoạn nào, tóm ý chính đoạn đó bằng một câu rồi chọn tiêu đề ngay, không quay lại.",
+  "walk": [
+    {
+      "para": "Đoạn A",
+      "idea": "Talbot Park ở Glen Innes, Auckland, từng đầy tội phạm, nay sau khoản đầu tư 48 triệu đô đã đổi khác: nhà gạch và nhà gỗ cải tạo không còn giống nhà ở xã hội, thu hút cả người muốn mua và thuê.",
+      "answers": [
+        { "q": 27, "ans": "vi", "quote": "The renovated brick and weatherboard apartments and townhouses defy the stereotype of social housing, prompting inquiries from prospective buyers and renters", "how": "Ý chính là giới thiệu một khu nhà ở xã hội có chất lượng cao ngoài mong đợi ↔ heading vi. Lời Dene Busby (\"no longer resembles typical public housing\") và Neil (\"need not convey a sense of cheapness\") đều củng cố ý này. Bẫy: heading x (make the community feel safe) chỉ dựa vào chữ \"crime\" ở câu mở đầu." }
+      ]
+    },
+    {
+      "para": "Đoạn B",
+      "idea": "Khu đất của nhà nước được xây nhà ở xã hội đầu thập niên 1960 quanh một công viên dài; ban đầu có cảm giác cộng đồng gắn bó, trẻ con chơi cùng nhau và hàng xóm tôn trọng, gọi nhau bằng Mr. và Mrs.",
+      "answers": [
+        { "q": 28, "ans": "viii", "quote": "We had respect for our neighbours and addressed them by title Mr. and Mrs. so-and-so", "how": "Cả đoạn là hồi ức về quan hệ hàng xóm thân thiết ở khu nhà thuở đầu ↔ heading viii (closer relationship among neighbors in the original site)." }
+      ]
+    },
+    {
+      "para": "Đoạn C",
+      "idea": "Không rõ vì sao Talbot Park xuống dốc; từ cuối thập niên 1970 dân cư thay đổi, người mới không hòa nhập, tâm lý \"them and us\" hình thành, nhà cửa xuống cấp, trộm vặt tăng và công viên thành bãi hoang nguy hiểm.",
+      "answers": [
+        { "q": 29, "ans": "v", "quote": "The new arrivals didn’t readily integrate with the community, a “them and us” mentality developed, and residents interacted with their neighbours less", "how": "\"the mentality of alienation developed later\" ↔ tâm lý \"them and us\" xuất hiện về sau, kéo theo xuống cấp và tội phạm ↔ heading v. Đoạn B và C ngược chiều nhau (gắn bó → xa cách), nên đừng đảo viii với v." }
+      ]
+    },
+    {
+      "para": "Đoạn D",
+      "idea": "Đến 2002 Housing New Zealand mới quyết định nâng cấp: kế hoạch tổng thể không dùng hết mật độ tối đa, cải tạo 108 căn, xây mới 111 căn, theo chiến lược mix – match – manage; chi phí luôn là bài toán, và khu căn hộ Atrium ba tầng tuy đắt hơn nhưng có chỗ ở cho người khuyết tật, nước nóng năng lượng mặt trời và thu nước mưa.",
+      "answers": [
+        { "q": 30, "ans": "iii", "quote": "The Talbot strategy can be summed up as mix, match and manage", "how": "Cả đoạn trình bày chi tiết kế hoạch cải tạo (số căn, mật độ, chiến lược, chi phí) ↔ heading iii. Bẫy: heading xi (details for the house structure) hẹp hơn – đoạn D nói về kế hoạch cả khu, không riêng kết cấu nhà." },
+        { "q": 37, "ans": "cost", "quote": "Inevitably cost comes into the equation", "how": "Chỗ trống sau \"high living ___\" cần danh từ về tiền bạc; bài nhấn mạnh chi phí là yếu tố không tránh khỏi (\"If you're going to build low-cost homes, you've got to keep them simple\") → cost." },
+        { "q": 38, "ans": "architects", "quote": "Mix up the housing with various plans from a mix of architects", "how": "\"the various plans were complemented under the designs of many ___\" ↔ \"various plans from a mix of architects\" → architects." }
+      ],
+      "note": "Lưu ý câu tóm tắt nói kế hoạch 'go much beyond the accommodation limit', trong khi bài lại viết \"didn’t take advantage of the maximum accommodation density allowable\" – bản tóm tắt diễn đạt ngược, nhưng chỗ trống 37 vẫn là cost theo key."
+    },
+    {
+      "para": "Đoạn E",
+      "idea": "Ngân sách cải tạo 1,5 triệu đô cho lối đi, cây xanh, sân chơi, ghế, sân bóng rổ nửa sân và nhà chòi; nhưng số liệu dân cư vùng Tamaki cho thấy đây là khu thu nhập thấp: 55% là nhà nhà nước, chỉ 28% sở hữu tư nhân, nhiều hộ thu nhập 5.000–15.000 đô, trái hẳn các vùng khá giả lân cận.",
+      "answers": [
+        { "q": 31, "ans": "ix", "quote": "The area has a high concentration of households with incomes in the $5000 to $15,000 range and very few with an income of over $70,000", "how": "Đoạn nêu nền tảng tài chính thấp của cư dân, hàm ý nhu cầu khác biệt cần được tính tới ↔ heading ix. Bẫy: heading i (Financial hardship of community) nghe rất giống, nhưng theo key chọn ix – ix nhấn thêm ý 'cần được cân nhắc khi thiết kế', đúng với việc đoạn đặt số liệu cạnh ngân sách dự án." },
+        { "q": 39, "ans": "budget", "quote": "The renewal project budget is $1.5 million", "how": "\"build a house within low ___\" ↔ ngân sách hạn chế của dự án; từ \"budget\" lấy nguyên từ bài." }
+      ]
+    },
+    {
+      "para": "Đoạn F",
+      "idea": "Kiến trúc sư James Lunday nói thiết kế 21 ngôi nhà lớn hướng tới người thuộc nhiều nền văn hóa: nhà đẹp có vườn riêng, thông thoáng trong – ngoài, phảng phất nhà whare và fale Thái Bình Dương; Bracey nhận xét khu vực tư nhân còn tụt hậu về thiết kế đô thị bền vững và sẽ không làm việc khó này.",
+      "answers": [
+        { "q": 32, "ans": "vii", "quote": "The private sector won’t do it, because it’s so hard.", "how": "Đoạn vừa nói thiết kế thực dụng, bảo thủ vừa phải, vừa nói việc này cần hỗ trợ và hợp tác vì tư nhân không làm nổi ↔ heading vii. Bẫy lớn: heading iv (Architecture suits families of various ethnic origins) mô tả đúng nửa đầu đoạn, nhưng key chọn vii vì phần cuối nhấn vào nhu cầu hợp tác trong tương lai." },
+        { "q": 34, "ans": "D", "quote": "“The design is for people with different culture background,” says architect James Lunday", "how": "\"Design should meet the need of mix-raced cultural background\" ↔ đúng lời James Lunday → D. Bẫy: Michael Thompson (A) cũng là kiến trúc sư nhưng nói về chi phí, không nói về văn hóa." },
+        { "q": 40, "ans": "garden", "quote": "a nice house in its own garden with a bit of space and good indoor-outdoor flow", "how": "\"a relatively conventional house in its own ___, which provides considerable space\" ↔ \"relatively conservative – a nice house in its own garden with a bit of space\"; conventional = conservative → garden." }
+      ]
+    },
+    {
+      "para": "Đoạn G",
+      "idea": "Quan trọng hơn cả kiến trúc là chuẩn kiểm soát xã hội mới mà Housing New Zealand gọi là \"intensive tenancy management\": kiểm tra thường xuyên, giúp cư dân làm quen nhau, kèm quy định ngặt (không tiệc ồn sau 22h, không chó mèo, không phơi đồ ngoài ban công, phải cắt cỏ), cùng các buổi trà sáng và tiệc nướng; Bracey giải thích sống chen chúc hơn thì phải giúp người ta sống cùng nhau.",
+      "answers": [
+        { "q": 33, "ans": "ii", "quote": "But probably more important is a new standard of social control", "how": "Đoạn nói về xu hướng tăng cường giám sát cư dân ↔ heading ii (strengthening the supervision). Bẫy: heading x (make the community feel safe) chỉ là hệ quả, không phải nội dung chính." },
+        { "q": 35, "ans": "B", "quote": "“The focus is on frequent inspections, helping tenants to get to know each other and trying to create an environment of respect for neighbours,” says Bodman", "how": "\"regulations and social control should be imperative\" ↔ lời Graham Bodman về kiểm tra thường xuyên và loạt quy định nghiêm → B." },
+        { "q": 36, "ans": "C", "quote": "you have to actually help them to live closer together because it creates tension", "how": "\"Organising more community's activities helps to strengthen the relationship\" ↔ Stuart Bracey giải thích vì sao phải chủ động giúp cư dân gắn kết (gắn với các buổi trà sáng, tiệc nướng ngay trước đó) → C. Bẫy: Bodman (B) cũng nói về việc giúp cư dân quen nhau, nhưng ý 'tổ chức hoạt động vì mật độ cao gây căng thẳng' là của Bracey." }
+      ]
+    }
+  ],
+  "tips": [
+    "Đoạn B và C là cặp đối lập (hàng xóm gắn bó xưa – tâm lý xa cách về sau); đoạn A và G cũng dễ lẫn vì cùng khen dự án, nhưng A nói về kiến trúc, G nói về quản lý con người.",
+    "Nhiều heading chỉ khác nhau ở sắc thái (i và ix; iv và vii; ii và x): hãy chọn heading bao được cả đoạn, nhất là câu cuối đoạn – thường là câu chốt ý.",
+    "Với dạng nối tên người, mỗi phát biểu gắn với một chủ đề riêng: Lunday – văn hóa và thiết kế, Thompson – chi phí, Bodman – quy định, Bracey – gắn kết cộng đồng, Busby – diện mạo nhà ở xã hội."
+  ]
+}

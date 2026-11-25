@@ -1,0 +1,82 @@
+{
+  "step1": "Tiêu đề \"Movement Underwater\" báo trước một bài khoa học mô tả cách sinh vật biển di chuyển. Đoán mạch bài: lý do phải di chuyển → đặc tính vật lý của nước → bong bóng khí giữ nổi → sinh vật phù du trôi nổi → lực cản và hình dáng thuôn → ba khả năng bơi (tốc độ, tăng tốc, đổi hướng) → cơ chế uốn lượn → vai trò các vây. Q27–31 (which paragraph) phải chờ đọc xong đoạn mới gán; Q32–35 nằm ở đoạn nói về chuyên biệt hóa; Q36–40 nằm ở đoạn về drag và đoạn về vây.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["27–31", "Matching information (đoạn A–H)", "Không, gán ngay khi đọc xong mỗi đoạn", "avoid being attacked, keep afloat, propel themselves, reasons why creatures move, water restricts and aids"],
+    ["32–35", "Flow chart / bảng (NO MORE THAN TWO WORDS)", "Có, nhờ tên loài", "Swordfish, Barracuda, lying in wait, rapid changes of direction"],
+    ["36–40", "Diagram labelling (NO MORE THAN TWO WORDS)", "Có, theo hai cụm: drag và fins", "narrowing towards rear, cross-sectional area, fin controlling movement, important for"]
+  ],
+  "typesNote": "Dạng 27–31 không theo thứ tự bài nên phải chốt ngay tại đoạn vừa đọc; hai dạng điền từ bám sát từ khóa kỹ thuật (drag, fins, speed) nên nhận ra lập tức.",
+  "walk": [
+    {
+      "para": "Đoạn A",
+      "idea": "Tự di chuyển là khả năng cơ bản của sinh vật biển, với vô số kiểu và tốc độ, nhưng mục đích chung chỉ gồm vài lý do: tìm ăn, tránh bị ăn thịt, tìm bạn tình/nơi sinh con, hoặc di cư tới nơi thuận lợi hơn.",
+      "answers": [
+        { "q": 30, "ans": "A", "quote": "the basic requirements are the same—finding food, avoiding predation, seeking a mate or a safe place to have young, or migrating to an area with more favorable conditions", "how": "\"A list of reasons why different creatures move from one place to another\" ↔ đúng danh sách bốn lý do này. Dấu hiệu là chuỗi liệt kê nối bằng \"or\"." }
+      ]
+    },
+    {
+      "para": "Đoạn B",
+      "idea": "Ba tính chất của nước ảnh hưởng tới chuyển động là mật độ, độ nhớt và sức nổi: nước cản trở di chuyển nhiều hơn không khí nhưng cũng giúp sinh vật nổi mà gần như không tốn sức.",
+      "answers": [
+        { "q": 31, "ans": "B", "quote": "there is much more resistance to movement than on land... However, with density comes much greater buoyancy, so that organisms need spend relatively little energy to stay afloat", "how": "\"both restricts and aids movement\" ↔ hai vế đối lập trong đoạn: cản (resistance) + lợi (buoyancy). Chính chữ \"However\" là tín hiệu có cả hai mặt." }
+      ],
+      "note": "Đừng chọn B cho câu 28 (giữ nổi): B nói về tính chất của NƯỚC, còn cơ chế cơ thể cá giữ nổi là ở đoạn C."
+    },
+    {
+      "para": "Đoạn C",
+      "idea": "Phần lớn cá có bong bóng khí (swim bladder) để trung hòa sức nổi và đứng yên ở một độ sâu mà không tốn năng lượng; những loài bơi nhanh như cá thu, cá mập không có nên phải bơi liên tục.",
+      "answers": [
+        { "q": 28, "ans": "C", "quote": "Most fishes have swim bladders to help them offset the density of their bodies and so maintain neutral buoyancy with minimal effort.", "how": "\"How fish are able to keep afloat naturally\" ↔ swim bladders giúp \"maintain neutral buoyancy with minimal effort\"." }
+      ]
+    },
+    {
+      "para": "Đoạn D",
+      "idea": "Nhiều sinh vật phù du chỉ trôi nổi kiếm ăn gần mặt nước, nhưng một số loài tí hon bơi hàng trăm mét lên mặt nước ban đêm để ăn trong bóng tối an toàn và lặn xuống lúc bình minh để tránh kẻ săn mồi.",
+      "answers": [
+        { "q": 27, "ans": "D", "quote": "At dawn, they sink back down in an effort to escape predators", "how": "\"A strategy to avoid being attacked\" ↔ lặn xuống lúc bình minh để thoát kẻ săn mồi; thêm \"to feed in the relative safety of darkness\" củng cố. Bẫy: đoạn A cũng nhắc \"avoiding predation\" nhưng chỉ là liệt kê lý do chung, không phải một chiến lược cụ thể — câu 30 mới dành cho A." }
+      ]
+    },
+    {
+      "para": "Đoạn E",
+      "idea": "Trở ngại lớn nhất là lực cản (drag); hiệu quả bơi đạt được bằng cách giảm ba loại drag do ma sát, do dòng xoáy và do hình dạng thân, kết quả là dáng ngư lôi thuôn của cá ngừ.",
+      "answers": [
+        { "q": 36, "ans": "turbulent", "quote": "To reduce the turbulent drag created as water flows around the moving shape, a rounded front end and tapered back end are required.", "how": "\"streamlined shape narrowing towards rear\" ↔ \"tapered back end\", nên loại drag giảm được là \"turbulent\" drag." },
+        { "q": 40, "ans": "form", "quote": "To reduce form drag, the cross-sectional area of the body should be minimal", "how": "\"Minimal cross-sectional body area\" khớp nguyên văn ↔ \"form drag\"." }
+      ],
+      "note": "Ba loại drag (friction – turbulent – form) rất dễ lẫn. Mẹo: gắn mỗi loại với giải pháp riêng — trơn nhớt = friction, đầu tròn đuôi thuôn = turbulent, tiết diện nhỏ = form."
+    },
+    {
+      "para": "Đoạn F",
+      "idea": "Bơi giỏi gồm ba mặt: tốc độ hành trình bền (cá ngừ, cá kiếm, cá thu), khả năng tăng tốc đột ngột (barracuda, cá pike mai phục) và khả năng xoay trở (butterfly fishes thân hình đĩa).",
+      "answers": [
+        { "q": 32, "ans": "speed", "quote": "Tuna, swordfish, and mackerel all specialize in fast, steady cruising, but there are many other fishes for whom sustained speed is less important", "how": "\"maintain the same ___ over long distances\" + ví dụ Swordfish ↔ \"fast, steady cruising\" / \"sustained speed\" → speed." },
+        { "q": 33, "ans": "acceleration", "quote": "This formidable predator specializes in swift acceleration", "how": "Barracuda ở cột ví dụ ↔ \"swift acceleration\"; \"Rapid ___\" = acceleration (swift = rapid)." },
+        { "q": 34, "ans": "pike", "quote": "The freshwater pike, which lurks in the shadows until its quarry is within striking distance and then lunges with great rapidity", "how": "\"Sudden attack on prey following period of lying in wait\" ↔ \"lurks in the shadows until... then lunges\". Backbone: the pike lunges; mệnh đề quan hệ \"which lurks... until...\" mô tả giai đoạn nằm chờ, rồi \"and then\" nối sang cú đớp." },
+        { "q": 35, "ans": "butterfly fishes", "quote": "The third specialization is maneuverability, best demonstrated by the butterfly fishes. These have disk-shaped bodies that permit abrupt changes of track.", "how": "\"Rapid changes of direction\" ↔ \"abrupt changes of track\" → butterfly fishes (hai từ, đúng giới hạn)." }
+      ]
+    },
+    {
+      "para": "Đoạn G",
+      "idea": "Hầu hết cá bơi bằng cách uốn lượn: các cơ hình chữ W co giãn lần lượt từ đầu tới đuôi tạo sóng ngang, thân uốn cong ép nước về phía sau và sinh lực đẩy tới trước.",
+      "answers": [
+        { "q": 29, "ans": "G", "quote": "The body is thrown into a series of curves that press sideways and back against the water, producing a forward thrust.", "how": "\"The physical process by which fish propel themselves ahead\" ↔ mô tả cơ chế uốn lượn sinh \"forward thrust\"." }
+      ]
+    },
+    {
+      "para": "Đoạn H",
+      "idea": "Các vây có vai trò then chốt: vây lưng và vây bụng dựng đứng điều khiển chuyển động sang ngang, vây ngực và vây chậu điều khiển lên xuống; hình dáng vây đuôi quyết định tốc độ, còn kiểu và cách bố trí các vây khác quyết định khả năng xoay trở.",
+      "answers": [
+        { "q": 37, "ans": "up-and-down", "quote": "up-and-down motion is controlled by the pectoral and pelvic fins on the fish's sides", "how": "Nhãn \"fin controlling ___ movement\" ↔ vây ngực/vây chậu điều khiển chuyển động lên xuống." },
+        { "q": 38, "ans": "sideways", "quote": "The vertically oriented dorsal and ventral fins on the back and belly control sideways motion", "how": "Nhãn \"fins controlling ___ movement\" ↔ vây lưng và vây bụng điều khiển chuyển động sang ngang." },
+        { "q": 39, "ans": "maneuverability", "quote": "the style and arrangement of the other fins are crucial for maneuverability", "how": "\"fins which are important for ___ of fish\" ↔ \"crucial for maneuverability\"; \"important\" = \"crucial\"." }
+      ],
+      "note": "Hai nhãn 37 và 38 rất dễ đảo: nhớ dorsal/ventral (lưng–bụng, dựng đứng) → sang ngang; pectoral/pelvic (hai bên hông) → lên xuống. Nhãn \"ideal tail fin shape for cruising\" trong hình không phải câu hỏi, đừng mất thời gian."
+    }
+  ],
+  "tips": [
+    "Bài chia đoạn theo chủ đề rất rõ, nên dạng \"which paragraph\" chốt được ngay sau mỗi đoạn: đặt tên cho đoạn bằng một cụm (lý do di chuyển / tính chất nước / bong bóng khí / phù du / drag / ba khả năng / uốn lượn / vây).",
+    "Cẩn thận các cặp dễ lẫn: đoạn A liệt kê lý do chung còn đoạn D là một chiến lược cụ thể (Q30 vs Q27); đoạn B nói nước còn đoạn C nói cơ thể cá (Q31 vs Q28).",
+    "Phần điền từ toàn thuật ngữ có trong bài (turbulent, form, maneuverability): chép đúng chính tả như bài, đừng đổi sang dạng khác như \"turbulence\" hay \"manoeuvrability\"."
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "step1": "Tiêu đề \"Ebonics\" cùng các phương án nhắc tới Oakland, LSA, Rickford, Toni Morrison cho thấy đây là bài tranh luận về việc có nên công nhận tiếng Anh của người Mỹ gốc Phi là một ngôn ngữ. Đoán mạch bài: nguồn gốc lịch sử → nghị quyết Oakland 1996 → phe ủng hộ (nhà ngôn ngữ học) → phe phản đối → cách dung hòa → góc nhìn truyền thông và nhà báo Joan Walsh. Q27–30 (tóm tắt về nguồn gốc) chắc chắn nằm gọn ở đoạn 1; Q31–37 ghép theo tên người/tổ chức nên chạy đúng thứ tự đoạn 2 đến đoạn 6; Q38–40 về Joan Walsh nằm ở hai đoạn cuối.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["27–30", "Summary completion (NO MORE THAN THREE WORDS)", "Có: cả nhóm nằm ở đoạn 1, theo thứ tự", "originated, talk to, southern USA mixed with English, distinctive"],
+    ["31–37", "Matching sentence endings (A–K)", "Có: vế đầu đều có tên riêng hoặc tổ chức", "Oakland 1996, John Rickford, linguists, LSA, critics, Ladonna Lewis Rush, Toni Morrison"],
+    ["38–40", "Multiple choice chọn THREE letters – quan điểm của Joan Walsh", "Có: chỉ cần tìm tên Joan Walsh", "Joan Walsh, resentment, funding, inner-city black children"]
+  ],
+  "typesNote": "Bài có rất nhiều tên riêng nên one-shot rất hiệu quả: đọc tới tên nào thì chốt ngay câu gắn với tên đó, không cần quay lại dò.",
+  "walk": [
+    {
+      "para": "Đoạn 1",
+      "idea": "Ebonics (còn gọi bằng nhiều tên khác) là ngôn ngữ của người Mỹ gốc Phi, bắt nguồn từ việc người châu Phi bị bắt làm nô lệ phải tìm cách nói chuyện với nhau và với kẻ bắt giữ; ở miền Nam nước Mỹ các ngôn ngữ ấy trộn với tiếng Anh chuẩn và phương ngữ miền Nam, rồi hai thế kỷ qua có thêm nhiều yếu tố riêng của người Mỹ gốc Phi.",
+      "answers": [
+        { "q": 27, "ans": "(trans-Atlantic) slave trade", "quote": "an African-American language that has its roots in the trans-Atlantic slave trade", "how": "\"originated from the ___\" ↔ \"has its roots in\"; tối đa ba từ nên viết (trans-Atlantic) slave trade." },
+        { "q": 28, "ans": "their captors", "quote": "as African captives devised the means to communicate with each other and with their captors", "how": "\"found a way to talk to other enslaved Africans as well as to ___\" ↔ \"communicate with each other and with their captors\"; found a way ↔ devised the means." },
+        { "q": 29, "ans": "(Southern) dialect", "quote": "these Pan-African languages co-mingled with Standard English and the Southern dialect", "how": "\"mixed with English and the local ___\" ↔ \"co-mingled with Standard English and the Southern dialect\"; local ↔ Southern, mixed ↔ co-mingled." },
+        { "q": 30, "ans": "(African-American) components", "quote": "Many uniquely African American components have arisen over the last two centuries", "how": "\"many distinctive ___ have been added\" ↔ \"Many uniquely African American components have arisen\"; distinctive ↔ uniquely. Cần dạng số nhiều components vì đi với \"have been added\"." }
+      ],
+      "note": "Cả bốn chỗ trống nằm trong một đoạn duy nhất và theo đúng thứ tự câu trong đoạn: đọc chậm đoạn 1 là xong 4 điểm."
+    },
+    {
+      "para": "Đoạn 2",
+      "idea": "Năm 1996 tranh luận bùng lên khi học khu Oakland ra Nghị quyết 597-003 công nhận học sinh gốc Phi có một ngôn ngữ riêng, và tuyên bố ngôn ngữ ấy có cơ sở \"genetically-based\" chứ không phải một phương ngữ của tiếng Anh chuẩn.",
+      "answers": [
+        { "q": 31, "ans": "H", "quote": "this language was declared to be \"genetically-based\" rather than a dialect of Standard English", "how": "Vế đầu \"In 1996, the Oakland Unified School District passed a measure\" ↔ Resolution 597-003; nội dung nghị quyết là tuyên bố Ebonics là ngôn ngữ độc lập, không phải biến thể của tiếng Anh ↔ ending H. Bẫy B lợi dụng chữ \"genetically-based\": bài nói CƠ SỞ của ngôn ngữ, không hề nói công nhận khác biệt di truyền giữa học sinh." }
+      ]
+    },
+    {
+      "para": "Đoạn 3",
+      "idea": "Giới nghiên cứu ngôn ngữ đồng thuận ủng hộ Oakland: giáo sư John Rickford nhấn mạnh Ebonics có ngữ pháp và ngữ âm có hệ thống, nên với người nói Ebonics, học tiếng Anh khó hơn nhiều so với việc chỉ bỏ vài thói quen xấu, và giáo viên cần chấp nhận điều đó.",
+      "answers": [
+        { "q": 32, "ans": "C", "quote": "underlying this language was a structured form and process of grammar and phonology that made English learning for Ebonics speakers far more complex a task than simply dropping bad habits", "how": "Xương sống câu dài: WHO = Rickford, DOES WHAT = \"noted that Ebonics was not simply characterised by erroneous grammar and large slang vocabulary\"; mệnh đề \"but that underlying this language was a structured form...\" mới là ý chính, và mệnh đề quan hệ \"that made English learning... far more complex\" nói rõ đó là những khác biệt có hệ thống người học phải vượt qua ↔ ending C." }
+      ]
+    },
+    {
+      "para": "Đoạn 4",
+      "idea": "LSA đồng tình với Rickford: gọi Ebonics là ngôn ngữ hay phương ngữ không ảnh hưởng tới giá trị của nó; qua ví dụ tiếng Thụy Điển – Na Uy (khác \"ngôn ngữ\" vẫn hiểu nhau) và tiếng Quan thoại – Quảng Đông (cùng \"phương ngữ\" lại không hiểu nhau), LSA kết luận yếu tố quyết định là quan hệ không gian và xã hội chứ không phải tiêu chí ngôn ngữ học.",
+      "answers": [
+        { "q": 33, "ans": "K", "quote": "linguists studying Ebonics typically refrain from prescribing edicts in favour of tracking changes in form and style", "how": "Vế đầu \"Linguists studying Black speech patterns are only able\" ↔ \"refrain from prescribing edicts in favour of tracking changes\"; mô tả sự phát triển mà không áp đặt quy tắc ↔ ending K." },
+        { "q": 34, "ans": "F", "quote": "spatial and social tensions, rather than strict linguistic criteria, were the crucial factors in defining these terms", "how": "\"definitions of 'dialect' and 'language' are generally a way\" ↔ kết luận của LSA: hai khái niệm phản ánh căng thẳng không gian – xã hội ↔ ending F (\"particular geo-social relationships\"). Bẫy G chỉ là PHƯƠNG TIỆN lập luận (so sánh tiếng Scandinavia và tiếng Trung), không phải điều mà định nghĩa đó nói lên." }
+      ],
+      "note": "Đoạn 4 là chỗ dễ chọn nhầm G cho câu 34. Hỏi lại: ví dụ dùng để chứng minh điều gì? Điều được chứng minh mới là đáp án."
+    },
+    {
+      "para": "Đoạn 5",
+      "idea": "Phe phản đối coi quyết định của Oakland chẳng khác nào hợp thức hóa thứ tiếng Anh lười, thô và \"hỏng\" – như công nhận ngôn ngữ tin nhắn – và cho rằng nuôi dưỡng nó nhốt người dùng trong một kiểu \"ghetto ngôn ngữ\", khiến họ khó vào đại học, khó làm nghề có giá trị cao hay ứng cử chức vụ công.",
+      "answers": [
+        { "q": 35, "ans": "D", "quote": "the OUSD's decision was tantamount to endorsing lazy, vulgar, and \"broken\" English", "how": "\"Critics of vernacular alternatives to Standard English tend\" ↔ \"For many others, however...\"; \"lazy... English\" khớp thẳng ending D (\"lazy English rather than a unique form of expression\"). Bẫy J lấy chi tiết \"text-speak\": phe phản đối dùng nó để SO SÁNH mỉa mai, chứ họ không hề muốn công nhận ngôn ngữ tin nhắn; bẫy E đảo ngược ý về đại học." }
+      ]
+    },
+    {
+      "para": "Đoạn 6",
+      "idea": "Giáo sư tâm lý Ladonna Lewis Rush phản bác: nghị quyết không đặt Ebonics thay thế tiếng Anh chuẩn mà làm bệ phóng cho thành tích học tiếng Anh; việc hạ thấp Ebonics song hành với việc hạ thấp người Mỹ gốc Phi, nên giáo viên nên khuyến khích cách nói của học sinh đồng thời cho các em hiểu ngôn ngữ của công sở và học thuật là tiếng Anh chuẩn; Toni Morrison thấy hai thứ tiếng bổ trợ cho nhau.",
+      "answers": [
+        { "q": 36, "ans": "I", "quote": "encourage Ebonics speakers to use and collaborate their way of speaking while understanding that the language of the workplace, and of academics, is Standard English", "how": "Vế đầu nói về điều Rush cho là quan trọng với \"educators\"; câu trích có đúng hai vế: trân trọng Ebonics + hiểu rằng môi trường chính thức cần tiếng Anh chuẩn ↔ ending I. Chữ \"while\" chính là cầu nối hai vế đó." },
+        { "q": 37, "ans": "A", "quote": "There are certain ideas and ways of thinking I cannot say without recourse to my [Ebonics] language", "how": "\"Toni Morrison finds it necessary\" ↔ chính lời bà: có những ý tưởng không nói được nếu không dùng Ebonics ↔ ending A (\"to express specific concepts\")." }
+      ]
+    },
+    {
+      "para": "Đoạn 7",
+      "idea": "Truyền thông mô tả tranh cãi Ebonics như một cuộc đối đầu da trắng – da đen, nhưng nhà báo Joan Walsh cho rằng gốc rễ bị né tránh: phụ huynh và giáo viên da đen bực bội khi ngân sách liên bang và bang đổ vào các chương trình song ngữ cho người châu Á và Latino, trong khi trẻ da đen nội đô ngày càng ít tiếp xúc với người nói tiếng Anh chuẩn và cần giáo viên được đào tạo giúp đỡ.",
+      "answers": [],
+      "note": "Ba câu 38–40 (quan điểm của Joan Walsh) lấy từ đoạn 7 và 8: D (căng thẳng giữa các nhóm thiểu số và bức xúc về ngân sách) và F (trẻ da đen nội đô bị cô lập hơn trước, ít tiếp xúc tiếng Anh chuẩn) ở đoạn 7; B (Ebonics là món quà cho xã hội Mỹ) ở đoạn 8. Bẫy E là quan điểm của TRUYỀN THÔNG mà Walsh phản bác; bẫy C đi xa hơn hẳn lời Walsh – bà đặt câu hỏi về phân bổ nguồn lực chứ không đòi cắt của trẻ nhập cư; bẫy A đảo ngược vì Walsh nhấn mạnh yếu tố xã hội."
+    },
+    {
+      "para": "Đoạn 8",
+      "idea": "Theo bài, nên đón nhận Ebonics như một đóng góp văn hóa của người da đen giống jazz và rock-and-roll vì nó làm giàu thêm tiếng Mỹ; Walsh thì nói sự khinh thường của người da trắng chỉ càng khiến người da đen cứng rắn hơn.",
+      "answers": []
+    }
+  ],
+  "tips": [
+    "Bài đầy tên riêng và tổ chức: lập sẵn bản đồ Oakland – Rickford – LSA – phe phản đối – Rush – Morrison – Walsh, rồi đọc một lượt là ghép xong câu 31–37.",
+    "Với matching endings, bẫy thường là chi tiết dùng để MINH HỌA (text-speak ở câu 35, so sánh tiếng Thụy Điển/tiếng Trung ở câu 34). Phải phân biệt ví dụ với kết luận.",
+    "Luôn hỏi \"đây là ý của ai\": nhiều phương án nhắc lại đúng quan điểm trong bài nhưng gán nhầm cho người khác, ví dụ ý \"da trắng đối đầu da đen\" là của truyền thông chứ không phải của Joan Walsh."
+  ]
+}

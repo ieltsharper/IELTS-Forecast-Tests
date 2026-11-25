@@ -1,0 +1,95 @@
+{
+  "step1": "Tiêu đề \"Clipper Race\" báo một bài kể chuyện lịch sử về tàu buồm clipper, và ngay đoạn đầu đã định khung: thế kỷ 19, chuyển từ buồm sang hơi nước. Đoán mạch bài là tiểu sử con tàu Cutty Sark theo dòng thời gian: tên tàu → đóng tàu 1869 → chở trà và cuộc đua với Thermopylae → kênh Suez và tàu hơi nước → chuyển sang chở len → các thuyền trưởng → bán cho Bồ Đào Nha → sửa chữa, làm tàu huấn luyện, trưng bày. Q1–8 (TRUE/FALSE/NOT GIVEN) và Q9–13 (điền một từ) đều chạy theo thứ tự bài, nên chỉ cần đọc một lượt là chốt hết.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["1–8", "True / False / Not Given", "Có: mỗi câu có tên riêng hoặc mốc năm", "passenger ships, poem, contract, fastest tea clipper, Thermopylae, Suez Canal, ocean route, Woodget iceberg"],
+    ["9–13", "Sentence completion (ONE WORD ONLY)", "Có: theo thứ tự bài, bám mốc năm 1880, 1923–1954, 21st century", "after 1880 main cargo, captain and, Falmouth repair, 1923–1954, twice damaged"]
+  ],
+  "typesNote": "Hai nhóm câu hỏi chạy song song theo cùng một dòng thời gian, nên đọc đến đoạn nào là chốt cả câu TFNG lẫn câu điền từ của đoạn đó rồi đi tiếp.",
+  "walk": [
+    {
+      "para": "Đoạn 1",
+      "idea": "Thế kỷ 19 ở Anh là thời kỳ công nghệ phát triển mạnh: ngành tàu biển chuyển từ buồm sang hơi nước và từ gỗ sang sắt thép.",
+      "answers": []
+    },
+    {
+      "para": "Đoạn 2",
+      "idea": "Clipper là tàu buồm thương mại nhanh nhất mọi thời, ba cột buồm, chở hàng đi khắp thế giới và thống trị thương mại từ thập niên 1840 đến 1869; chỉ còn Cutty Sark gần như nguyên vẹn, đang trưng bày ở Greenwich.",
+      "answers": [
+        { "q": 1, "ans": "FALSE", "quote": "three-masted ships built to transport goods around the world, although some also took passengers", "how": "Câu hỏi nói clipper vốn ĐƯỢC THIẾT KẾ để chở khách; bài nói chúng được đóng để chở hàng, chỉ MỘT SỐ có chở thêm khách → mâu thuẫn, FALSE. Bẫy ở từ \"originally intended\": \"although some also took passengers\" là nhượng bộ, không phải mục đích ban đầu." }
+      ]
+    },
+    {
+      "para": "Đoạn 3",
+      "idea": "Tên Cutty Sark lấy từ bài thơ Tam O'Shanter của Robert Burns: \"cutty sark\" là chiếc váy ngủ ngắn mà phù thủy Nannie mặc, và hình phù thủy được tạc ở mũi tàu, dù theo truyền thuyết phù thủy không thể vượt nước.",
+      "answers": [
+        { "q": 2, "ans": "FALSE", "quote": "Tam, a farmer, is chased by a witch called Nannie, who is wearing a 'cutty sark' - an old Scottish name for a short nightdress", "how": "Câu hỏi nói tàu mang TÊN MỘT NHÂN VẬT trong bài thơ; thực tế nhân vật tên là Nannie, còn \"cutty sark\" chỉ là tên chiếc váy ngủ của cô ta → FALSE. Bẫy: tên đúng là lấy từ bài thơ, nhưng không phải tên nhân vật." }
+      ]
+    },
+    {
+      "para": "Đoạn 4",
+      "idea": "Cutty Sark được đóng ở Dumbarton năm 1869 cho hãng của John Willis; Willis chọn hãng mới Scott & Linton và ký hợp đồng rất có lợi cho mình, khiến hãng này phá sản và tàu phải do đối thủ hoàn thiện.",
+      "answers": [
+        { "q": 3, "ans": "TRUE", "quote": "ensured that the contract with them put him in a very strong position", "how": "\"favored Willis\" ↔ \"put him in a very strong position\" → TRUE. Chi tiết hãng đóng tàu phá sản càng củng cố ý này." }
+      ]
+    },
+    {
+      "para": "Đoạn 5",
+      "idea": "Willis buôn trà Trung Quốc – Anh, nơi tốc độ đem lại lợi nhuận và danh tiếng, nên Cutty Sark được thiết kế để đi nhanh nhất; nhưng tàu không đáp ứng kỳ vọng, và trong cuộc đua 1872 với Thermopylae, dù dẫn trước hơn 400 dặm, bánh lái hỏng vì bão khiến tàu về London muộn hơn một tuần.",
+      "answers": [
+        { "q": 4, "ans": "TRUE", "quote": "so Cutty Sark was designed to make the journey more quickly than any other ship", "how": "\"wanted Cutty Sark to be the fastest tea clipper traveling between the UK and China\" ↔ \"active in the tea trade between China and Britain... designed to make the journey more quickly than any other ship\" → TRUE." },
+        { "q": 5, "ans": "FALSE", "quote": "Cutty Sark reached London a week after Thermopylae", "how": "Câu hỏi nói Cutty Sark về trước Thermopylae; bài nói về SAU một tuần → FALSE. Bẫy là chi tiết \"gained a lead of over 400 miles\" khiến người đọc vội tưởng tàu thắng; phần sau \"but then her rudder was severely damaged\" mới quyết định kết quả." }
+      ],
+      "note": "Câu dài về cuộc đua nên tách: WHO + DOES WHAT = \"Cutty Sark gained a lead of over 400 miles\"; rồi \"but then her rudder was severely damaged in stormy seas\" (tương phản), \"making her impossible to steer\" (hệ quả), và kết cục nằm ở câu cuối cùng của đoạn."
+    },
+    {
+      "para": "Đoạn 6",
+      "idea": "Tàu hơi nước ngày càng nhanh và chở nhiều hơn; kênh Suez mở năm 1869 giúp tàu hơi nước đi đường tắt, còn tàu buồm phải đi vòng xa vì cần gió đại dương, nên hành trình Anh – Trung Quốc rút ngắn khoảng hai tháng.",
+      "answers": [
+        { "q": 6, "ans": "TRUE", "quote": "Steam ships reduced the journey time between Britain and China by approximately two months", "how": "Xương sống đoạn: tàu hơi nước dùng được \"the quick, direct route\" qua kênh, còn \"the canal was of no use to sailing ships, which needed the much stronger winds of the oceans\" (mệnh đề quan hệ giải thích lý do) nên phải \"sail a far greater distance\"; kết quả là nhanh hơn khoảng hai tháng → TRUE." },
+        { "q": 7, "ans": "NOT GIVEN", "how": "Bài chỉ nói tàu hơi nước dùng được đường qua kênh Suez, còn tàu buồm mới phải đi đường đại dương; hoàn toàn không nói tàu hơi nước có lúc nào đi đường biển vòng hay không → NOT GIVEN. Bẫy: \"ocean route\" có trong bài nhưng gắn với sailing ships, không phải steam ships." }
+      ]
+    },
+    {
+      "para": "Đoạn 7",
+      "idea": "Từ 1878 giới buôn trà không còn cần Cutty Sark nên tàu chở hàng tạp; sau vụ bạo lực 1880 và một thuyền trưởng nghiện rượu bất tài bị đình chỉ, tàu bước vào giai đoạn thành công nhất: chở len từ Australia về Anh, có chuyến chưa đầy 12 tuần.",
+      "answers": [
+        { "q": 9, "ans": "wool", "quote": "the beginning of the most successful period in Cutty Sark's working life, transporting wool from Australia to Britain", "how": "\"main cargo during its most successful time\" ↔ \"the most successful period... transporting wool\"; chỉ một từ: wool." }
+      ],
+      "note": "Đoạn này có hai mốc 1878 và 1880 cùng hai thuyền trưởng; giai đoạn thành công bắt đầu SAU khi thay thuyền trưởng nghiện rượu."
+    },
+    {
+      "para": "Đoạn 8",
+      "idea": "Thuyền trưởng Richard Woodget là người dẫn đường xuất sắc, đưa tàu xuống xa về phía nam hơn mọi người tiền nhiệm, tới gần nguy hiểm các tảng băng trôi, và canh bạc này giúp tàu nhanh nhất ngành len suốt mười năm.",
+      "answers": [
+        { "q": 8, "ans": "TRUE", "quote": "Woodget took her further south than any previous captain, bringing her dangerously close to icebergs", "how": "\"put Cutty Sark at risk of hitting an iceberg\" ↔ \"bringing her dangerously close to icebergs\"; chữ \"dangerously\" chính là \"at risk\" → TRUE." },
+        { "q": 10, "ans": "navigator", "quote": "The ship's next captain, Richard Woodget, was an excellent navigator", "how": "\"As a captain and ___, Woodget was very skilled\" ↔ \"captain... was an excellent navigator\"; skilled ↔ excellent." }
+      ]
+    },
+    {
+      "para": "Đoạn 9",
+      "idea": "Thập niên 1890 tàu hơi nước cạnh tranh mạnh hơn, Cutty Sark gần hết tuổi thọ và kém sinh lời nên bị bán cho một hãng Bồ Đào Nha, đổi tên thành Ferreira và chở hàng tạp suốt 25 năm.",
+      "answers": []
+    },
+    {
+      "para": "Đoạn 10",
+      "idea": "Bị hỏng nặng trong một trận gió lớn năm 1922, tàu vào cảng Falmouth sửa; thuyền trưởng về hưu Wilfred Dowman nhận ra tàu, kiên trì trả giá cao và mua được, tàu trở lại Falmouth năm sau và được khôi phục tên cũ.",
+      "answers": [
+        { "q": 11, "ans": "gale", "quote": "Badly damaged in a gale in 1922, she was put into Falmouth harbor in southwest England, for repairs", "how": "\"Ferreira went to Falmouth to repair damage that a ___ had caused\" ↔ \"Badly damaged in a gale... put into Falmouth harbor... for repairs\". Lúc này tàu mang tên Ferreira nên câu hỏi dùng tên đó." }
+      ]
+    },
+    {
+      "para": "Đoạn 11",
+      "idea": "Dowman dùng tàu làm tàu huấn luyện và vai trò này tiếp tục sau khi ông mất; năm 1954 tàu được đưa vào ụ khô ở Greenwich để trưng bày, bị cháy năm 2007 và 2014, nay đón một phần tư triệu khách mỗi năm.",
+      "answers": [
+        { "q": 12, "ans": "training", "quote": "Dowman used Cutty Sark as a training ship, and she continued in this role after his death", "how": "Mốc 1923–1954 ↔ từ khi Dowman mua tàu (đoạn trước, \"the following year\" sau 1922) đến khi chuyển về Greenwich năm 1954; trong khoảng đó tàu làm training ship." },
+        { "q": 13, "ans": "fire", "quote": "The ship suffered from fire in 2007, and again, less seriously, in 2014", "how": "\"twice been damaged by ___ in the 21st century\" ↔ \"fire in 2007, and again... in 2014\"; chỉ một từ, giữ số ít: fire." }
+      ]
+    }
+  ],
+  "tips": [
+    "Bài tiểu sử tàu nên cực nhiều mốc năm (1869, 1872, 1878, 1880, 1922, 1954, 2007, 2014). Mỗi câu hỏi đều neo vào một mốc: xác định mốc trước, đọc đúng đoạn rồi mới kết luận.",
+    "Hai bẫy TFNG nặng nhất là câu 1 (\"originally intended\" so với \"although some also took passengers\") và câu 5 (dẫn trước 400 dặm nhưng vẫn về sau): luôn đọc hết câu có \"but/although\" rồi mới chốt.",
+    "Câu 7 cho thấy cách tạo NOT GIVEN: lấy một cụm có thật trong bài (ocean route) nhưng gán cho chủ thể khác (steam ships thay vì sailing ships)."
+  ]
+}

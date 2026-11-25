@@ -1,0 +1,76 @@
+{
+  "step1": "Tiêu đề \"Avalanche\" và sapo \"Nature's destructive fury is unleashed on mountainsides\" báo bài mô tả hiện tượng tuyết lở. Đoán mạch bài: giới thiệu chung → cấu tạo một vụ tuyết lở → các loại tuyết lở → thêm nguyên nhân → biện pháp phòng chống → dự báo và các thảm họa → hệ thống phân loại. Q14–20 là Matching Headings nên phải gán sau khi đọc xong từng đoạn; Q21–24 chắc chắn nằm ở đoạn phân loại các kiểu tuyết lở; Q25 ở đoạn biện pháp, Q26 ở đoạn hệ thống phân loại.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["14–20", "Matching headings (i–ix cho đoạn A–G)", "Không, chỉ chốt sau khi đọc hết mỗi đoạn", "components, kinds of avalanches, factors, governments, forecasting, systems, worst in history"],
+    ["21–24", "Classifying (A wet / B dry / C slab)", "Có, cả bốn câu nằm trong đoạn nói về ba loại tuyết lở", "two main parts, time of the year, lines demarcating, moisture"],
+    ["25–26", "Multiple choice (A–D)", "Có, theo thứ tự bài", "measures to control, cannons, dams, classification systems"]
+  ],
+  "typesNote": "Đọc đến đoạn nào thì gán heading cho đoạn đó rồi gạch heading đã dùng khỏi danh sách; Q21–26 nằm gọn trong các đoạn cụ thể nên chốt ngay khi đọc tới.",
+  "walk": [
+    {
+      "para": "Đoạn A",
+      "idea": "Giới thiệu tổng quát: tuyết lở lao xuống tới 300 km/h, do nhiều yếu tố gây ra (độ dốc, thời tiết, địa hình, lớp tuyết, hoạt động của con người) và xảy ra khắp thế giới.",
+      "answers": [
+        { "q": 14, "ans": "ii", "quote": "Avalanches are caused by a wide range of factors, including the steepness of the mountainside, the weather, the terrain, the snowpack conditions and human activity", "how": "\"Wide-ranging facts\" ↔ đoạn gom đủ thứ: tốc độ, sức tàn phá, nguyên nhân, nơi xảy ra, khối lượng tuyết. Bẫy heading vi (\"More factors\") – chữ \"More\" chỉ hợp với đoạn D vì đoạn D bổ sung THÊM cho đoạn A." }
+      ],
+      "note": "Đoạn mở bài của loại bài mô tả thường nhận heading \"tổng quan\"; đừng vì thấy \"factors\" mà chọn vi."
+    },
+    {
+      "para": "Đoạn B",
+      "idea": "Định nghĩa tuyết lở và mô tả ba bộ phận của nó: starting zone, avalanche track và runout zone.",
+      "answers": [
+        { "q": 15, "ans": "i", "quote": "An avalanche has three main parts, the starting zone, the avalanche track and the runout zone", "how": "\"The components which make up an avalanche\" ↔ \"three main parts\" – từ khóa parts/components khớp trực tiếp." }
+      ]
+    },
+    {
+      "para": "Đoạn C",
+      "idea": "Ba loại tuyết lở: wet snow (chậm, mùa xuân, khối lượng lớn), dry snow (lớn nhất, nhanh nhất), slab (nguy hiểm nhất, có vết nứt crown và flank).",
+      "answers": [
+        { "q": 16, "ans": "ix", "quote": "There are three main types of avalanches: wet snow avalanches, dry snow avalanches and slab avalanches", "how": "\"What constitutes the different kinds of avalanches?\" ↔ \"three main types\". Bẫy heading v: v có chữ \"Governments\" mà đoạn này không hề nhắc tới chính phủ." },
+        { "q": 21, "ans": "C", "quote": "A 'crown fracture' appears at the top and 'flank fractures' are created vertically", "how": "\"two main parts to this type of avalanche\" ↔ hai loại vết nứt tạo nên slab: crown ở trên và flank theo chiều dọc. Loại B vì dry snow được mô tả bằng khối lượng và tốc độ, không chia thành hai phần." },
+        { "q": 22, "ans": "A", "quote": "usually occurring naturally in the spring season because of melting snow from the increasing temperatures", "how": "\"common during one particular time of the year\" ↔ \"in the spring season\". Loại B vì dry snow \"occur at any time or for any reason\" – ngược hẳn." },
+        { "q": 23, "ans": "C", "quote": "these types of avalanches leave 'walls' carved in the snow where the avalanche has broken away", "how": "\"Specific lines demarcating the actual avalanche\" ↔ các \"walls\" khắc trong tuyết tại chỗ khối tuyết tách ra; chỉ slab avalanche mới để lại dấu này." },
+        { "q": 24, "ans": "A", "quote": "Water saturation is a key point, due to the melting", "how": "\"One key point, moisture\" ↔ \"Water saturation is a key point\" – gần như dịch thẳng; water saturation = độ ẩm bão hòa." }
+      ],
+      "note": "Cả bốn câu 21–24 nằm trong đúng một đoạn, nên hãy đọc đoạn C thật chậm và chốt hết rồi mới đi tiếp. Nhớ: wet = chậm nhưng nặng, dry = lớn nhất/nhanh nhất, slab = chết người nhiều nhất."
+    },
+    {
+      "para": "Đoạn D",
+      "idea": "Bổ sung các yếu tố tự nhiên khác gây tuyết lở: gió, thời tiết, nhiệt độ rất thấp, bão, ánh nắng; vùng ven biển lại ổn định hơn nhờ chu kỳ đóng băng – tan băng.",
+      "answers": [
+        { "q": 17, "ans": "vi", "quote": "Other factors that can cause avalanches include natural conditions such as wind, weather, composition of the snow, storms, sunlight and moisture", "how": "\"More factors that lead to avalanches\" ↔ \"Other factors that can cause avalanches\" – chữ Other/More là tín hiệu đoạn bổ sung cho đoạn A." }
+      ]
+    },
+    {
+      "para": "Đoạn E",
+      "idea": "Các biện pháp phòng chống ở vùng núi và khu trượt tuyết: quân đội bắn đại bác, thả thiết bị gây chấn động, hàng rào chắn, đập chắn tuyết, gò đất, hầm trú ẩn.",
+      "answers": [
+        { "q": 18, "ans": "viii", "quote": "armies being employed to fire high-decibel cannons which trigger shock waves to loosen snow packs", "how": "\"What are governments doing to prevent the loss of human life?\" ↔ quân đội (cơ quan nhà nước) cùng hàng rào, đập, hầm trú \"shielding human life\". Bẫy heading iii: iii nói về các HỆ THỐNG giảm rủi ro – hợp với đoạn G (hệ thống phân loại), không phải biện pháp vật lý ở đây." },
+        { "q": 25, "ans": "A", "quote": "armies being employed to fire high-decibel cannons which trigger shock waves to loosen snow packs", "how": "A = \"large weapons being fired... to create huge sound waves to loosen the snow\" ↔ đúng từng ý. B sai: trực thăng dùng để THẢ thiết bị gây nổ, không phải thổi tuyết đi. C sai: bài không nói ai dọn tuyết bằng tay. D sai: đập chắn để CHUYỂN HƯỚNG tuyết (\"re-direct falling snow\"), không phải chặn đứng." }
+      ],
+      "note": "Phân biệt kỹ hai động từ: trigger/loosen (làm tuyết rơi có kiểm soát) và re-direct/slow (đổi hướng, làm chậm). Các phương án sai của Q25 đều đổi động từ."
+    },
+    {
+      "para": "Đoạn F",
+      "idea": "Không thể dự báo chính xác tuyết lở dù theo dõi được điều kiện, và thực tế đã có nhiều thảm họa chết người (Thế chiến I, Thổ Nhĩ Kỳ 1993, Pháp và Áo 1999).",
+      "answers": [
+        { "q": 19, "ans": "vii", "quote": "Avalanches cannot accurately be predicted, although the conditions can be monitored, studied and assessed", "how": "Heading vii gồm hai vế đúng khớp: \"Forecasting avalanches is not an exact science\" ↔ \"cannot accurately be predicted\", và \"does not always prevent loss of human life\" ↔ \"disasters have occurred\" cùng các con số tử vong. Bẫy heading iv (\"The worst avalanches in history\"): bài không nói đây là những vụ TỒI TỆ NHẤT, chỉ là ví dụ." }
+      ],
+      "note": "Câu đầu đoạn là câu nhượng bộ: xương sống \"Avalanches cannot accurately be predicted\", mệnh đề \"although the conditions can be monitored\" nhường một phần – heading phải phản ánh vế chính (không dự báo chính xác được)."
+    },
+    {
+      "para": "Đoạn G",
+      "idea": "Có nhiều hệ thống phân loại tuyết lở khác nhau mà không hệ thống nào được công nhận toàn cầu; công việc dự báo và giảm thiểu rủi ro vẫn tiếp diễn.",
+      "answers": [
+        { "q": 20, "ans": "iii", "quote": "There are various classification systems for avalanches, but none that is universally recognized... work is constantly being done to forecast, and mitigate, the risks", "how": "\"Different systems at work to try to reduce risk and minimize loss\" ↔ \"various classification systems\" + \"mitigate the risks and outcomes\"." },
+        { "q": 26, "ans": "C", "quote": "Canada and the United States use one system, defining risk levels using various factors, while Europe employs a different rating system with different criteria", "how": "C = \"vary in different areas of the world\" ↔ \"none that is universally recognized\" và các khu vực dùng hệ thống khác nhau. A sai: Canada và Mỹ dùng CHUNG một hệ thống, không khác theo vùng núi. B sai: hệ thống xác định mức RỦI RO chứ bài không nói là dự đoán khả năng xảy ra. D sai: các nước alpine khác dùng tiêu chí riêng, không dùng tiêu chí châu Âu." }
+      ]
+    }
+  ],
+  "tips": [
+    "Heading có chữ chỉ quan hệ (More, Other, The worst) là manh mối: \"More factors\" chỉ đúng cho đoạn BỔ SUNG, còn đoạn mở bài lấy heading tổng quan.",
+    "Cụm \"governments\" xuất hiện trong hai heading (v và viii) nhưng bài chỉ nhắc đến quân đội ở đoạn E, nên v (chính phủ phân loại) là bẫy.",
+    "Với Q21–24, chỉ cần nhớ ba dấu hiệu riêng: spring/melting = wet, powder cloud/any time = dry, crown & flank fractures/walls = slab."
+  ]
+}

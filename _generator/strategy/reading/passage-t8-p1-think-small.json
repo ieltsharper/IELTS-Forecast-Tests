@@ -1,0 +1,74 @@
+{
+  "step1": "Tiêu đề \"Think Small\" cùng sapo cho biết bài nói về Izon, công ty New Zealand làm về nanoscience. Đoán mạch bài: trụ sở Mỹ và sản phẩm qNano → người phụ trách bán hàng → lịch sử thành lập ở New Zealand → cách tiếp thị → nhân sự đào tạo khách hàng → ứng dụng và kế hoạch tương lai. Q1–7 (TFNG) chắc chắn dồn ở phần đầu vì các từ khóa là headquarters, three years, 2004, price, Bolen; Q8–13 là ghi chú theo đúng thứ tự các mục \"Hans van der Voorn\", \"Izon in the US\", \"Plans for the future\".",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["1–7", "True / False / Not Given", "Có, theo thứ tự bài", "US headquarters, three years, since 2004, cheaper, drug delivery, Bolen studies, understand the qNano"],
+    ["8–13", "Note completion (ONE WORD ONLY)", "Có, theo thứ tự và theo tiêu đề từng mục", "prototype, background, marketing relies on, Gaynor formerly, thrombosis, US headquarters"]
+  ],
+  "typesNote": "Cả hai bộ đều chạy theo thứ tự bài và nối tiếp nhau (Q1–7 ở đoạn 1–2, Q8–13 từ đoạn 3 trở đi), nên chỉ cần đọc một lượt và chốt dần.",
+  "walk": [
+    {
+      "para": "Đoạn 1",
+      "idea": "Trụ sở Mỹ của Izon đặt ở Cambridge, Massachusetts giữa các công ty khoa học; công ty lớn gấp 17 lần trong ba năm chỉ nhờ một sản phẩm duy nhất là qNano, giá 27.000 đô la, hơn đối thủ cùng giá ở chỗ đo chính xác.",
+      "answers": [
+        { "q": 1, "ans": "TRUE", "quote": "Half the other offices in the building Izon shares have scientific names like Stemgent, or the word 'pharmaceutical' in the name", "how": "\"an area popular with other science businesses\" ↔ một nửa văn phòng cùng tòa nhà mang tên khoa học/dược phẩm, cộng với \"one of the most important global centres of scientific research\"." },
+        { "q": 2, "ans": "NOT GIVEN", "how": "Bài có con số tăng trưởng (\"expanded to 17 times its previous size\") nhưng tuyệt nhiên không nhắc công ty từng DỰ ĐOÁN mức nào, nên không so sánh được. Bẫy: thấy \"three years\" khớp liền tưởng đã đủ thông tin." },
+        { "q": 3, "ans": "FALSE", "quote": "It's done so selling only one product that it's been developing since 2004, the qNano", "how": "Câu hỏi nói \"a range of equipment\"; bài nói \"only one product\" – mâu thuẫn trực tiếp. Mốc \"since 2004\" khớp nên đây đúng là câu cần đối chiếu." },
+        { "q": 4, "ans": "FALSE", "quote": "the qNano machine provides precise measurements, while similar machines of the same price only offer averaging techniques", "how": "Lợi thế của qNano là ĐỘ CHÍNH XÁC, còn giá thì \"of the same price\" – ngang nhau, nên nói rẻ hơn là sai." },
+        { "q": 5, "ans": "NOT GIVEN", "how": "Bài chỉ liệt kê ứng dụng \"from drug delivery analysis through to environmental research\", không xếp hạng ứng dụng nào sinh lời nhất. Bẫy so sánh nhất (most profitable) không có trong bài." }
+      ],
+      "note": "Đoạn 1 chứa tới năm câu TFNG. Dấu hiệu nhận ra NOT GIVEN ở đây đều là những phần câu hỏi thêm vào: \"than the company predicted\" (Q2) và \"the most profitable\" (Q5)."
+    },
+    {
+      "para": "Đoạn 2",
+      "idea": "Kristoffer Bolen, trưởng bộ phận bán hàng tại Mỹ, sắp có bằng thạc sĩ thứ hai; công việc đòi hỏi vừa quản lý bán hàng vừa hiểu sâu một công nghệ phức tạp, và nhân viên Izon bay đi khắp nước Mỹ đào tạo khách hàng.",
+      "answers": [
+        { "q": 6, "ans": "TRUE", "quote": "he's just finished the fifth semester of six for his High Tech Masters of Business Administration", "how": "\"still completing his studies\" ↔ mới xong học kỳ thứ năm trên sáu, tức còn một kỳ nữa; bài cũng viết \"soon to be twin Masters degrees\"." },
+        { "q": 7, "ans": "TRUE", "quote": "his job, which depends on him being able to manage the sales process and also comprehend in depth a very complicated piece of technology", "how": "\"requires him to fully understand how the qNano works\" ↔ \"comprehend in depth a very complicated piece of technology\"; depends on = yêu cầu bắt buộc." }
+      ],
+      "note": "Câu dài: xương sống là \"These twin Masters degrees provide Bolen with the perfect combination of skills for his job\"; mệnh đề quan hệ \"which depends on him being able to...\" mới là chỗ chứa đáp án Q7, nối hai kỹ năng bằng \"and also\"."
+    },
+    {
+      "para": "Đoạn 3",
+      "idea": "Izon khởi nguồn 8 năm trước ở New Zealand: van der Voorn gặp ba nhà khoa học, bỏ 1,5 triệu đô làm nguyên mẫu; kinh nghiệm kỹ thuật của ông là cầu nối giữa khoa học và kinh doanh; ở Mỹ công ty vẫn đăng ký là công ty nước ngoài nên không lập được đối tác địa phương.",
+      "answers": [
+        { "q": 8, "ans": "investment", "quote": "Initially he put up an investment of $1.5 million to move the process forwards to the development of a prototype", "how": "Ghi chú \"made the ___ which enabled the prototype to be created\" ↔ \"put up an investment... to move the process forwards to the development of a prototype\". ONE WORD ONLY nên chỉ viết investment, không viết \"$1.5 million\"." },
+        { "q": 9, "ans": "engineering", "quote": "he thinks that engineering can be a bridge between the two, and his long experience in that field has been crucial to the company's success", "how": "\"His background in ___ as well as business\" ↔ \"his long experience in that field\", mà \"that field\" chỉ engineering ở vế trước; science là bẫy vì ba nhà khoa học kia mới là người làm khoa học." }
+      ],
+      "note": "Dòng ghi chú \"It is unable to form partnerships in the US because it's not registered there\" không có chỗ trống nhưng xác nhận bạn đang ở đúng đoạn: \"Izon's current position disallows it from entering into partnerships locally\"."
+    },
+    {
+      "para": "Đoạn 4",
+      "idea": "Tiếp thị qNano phức tạp vì Izon cần chính các nhà khoa học vừa mua vừa quảng bá sản phẩm, mà giới khoa học thực ra là một nhóm nhỏ.",
+      "answers": []
+    },
+    {
+      "para": "Đoạn 5",
+      "idea": "Phần tiếp thị quan trọng nhất là các bài báo khách hàng công bố về công việc họ làm với qNano; Yaniv Gaynor, nguyên là giảng viên, phụ trách đào tạo và chăm sóc sau bán hàng và thu thập câu hỏi của khách để phát triển sản phẩm.",
+      "answers": [
+        { "q": 10, "ans": "articles", "quote": "the critical part of the company's marketing is articles that clients publish describing work they have performed with the qNano", "how": "\"marketing relies on ___ about its customers' research\" ↔ \"the critical part of the company's marketing is articles... describing work they have performed\"; relies on = critical part." },
+        { "q": 11, "ans": "teacher", "quote": "switched from a role as teacher at the University of Minnesota to his first private sector role with Izon", "how": "\"was formerly a ___ with no experience in sales\" ↔ \"switched from a role as teacher\" + \"The sales process is new for Gaynor\". ONE WORD ONLY nên không viết \"university teacher\"." }
+      ]
+    },
+    {
+      "para": "Đoạn 6",
+      "idea": "Izon bán công cụ nghiên cứu nhưng phạm vi ứng dụng rộng: đang hợp tác với Đại học Harvard tìm loại hạt trong máu là dấu hiệu của chứng huyết khối, nếu nhận diện được thì có thể thiết kế một xét nghiệm đơn giản.",
+      "answers": [
+        { "q": 12, "ans": "test", "quote": "If in the future they can identify this particle, they can design a simple test for it", "how": "\"To diagnose for thrombosis, a ___ may be developed\" ↔ \"they can design a simple test\"; may be developed ↔ câu điều kiện \"If... they can design\". ONE WORD ONLY nên bỏ \"simple\"." }
+      ],
+      "note": "Câu điều kiện: xương sống \"they can design a simple test\", mệnh đề điều kiện \"If in the future they can identify this particle\" – chính chữ \"If\" cho phép ghi chú dùng \"may be\"."
+    },
+    {
+      "para": "Đoạn 7",
+      "idea": "Kế hoạch khác là dời trụ sở Mỹ sang văn phòng rộng hơn để đưa khách hàng đến tận nơi đào tạo thay vì phải bay tới chỗ họ, nhờ đó quan hệ với khách hàng gần gũi hơn.",
+      "answers": [
+        { "q": 13, "ans": "training", "quote": "the company will be able to bring clients into the Izon building for training with its product, rather than travelling to them", "how": "\"___ will be done at Izon's US headquarters\" ↔ đưa khách đến tòa nhà Izon để \"training\". Bẫy: chữ \"offices\" hay \"headquarters\" đã có sẵn trong ghi chú nên chỗ trống phải là HOẠT ĐỘNG diễn ra ở đó." }
+      ]
+    }
+  ],
+  "tips": [
+    "NOT GIVEN ở bài này đều đến từ một chi tiết thừa trong câu hỏi (so với dự đoán của công ty, sinh lời nhất) – hãy soi kỹ phần tính từ/so sánh nhất.",
+    "Dạng note completion cho sẵn tiêu đề từng mục (Hans van der Voorn / Izon in the US / Plans for the future): dùng chúng để biết mình đang ở đoạn nào và không bị trượt câu.",
+    "ONE WORD ONLY: nếu bài viết \"a simple test\" hay \"an investment of $1.5 million\" thì chỉ chép danh từ chính."
+  ]
+}

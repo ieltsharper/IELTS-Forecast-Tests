@@ -1,0 +1,83 @@
+{
+  "step1": "Tiêu đề Socotra Island cho biết bài nói về một hòn đảo: vị trí, hệ động thực vật đặc hữu, đời sống dân cư, rồi quá trình phát triển hạ tầng và tác động môi trường. Đoán mạch bài: vị trí → sinh vật độc đáo → đời sống khắc nghiệt → sân bay/thủ đô/cảng → đường sá → lo ngại → biện pháp hạn chế → thỏa thuận về đường mới. Q1–5 (TRUE/FALSE/NOT GIVEN) nằm ở nửa đầu bài; Q6–13 (điền một từ/số) bám theo hai tiêu đề nhỏ Transportation (đoạn 4–5) và Impact (đoạn 6–8).",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["1–5", "True / False / Not Given", "Có (từ khóa), nhưng phải đọc hết đoạn mới chốt", "scientists, died out, dependent on the mainland, first flights infrequent, visitors stay in the capital, airport"],
+    ["6–9", "Note completion – Transportation (ONE WORD AND/OR A NUMBER)", "Có, theo thứ tự bài", "only possible to reach, runway finished, up-to-date, harbour, building materials"],
+    ["10", "Note completion – Transportation", "Có", "on foot, four-wheel drive"],
+    ["11–13", "Note completion – Impact (ONE WORD AND/OR A NUMBER)", "Có, theo thứ tự bài", "speed of development, coral, biodiversity officers, rare, evaluated"]
+  ],
+  "typesNote": "Cả hai dạng đều đi theo thứ tự bài nên chỉ cần đọc một lượt: hết mỗi đoạn thì chốt ngay những câu có bằng chứng ở đó.",
+  "walk": [
+    {
+      "para": "Đoạn 1",
+      "idea": "Quần đảo Socotra nằm ở biển Ả Rập, là phần còn lại của một khối đất tách khỏi châu Phi và Ả Rập 18 triệu năm trước.",
+      "answers": []
+    },
+    {
+      "para": "Đoạn 2",
+      "idea": "Cuộc khảo sát lớn đầu tiên cách đây 30 năm phát hiện nhiều loài lạ: vừa là quần thể 'relict' đã tuyệt chủng nơi khác, vừa là loài tiến hóa để chịu điều kiện khắc nghiệt.",
+      "answers": [
+        { "q": 1, "ans": "TRUE", "quote": "a unique combination of ‘relict’ populations (organisms that have become extinct elsewhere)", "how": "\"died out in other countries\" ↔ \"become extinct elsewhere\"; phần trong ngoặc chính là định nghĩa nên khớp thẳng → TRUE." }
+      ],
+      "note": "Câu 1 dễ bị bỏ qua vì bằng chứng nằm trong dấu ngoặc đơn. Đừng lướt qua phần giải thích thuật ngữ."
+    },
+    {
+      "para": "Đoạn 3",
+      "idea": "Đời sống người dân cũng khắc nghiệt: cách đất liền hàng trăm km, gió mùa kéo dài, nên trong lịch sử họ phải tự cung tự cấp; thiếu nước, dinh dưỡng, y tế và giáo dục.",
+      "answers": [
+        { "q": 2, "ans": "FALSE", "quote": "the islanders were historically self-sufficient - relying only on what they themselves could produce to survive", "how": "Câu hỏi nói dân đảo từng \"dependent on the mainland\"; bài nói ngược lại: họ tự cung tự cấp, chỉ dựa vào thứ tự mình làm ra → mâu thuẫn, FALSE. Bẫy: từ \"Isolated from the mainland\" xuất hiện ngay trước đó khiến dễ tưởng là TRUE." }
+      ]
+    },
+    {
+      "para": "Đoạn 4",
+      "idea": "Đảo chính Socotra đang thay đổi mạnh nhờ chương trình phát triển: trước chỉ đến được bằng thuyền, rồi có chuyến bay thất thường, đường băng 1999, thủ đô Hadibo mở rộng, trường học mới, nhà ga sân bay hiện đại và kế hoạch xây cảng.",
+      "answers": [
+        { "q": 3, "ans": "NOT GIVEN", "how": "Bài chỉ nói \"irregular flights began touching down on dirt landing strips\" chứ không nêu lý do vì sao chuyến bay thưa. Bẫy: đoạn 3 có nhắc monsoons, nhưng đó là nói về đời sống dân đảo, không liên hệ với tần suất bay → NOT GIVEN." },
+        { "q": 4, "ans": "NOT GIVEN", "how": "Bài nói Hadibo mở rộng và số du khách qua sân bay tăng, nhưng tuyệt nhiên không nói phần lớn du khách lưu trú ở thủ đô → NOT GIVEN." },
+        { "q": 6, "ans": "boat", "quote": "the only way to get to Socotra was by travelling for several days on a boat", "how": "\"At one time, it was only possible to reach Socotra by ___\" ↔ \"In the past, the only way to get to Socotra was ... on a boat\"." },
+        { "q": 7, "ans": "1999", "quote": "By 1999, a runway had been constructed on Socotra", "how": "\"the airport runway was finished\" ↔ \"a runway had been constructed\"; chỗ trống cần một năm." },
+        { "q": 8, "ans": "terminal", "quote": "a modern terminal was added to the airport", "how": "\"further expanded with an up-to-date ___\" ↔ \"modern terminal was added\"; up-to-date = modern." },
+        { "q": 9, "ans": "fish", "quote": "enable fishermen to sell their catch more easily, and also make it simpler for local people to have food, and bricks and timber for construction projects brought to the island", "how": "Câu hỏi: cảng giúp nhập khẩu ___ và vật liệu xây dựng; \"bricks and timber\" = building materials, nên từ đứng cùng là thứ ăn được. Đáp án chính thức ghi \"fish\" (lấy từ \"fishermen ... their catch\")." },
+        { "q": 13, "ans": "report", "quote": "any proposed road will be subject to a report assessing its environmental impact prior to construction", "how": "Ghi tạm nếu đọc lướt; bằng chứng chính thức nằm ở đoạn 8 – xem lại ở đó." }
+      ],
+      "note": "Theo mạch bài, từ điền cho câu 9 đúng ra là \"food\" (thứ được chở đến đảo), còn \"fish\" là thứ ngư dân bán đi. Đáp án sách ghi \"fish\" – vẫn dùng theo key. Câu 13 thực chất thuộc đoạn 8, ở đây chỉ nhắc để không bỏ sót."
+    },
+    {
+      "para": "Đoạn 5",
+      "idea": "Chính hệ thống đường bộ, chứ không phải sân bay hay cảng, mới tác động lớn nhất: từ vài đường đất chỉ đi được bằng xe hai cầu, đến mạng lưới đường và con đường trải nhựa đầu tiên năm 2002, rồi đường qua cao nguyên Diksam ra bờ biển phía nam.",
+      "answers": [
+        { "q": 5, "ans": "FALSE", "quote": "it’s the continuing development of Socotra’s road system that is having the greatest impact on the islanders", "how": "Câu hỏi nói sân bay thay đổi đời sống nhiều nhất; bài khẳng định thứ có tác động lớn nhất là đường sá → mâu thuẫn, FALSE. Cấu trúc nhấn mạnh \"it's ... that\" chính là dấu hiệu so sánh nhất." },
+        { "q": 10, "ans": "foot", "quote": "it was only possible to reach most areas on foot, or with a donkey", "how": "Câu hỏi liệt kê ba cách: on foot, by ___, in a four-wheel drive; bài chỉ nêu đúng ba phương tiện ấy (foot, donkey, four-wheel drive). Đáp án chính thức ghi \"foot\"." }
+      ],
+      "note": "Xét theo câu hỏi, chỗ trống câu 10 lẽ ra là \"donkey\" vì \"on foot\" đã có sẵn trong đề; key ghi \"foot\" – vẫn theo key nhưng nên nhớ cả hai từ."
+    },
+    {
+      "para": "Đoạn 6",
+      "idea": "Hạ tầng mang lại lợi ích nhưng tốc độ quá nhanh khiến người dân khó giữ truyền thống, và có nguy cơ hại hệ sinh thái: loài ngoại lai, khai thác san hô, du lịch thiếu bền vững.",
+      "answers": [
+        { "q": 11, "ans": "traditions", "quote": "it will be difficult for local people to maintain certain traditions", "how": "\"Fewer ___ will be continued ... because of the speed of development\" ↔ \"the speed with which it is taking place is so rapid that it will be difficult ... to maintain certain traditions\"; continued = maintain. Chỗ trống sau \"Fewer\" nên cần danh từ số nhiều." }
+      ],
+      "note": "Đoạn này cũng chứa ý \"Removal of coral may damage the marine habitat\" (câu không có chỗ trống) – đọc để xác nhận mình đang đúng vị trí trong bảng ghi chú."
+    },
+    {
+      "para": "Đoạn 7",
+      "idea": "Việc mở đường ven biển gây hại cảnh quan, nhưng sau đó cán bộ dự án đa dạng sinh học được hỏi ý kiến khi quy hoạch con đường xuyên giữa đảo để tránh vùng cảnh quan đẹp và nơi có thực vật hiếm.",
+      "answers": [
+        { "q": 12, "ans": "plants", "quote": "sites that contain plants only found in a limited number of locations", "how": "\"places with rare ___\" ↔ \"plants only found in a limited number of locations\" (rare = chỉ có ở rất ít nơi); \"Biodiversity officers ensured\" ↔ \"biodiversity project officers were consulted in the planning stages\"." }
+      ]
+    },
+    {
+      "para": "Đoạn 8",
+      "idea": "Đã có thỏa thuận: mọi con đường dự kiến đều phải có báo cáo đánh giá tác động môi trường trước khi thi công, để phát triển mà không phá môi trường.",
+      "answers": [
+        { "q": 13, "ans": "report", "quote": "any proposed road will be subject to a report assessing its environmental impact prior to construction", "how": "\"environmental damage by road construction will be evaluated in a ___\" ↔ \"a report assessing its environmental impact\"; prior to construction = in future, trước khi xây." }
+      ]
+    }
+  ],
+  "tips": [
+    "Hai câu NOT GIVEN (3 và 4) đều có từ khóa xuất hiện trong bài (flights, capital, tourists) nhưng thiếu đúng mối liên hệ mà câu hỏi nêu – đó là kiểu bẫy phổ biến nhất của bài này.",
+    "Với FALSE, hãy tìm câu bài khẳng định điều ngược lại: đoạn 3 (self-sufficient) và đoạn 5 (road system ... greatest impact) là hai câu chốt.",
+    "Bảng ghi chú Transportation/Impact chạy đúng thứ tự đoạn 4 → 8, nên nếu thấy mình phải quay ngược lại là đã lạc vị trí."
+  ]
+}

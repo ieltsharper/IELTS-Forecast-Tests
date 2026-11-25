@@ -1,0 +1,80 @@
+{
+  "step1": "Tiêu đề \"The threat of invasive species\" báo trước một bài môi trường theo kiểu vấn đề – ví dụ – giải pháp: định nghĩa loài xâm lấn → tác hại → vì sao chúng lan nhanh → phân loại mức độ nguy hại (kèm ví dụ sóc xám, sứa lược, bèo tây) → tình hình pháp lý và nhận thức → việc cá nhân có thể làm. Q14–19 (Which paragraph contains...) rải khắp 8 đoạn A–H và KHÔNG theo thứ tự; Q20–23 là hai câu chọn hai đáp án; Q24–26 điền một từ, theo thứ tự bài (đoạn B, D, E).",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["14–19", "Matching information (đoạn A–H)", "Không: phải đọc xong từng đoạn mới gán được", "moved species throughout history, damaged very rapidly, what can be done, lack of research, public awareness, benefit a specific ecosystem"],
+    ["20–21", "Multiple choice chọn 2 (A–E)", "Một phần: đọc nguyên nhân lan truyền ở đoạn C và E", "cargo on ships, global warming, deliberate release"],
+    ["22–23", "Multiple choice chọn 2 (A–E)", "Có: tất cả nằm ở đoạn F", "water hyacinth, nineteenth century, beauty, practical problems"],
+    ["24–26", "Sentence completion (ONE WORD ONLY)", "Có, theo thứ tự bài", "kudzu, south east of the USA, small area, do not disturb, Black Sea jellyfish"]
+  ],
+  "typesNote": "Chỉ có Q24–26 chạy theo thứ tự bài; Q14–19 là dạng phải đọc xong mỗi đoạn mới chốt được, nên kỹ thuật one-shot ở đây là: hết mỗi đoạn, tóm ý chính một câu rồi dò xem câu 14–19 nào khớp.",
+  "walk": [
+    {
+      "para": "Đoạn A",
+      "idea": "Loài xâm lấn là mối đe dọa hàng đầu với động thực vật bản địa (khoảng 42% loài nguy cấp bị ảnh hưởng) và không nhất thiết đến từ nước khác – cá hồi lake trout bản địa ở Great Lakes vẫn là loài xâm lấn ở hồ Yellowstone.",
+      "answers": [],
+      "note": "Đoạn A chỉ định nghĩa, không chứa câu nào trong 14–19. Chi tiết \"does not necessarily originate in another country\" không khớp câu 14 (câu 14 nói về việc con người di chuyển loài suốt lịch sử)."
+    },
+    {
+      "para": "Đoạn B",
+      "idea": "Loài xâm lấn cạnh tranh thức ăn, làm thay đổi chuỗi thức ăn và trên hết là đe dọa đa dạng sinh học – ví dụ dây kudzu biến một sinh cảnh nhiều loài cây thành độc canh ở đông nam nước Mỹ.",
+      "answers": [
+        { "q": 24, "ans": "biodiversity", "quote": "invasive species threaten biodiversity in many habitats", "how": "Câu hỏi: kudzu đã làm giảm ___ của một số vùng ở đông nam nước Mỹ. Bài nói kudzu thay một sinh cảnh \"that had a wide range of plants\" bằng \"a monoculture consisting solely of kudzu\" – tức giảm biodiversity, từ khóa đứng ngay câu trước (\"Above all, invasive species threaten biodiversity\")." }
+      ],
+      "note": "Chỗ trống đi sau \"reduced the\" nên phải là danh từ không đếm được: biodiversity, không phải \"monoculture\" (kudzu làm tăng độc canh, không giảm)."
+    },
+    {
+      "para": "Đoạn C",
+      "idea": "Hiện tượng này không hề mới: con người xưa nay vẫn chuyển loài từ vùng này sang vùng khác, nhưng vận tải nhanh, biến đổi khí hậu và thú cưng được thả ra tự nhiên làm tần suất tăng lên.",
+      "answers": [
+        { "q": 14, "ans": "C", "quote": "Humans have always transferred a variety of species from one region to another", "how": "\"people have moved numerous species across the globe throughout history\" ↔ \"Humans have always transferred a variety of species from one region to another\": throughout history ↔ have always, numerous species ↔ a variety of species. Câu mở đoạn \"The phenomenon is not an exclusively modern one\" đã báo ý này." }
+      ],
+      "note": "Đoạn C cũng là nguồn cho câu 20–21 (đáp án E: \"climate change has enabled some invasive plant species to colonise new areas\" = mở rộng phạm vi do nóng lên toàn cầu). Hai câu này không nằm trong bộ đáp án chính thức của file nên chỉ cần ghi nhận khi đọc."
+    },
+    {
+      "para": "Đoạn D",
+      "idea": "Có ba mức độ nguy hại; mức một là loài chỉ sống trong phạm vi hẹp, không phá vỡ cân bằng sinh thái, thậm chí có nhà khoa học cho rằng còn làm tăng đa dạng; mức hai gây hại cho đúng một loài bản địa, như sóc xám Bắc Mỹ nhập vào Anh năm 1876 khiến sóc đỏ suy giảm.",
+      "answers": [
+        { "q": 19, "ans": "D", "quote": "Some scientists have even argued that in these cases the introduction enhances the diversity of animal and plant life in that specific area", "how": "\"an introduced species may benefit a specific ecosystem\" ↔ \"enhances the diversity of animal and plant life in that specific area\": benefit ↔ enhances the diversity, a specific ecosystem ↔ that specific area. Chữ \"may\" trong câu hỏi khớp với \"Some scientists have even argued\" (mới chỉ là lập luận)." },
+        { "q": 25, "ans": "equilibrium", "quote": "which can maintain themselves in a limited range of habitats without upsetting the ecological equilibrium of the area", "how": "\"remain within a small area and do not disturb the ___ of the surrounding ecosystem\" ↔ \"a limited range of habitats without upsetting the ecological equilibrium\": small area ↔ limited range of habitats, do not disturb ↔ without upsetting. Chỉ điền một từ nên bỏ \"ecological\", lấy \"equilibrium\"." }
+      ]
+    },
+    {
+      "para": "Đoạn E",
+      "idea": "Mức nguy hại thứ ba phá hủy cả hệ sinh thái: loài sứa lược theo tàu vào Biển Đen năm 1982, bùng nổ số lượng chỉ trong sáu năm và làm cá sụt giảm mạnh vì tranh ăn cùng loại sinh vật phù du – tác hại còn lớn hơn cả nước ô nhiễm nặng.",
+      "answers": [
+        { "q": 15, "ans": "E", "quote": "when the invading jellyfish underwent a population explosion in the space of just six years, the entire marine ecosystem was transformed", "how": "\"an ecosystem can be damaged very rapidly\" ↔ \"in the space of just six years, the entire marine ecosystem was transformed\": very rapidly ↔ in the space of just six years, ecosystem damaged ↔ entire marine ecosystem transformed + \"fish numbers declined dramatically\"." },
+        { "q": 26, "ans": "factories", "quote": "The Black Sea has levels of industrial waste which are by international standards exceptionally high", "how": "Bài kết luận \"The jellyfish had a more serious impact on the ecosystem than the heavily polluted water\", và nước ô nhiễm đó đến từ \"industrial waste\" = chất thải nhà máy, nên đáp án chính thức là factories (industrial ↔ factories)." }
+      ],
+      "note": "Câu hỏi 26 in trong sách bị lỗi chữ (\"greater than that of from factories\") và từ factories không xuất hiện nguyên văn trong bài, nên theo luật ONE WORD ONLY đáp án đáng lẽ phải là một từ có sẵn. Đề bài gốc ghi đáp án là factories thì ta vẫn ghi factories, nhưng khi luyện hãy hiểu bản chất: \"industrial waste\" chính là nguồn ô nhiễm được so sánh."
+    },
+    {
+      "para": "Đoạn F",
+      "idea": "Bèo tây (water hyacinth) từ sông Amazon được đưa tới triển lãm New Orleans năm 1884 vì đẹp, rồi lan khắp vùng đông nam nước Mỹ và cả thế giới, làm hỏng động cơ tàu và nghẽn ống làm mát nhà máy điện; tác động lên thực vật bản địa thì hầu như chưa được nghiên cứu.",
+      "answers": [
+        { "q": 17, "ans": "F", "quote": "The impact of the water hyacinth on native water plants is largely unstudied, as is unfortunately the case for most ecosystems invaded by new plant species", "how": "\"a reference to the lack of research on the effects of some invasive species\" ↔ \"is largely unstudied\": lack of research ↔ unstudied, effects ↔ impact. Vế \"as is... the case for most ecosystems\" mở rộng ra nhiều loài, khớp với \"some invasive species\"." }
+      ],
+      "note": "Đoạn F cũng chứa đáp án cho câu 22–23 (vẻ đẹp khiến người ta bỏ qua tác hại; và các rắc rối thực tế như nghẽn ống làm mát, mất điện). Lưu ý phương án \"Scientists recommended its introduction\" là bẫy: bài chỉ nói các nhà thực vật học bị vẻ đẹp của nó thu hút, không ai khuyến nghị nhập về."
+    },
+    {
+      "para": "Đoạn G",
+      "idea": "Ở Mỹ có hơn 7.000 loài ngoại lai đã định cư, ít nhất 15% gây hại; luật pháp thì hiếm hoặc không có, và công chúng ngoài giới khoa học hiểu rất ít về mối đe dọa này nên truyền thông ít nhắc tới.",
+      "answers": [
+        { "q": 18, "ans": "G", "quote": "ordinary people outside the scientific community have a very limited understanding of the threat posed by invasive species", "how": "\"a current lack of public awareness of the problem\" ↔ \"ordinary people... have a very limited understanding of the threat\": public ↔ ordinary people, lack of awareness ↔ very limited understanding." }
+      ],
+      "note": "Bẫy giữa G và H: G nói về việc thiếu luật và thiếu nhận thức (vấn đề), H mới là việc cần làm (giải pháp). Câu 16 hỏi \"what can be done\" nên không chọn G dù G có nhắc legislation."
+    },
+    {
+      "para": "Đoạn H",
+      "idea": "Dù cần hành động ở tầm quốc tế, cá nhân vẫn làm được: trồng cây bản địa, học cách nhận diện và báo cáo loài xâm lấn, thường xuyên vệ sinh quần áo, giày, thuyền, lốp xe và dụng cụ ngoài trời.",
+      "answers": [
+        { "q": 16, "ans": "H", "quote": "Regularly cleaning clothing, boots, boats, tires, and any other equipment regularly used outdoors can remove insects and plant parts", "how": "\"a description of what can be done to restrict the spread of invasive species\" ↔ cả đoạn H liệt kê hành động cụ thể (\"limited action is possible by individuals\", trồng cây bản địa, báo cáo, vệ sinh dụng cụ) nhằm ngăn loài xâm lấn tới nơi mới." }
+      ]
+    }
+  ],
+  "tips": [
+    "Dạng Which paragraph contains... không theo thứ tự, nên đừng cố locate trước: cứ đọc hết một đoạn, tự tóm một câu ý chính rồi mới đối chiếu với danh sách 14–19. Đoạn nào đã bị dùng thì gần như chắc chắn không dùng lại.",
+    "Phân biệt \"vấn đề\" và \"giải pháp\": đoạn G (thiếu luật, thiếu nhận thức) rất dễ bị chọn cho câu 16, nhưng chỉ đoạn H mới nói việc cần làm.",
+    "Các câu điền từ (24–26) đều xoay quanh một cặp paraphrase ngắn: biodiversity ↔ wide range of plants, equilibrium ↔ ecological balance, industrial ↔ factories. Hãy đọc lại chỗ trống xem cần danh từ gì trước khi chép từ gần nhất."
+  ]
+}

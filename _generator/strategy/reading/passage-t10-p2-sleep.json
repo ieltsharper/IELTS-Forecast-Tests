@@ -1,0 +1,83 @@
+{
+  "step1": "Tiêu đề chỉ một chữ \"SLEEP\" nên phải đoán bố cục từ câu hỏi: có REM và NREM, có các stage 1–4, có \"sleep debt\". Mạch bài nhiều khả năng là: những hiểu lầm về giấc ngủ → nhu cầu ngủ theo tuổi → chu kỳ ngủ → REM → NREM bốn giai đoạn → lặp lại chu kỳ → thiếu ngủ. Vậy Q14–17 (TFNG) nằm ở các đoạn đầu A–D, Q18–21 (điền từ) ở đoạn F–G nói về REM và NREM, Q24–26 (ghép đoạn) rải khắp bài.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["14–17", "True / False / Not Given", "Có: từ khóa rõ (previously believed, teenagers, during the night, lack of sleep)", "misconception, 16 hours / 9 hours, as the night progresses, medical conditions"],
+    ["18–21", "Sentence completion (NO MORE THAN THREE WORDS AND/OR A NUMBER)", "Có, theo thứ tự: REM trước, NREM sau", "reduce, similar to those recorded whilst awake, Stage 1, woken from deep sleep"],
+    ["22–23", "Multiple choice chọn TWO letters (A–E)", "Có: tất cả đều về REM nên nằm ở đoạn E–F", "REM, dream, extremities, an hour, brain most relaxed"],
+    ["24–26", "Matching information – đoạn nào chứa ý này (A–I)", "Không: vừa đọc vừa gán", "generations, blood flow redirected, cycle begins again"]
+  ],
+  "typesNote": "Chín đoạn nhưng nội dung chia khối rất rõ (hiểu lầm – tuổi tác – chu kỳ – REM – NREM – lặp lại – sleep debt), nên đọc hết một đoạn là chốt được mọi câu thuộc đoạn đó, kể cả câu ghép đoạn.",
+  "walk": [
+    {
+      "para": "Đoạn A",
+      "idea": "Khoa học còn nhiều điều chưa biết về giấc ngủ; một quan niệm sai đã được sửa là cơ thể hoàn toàn chậm lại khi ngủ – thực tế tim, phổi, dạ dày, tuyến và hạch bạch huyết vẫn hoạt động, nên thiếu ngủ làm miễn dịch yếu đi.",
+      "answers": [
+        { "q": 14, "ans": "TRUE", "quote": "One earlier misconception that has now been revised is that the body completely slows down during sleep", "how": "\"previously believed\" ↔ \"earlier misconception\"; \"biological processes slowed\" ↔ \"the body completely slows down\". Câu hỏi chỉ hỏi NGƯỜI TA TỪNG TIN gì, chứ không hỏi điều đó có đúng không, nên → TRUE. Đây là bẫy hay gặp: đừng vội chọn FALSE chỉ vì bài nói quan niệm đó sai." }
+      ]
+    },
+    {
+      "para": "Đoạn B",
+      "idea": "Một số hệ thống còn hoạt động mạnh hơn khi ngủ: hormone cho cơ bắp và tăng trưởng, sinh tế bào thần kinh mới, và hoạt động của các đường dẫn truyền phục vụ học tập, ghi nhớ trong não.",
+      "answers": []
+    },
+    {
+      "para": "Đoạn C",
+      "idea": "Hiểu lầm thứ hai là càng già càng cần ít ngủ: trẻ sơ sinh cần 16 giờ, thiếu niên 9 giờ, người lớn 8 giờ, nhưng người già không cần ít hơn – họ chỉ ngủ ít hoặc kém sâu hơn, và dễ mắc bệnh ảnh hưởng tới giấc ngủ.",
+      "answers": [
+        { "q": 15, "ans": "NOT GIVEN", "how": "Bài có so sánh số giờ ngủ của thiếu niên và người lớn, và có nói bệnh tật ảnh hưởng giấc ngủ của NGƯỜI GIÀ, nhưng tuyệt nhiên không so sánh mức mất ngủ của thiếu niên với người lớn khi có bệnh → NOT GIVEN. Bẫy ghép hai thông tin có thật thành một so sánh không có trong bài." },
+        { "q": 17, "ans": "FALSE", "quote": "Older people are also more likely to have medical conditions that affect their sleep, such as insomnia, sleep apnoea and heart problems", "how": "Câu hỏi nói thiếu ngủ GÂY RA bệnh tim và bệnh khác; bài nói ngược chiều nhân quả – bệnh (kể cả bệnh tim) là thứ ẢNH HƯỞNG TỚI giấc ngủ → FALSE. Luôn kiểm tra ai là nguyên nhân, ai là hậu quả." },
+        { "q": 24, "ans": "C", "quote": "Whilst it is true that babies need 16 hours compared to 9 hours and 8 hours respectively for teenagers and adults", "how": "\"Differences in sleep patterns between generations\" ↔ đoạn so sánh trẻ sơ sinh, thiếu niên, người lớn và người già → đoạn C." }
+      ],
+      "note": "Đoạn C chứa tới ba câu hỏi (15, 17, 24). Đọc xong đoạn phải dừng lại chốt cả ba rồi mới đi tiếp, đúng tinh thần one-shot."
+    },
+    {
+      "para": "Đoạn D",
+      "idea": "Giấc ngủ diễn ra theo chu kỳ, đi tới đi lui giữa ngủ sâu phục hồi và giai đoạn tỉnh táo hơn có mơ; càng về khuya càng dành nhiều thời gian cho giấc ngủ mơ nhẹ.",
+      "answers": [
+        { "q": 16, "ans": "FALSE", "quote": "As the night progresses, you spend more time in a lighter dream sleep", "how": "Câu hỏi nói về đêm giấc ngủ CÀNG SÂU; bài nói càng về sau càng NHẸ hơn → FALSE. Từ khóa định vị là \"during the night\" ↔ \"As the night progresses\"." }
+      ]
+    },
+    {
+      "para": "Đoạn E",
+      "idea": "Giấc ngủ chia hai loại REM và NREM: REM là lúc ta mơ, mỗi đêm 3–5 đợt kéo dài từ 5 phút đến hơn một giờ, hoạt động cơ thể tăng lên – thở nhanh nông, nhịp tim và huyết áp tăng, ngón tay ngón chân có thể giật.",
+      "answers": [],
+      "note": "Hai câu 22–23 (chọn TWO letters) nằm ở đây: B (\"REM sleep is when you dream\") và C (\"fingers and toes may twitch\" = tay chân cử động không chủ ý). Bẫy D: mỗi ĐỢT REM có thể kéo dài tới hơn một giờ, chứ bài không nói tổng cộng khoảng một giờ mỗi đêm; bẫy E ngược hẳn vì đoạn F nói REM là lúc não hoạt động mạnh nhất; A không được nhắc tới."
+    },
+    {
+      "para": "Đoạn F",
+      "idea": "REM quan trọng nhất với não: đây là lúc não hoạt động mạnh nhất, xử lý cảm xúc và ký ức, giải tỏa căng thẳng, kích hoạt vùng học hỏi kỹ năng; sóng não lúc REM giống như khi thức.",
+      "answers": [
+        { "q": 18, "ans": "stress", "quote": "processing emotions and memories and relieving stress", "how": "\"help reduce ___\" ↔ \"relieving stress\"; reduce ↔ relieve. Chủ ngữ \"it\" trong đoạn chính là the brain trong giấc ngủ REM." },
+        { "q": 19, "ans": "(the) brain waves", "quote": "the brain waves measured during REM sleep are similar to those measured when awake", "how": "\"___ are similar to those recorded whilst awake\" ↔ gần như nguyên văn, recorded ↔ measured; đáp án là (the) brain waves, dạng số nhiều khớp với động từ \"are\"." }
+      ]
+    },
+    {
+      "para": "Đoạn G",
+      "idea": "NREM là giấc ngủ không mơ gồm bốn giai đoạn ngày càng sâu, hoạt động cơ thể giảm dần ngược với REM: stage 1 dễ bị đánh thức, stage 2 ngủ nông khoảng 20 phút, stage 3–4 ngủ sâu, máu được chuyển từ não sang cơ lớn để phục hồi, và bị đánh thức đột ngột ở stage 4 gây mất phương hướng.",
+      "answers": [
+        { "q": 20, "ans": "(easily) woken", "quote": "This period generally lasts between 5 and 10 minutes, during which time you can be woken easily", "how": "\"you can be ___ with little effort\" ↔ \"you can be woken easily\"; with little effort ↔ easily." },
+        { "q": 21, "ans": "disorientation", "quote": "People woken quickly from stage 4 sleep often feel a sense of disorientation", "how": "\"Suddenly being woken from deep sleep can cause ___\" ↔ \"woken quickly from stage 4 sleep often feel a sense of disorientation\"; suddenly ↔ quickly, deep sleep ↔ stage 4." },
+        { "q": 25, "ans": "G", "quote": "Blood flow is redirected from your brain to your large muscles allowing them to mend any damage", "how": "\"Brain activity is limited as resources are diverted\" ↔ \"Your brain has slowed right down\" + \"Blood flow is redirected from your brain to your large muscles\"; resources diverted ↔ blood flow redirected → đoạn G." }
+      ],
+      "note": "Đoạn G rất dài và chứa nhiều con số (5–10 phút, 20 phút, stage 1–4). Chỉ stage 1 mới là \"woken easily\", còn stage 4 là \"difficult to awake\" – đừng lấy nhầm cho câu 20."
+    },
+    {
+      "para": "Đoạn H",
+      "idea": "Khoảng một tiếng rưỡi sau khi ngủ, cơ thể đi từ stage 4 ngược về stage 2 rồi sang REM và chu kỳ bắt đầu lại; NREM chiếm khoảng 75% giấc ngủ, tức khoảng sáu trong tám giờ.",
+      "answers": [
+        { "q": 26, "ans": "H", "quote": "then into REM sleep, before the cycle begins again", "how": "\"Repetition of the cycle\" ↔ \"before the cycle begins again\" → đoạn H. Đoạn D cũng nói \"cycles\" nhưng chỉ giới thiệu khái niệm, không nói về việc lặp lại chu kỳ." }
+      ]
+    },
+    {
+      "para": "Đoạn I",
+      "idea": "Ngủ thiếu đều đặn dù chỉ một giờ cũng tạo \"sleep debt\" gây buồn ngủ ban ngày, khó tập trung, cáu kỉnh, giảm năng suất và dễ tai nạn; ngủ trưa giúp bù phần nào nhưng không nên ngủ sau 3 giờ chiều hay quá 30 phút.",
+      "answers": []
+    }
+  ],
+  "tips": [
+    "Câu 14 là mẫu bẫy kinh điển: bài nói \"đó là một quan niệm sai đã được sửa\" nhưng câu hỏi chỉ hỏi NGƯỜI TA TỪNG TIN như vậy, nên đáp án vẫn là TRUE.",
+    "Câu 17 đảo chiều nhân quả (bệnh ảnh hưởng giấc ngủ, không phải thiếu ngủ gây bệnh); câu 15 ghép hai dữ kiện có thật thành so sánh không tồn tại. Gặp TFNG là phải soi chủ thể và chiều nhân quả.",
+    "REM và NREM luôn trái ngược nhau (REM: hoạt động tăng, não mạnh nhất; NREM: hoạt động giảm, não chậm lại). Nhớ cặp đối lập này là làm nhanh cả câu 18–23."
+  ]
+}

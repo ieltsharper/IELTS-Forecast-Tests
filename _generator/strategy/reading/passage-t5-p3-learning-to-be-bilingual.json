@@ -1,0 +1,90 @@
+{
+  "step1": "Tiêu đề \"Learning to be bilingual\" cùng sapo \"Dr Chisato Danjo... examines the bilingual family home\" cho biết đây là bài nghiên cứu viết ở ngôi thứ nhất về gia đình song ngữ, nên sẽ có: giới thiệu phương pháp OPOL và nghi ngờ của tác giả → các phát hiện (mẹ – tiếng Nhật, việc sửa lỗi, từ lai \"aisukurimu\", cuộc thương lượng giữa hai anh em) → bàn luận và kết luận. Q27–32 là trắc nghiệm theo thứ tự bài nên bám đoạn 1–4; Q33–36 là tóm tắt điền từ trong bảng, chắc chắn nằm gọn trong đoạn kể chuyện hai anh em (đoạn 5); Q37–40 là Yes/No/Not Given rơi vào phần bàn luận cuối bài.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["27–32", "Multiple choice (A–D), theo thứ tự bài", "Có: mỗi câu đã chỉ rõ đoạn hoặc đối tượng", "parents speak different languages, received wisdom, the mothers, the children in her study, correcting children, 'ice cream'"],
+    ["33–36", "Summary completion với bảng từ A–I", "Có: cả bốn câu nằm ở đoạn kể về hai anh em", "little brother, toys, communication, gentler polite language, Japanese culture, as her brother"],
+    ["37–40", "Yes / No / Not Given (ý kiến người viết)", "Một phần: từ khóa rõ nhưng phải so với quan điểm tác giả", "only one language, own children, favoured by many parents, develop a preference"]
+  ],
+  "typesNote": "Cả ba dạng đều chạy theo thứ tự bài, nên đọc một lượt từ đầu tới cuối là đủ: đến đoạn nào có bằng chứng thì chốt câu của đoạn đó rồi đi tiếp.",
+  "walk": [
+    {
+      "para": "Đoạn 1",
+      "idea": "Cha mẹ nói hai thứ tiếng thường muốn con học cả hai và ý thức rằng môi trường gia đình là then chốt; phương pháp OPOL (mỗi cha/mẹ một ngôn ngữ) nhấn mạnh sự nhất quán, từ đó sinh ra niềm tin rằng không bao giờ được trộn ngôn ngữ – điều mà nghiên cứu của tác giả cho là một lầm tưởng.",
+      "answers": [
+        { "q": 27, "ans": "B", "quote": "They understand that the family setting they create is central to this, and seek ways to ensure their children thrive bilingually", "how": "\"realise the importance of their role in their children's language learning\" ↔ \"understand that the family setting they create is central to this\". A sai vì \"seek ways\" không có nghĩa là \"constantly research\"; C (ưu tiên việc học của con hơn của mình) không hề được nhắc; D sai vì OPOL chỉ được gọi là \"one of the best-known approaches\", không phải dễ áp dụng nhất." },
+        { "q": 28, "ans": "C", "quote": "But this creates the myth that mixing languages should always be avoided. My recent study... would suggest that this received wisdom is just that: a myth", "how": "\"received wisdom\" = điều ai cũng mặc nhiên tin; tác giả dùng nó để nói nguyên tắc \"không được trộn ngôn ngữ\" của OPOL là sai → C (\"one generally accepted principle of OPOL is incorrect\"). D sai vì tác giả nói nghiên cứu của mình thuộc \"a new wave of multilingualism studies\" (có nghiên cứu, không thiếu); B là chính điều tác giả bác bỏ." }
+      ],
+      "note": "Câu dài mang đáp án Q28: xương sống là \"My recent study... would suggest that this received wisdom is just that: a myth\" (AI + CHO THẤY GÌ). Mệnh đề chen giữa (\"part of a new wave of multilingualism studies\") chỉ bổ sung thông tin về nghiên cứu, và cụm \"just that: a myth\" quay lại chữ \"myth\" ở câu ngay trước – nối hai câu này lại là ra đáp án."
+    },
+    {
+      "para": "Đoạn 2",
+      "idea": "Vì các bà mẹ Nhật thạo cả hai thứ tiếng còn các ông bố chỉ biết sơ tiếng Nhật, tiếng Anh thành ngôn ngữ chính, nên các mẹ phải tạo thêm khoảng thời gian riêng dùng tiếng Nhật; từ đó trẻ gắn \"tiếng Nhật\" với \"mẹ\" và dùng nó theo những cách vượt ra ngoài chức năng ngôn ngữ thông thường.",
+      "answers": [
+        { "q": 29, "ans": "A", "quote": "This made English the primary language of communication between the parents and outside the home. For this reason, the mothers were careful to carve out additional space for more sustained Japanese language learning with their children", "how": "\"compensated for the fact that their children were exposed to more English than Japanese\" ↔ \"English the primary language... For this reason... carve out additional space for... Japanese\": compensated ↔ for this reason + additional space. C đảo nhân quả (mục đích là học tiếng Nhật, không phải để có thêm thời gian bên con); B và D không có trong bài." },
+        { "q": 30, "ans": "D", "quote": "they adopted a broader behavioural repertoire than that which is usually associated with a language", "how": "\"used language in a way that is uncommon\" ↔ \"a broader... repertoire than that which is usually associated with a language\": uncommon ↔ broader than usually associated. Ví dụ đi kèm là dùng tiếng Nhật để dỗ mẹ hoặc từ chối nói tiếng Nhật để phản kháng. A sai vì bài không nói trẻ chỉ dùng tiếng Nhật với mẹ; C là bẫy suy diễn từ chữ \"dispute\"." }
+      ],
+      "note": "Chữ \"the dispute was not related to language\" khiến phương án C (\"argued about things that would be unimportant for monolingual children\") nghe có lý, nhưng bài không so sánh trẻ song ngữ với trẻ đơn ngữ về nội dung tranh cãi."
+    },
+    {
+      "para": "Đoạn 3",
+      "idea": "OPOL yêu cầu cha mẹ giám sát và sửa khi con trộn ngôn ngữ, nhưng thực tế cha mẹ nói ngôn ngữ thiểu số thường cũng song ngữ nên vẫn hiểu con, và họ thấy việc sửa liên tục là phiền – nhất là khi con khó chịu – nên ưu tiên cuộc trò chuyện có ý nghĩa.",
+      "answers": [
+        { "q": 31, "ans": "D", "quote": "many parents speaking the minority language are bilingual themselves - so they understand what their children are saying even when they do mix the two", "how": "\"Parents are less likely to do it if they speak both languages\" ↔ \"are bilingual themselves - so they understand what their children are saying even when they do mix\": hiểu được thì không cần sửa. B ngược hẳn (\"The parents believe it is a lot more important to have a meaningful conversation\"); C sai vì OPOL lại chính là phương pháp đòi phải sửa." }
+      ],
+      "note": "Phương án A (\"usually avoided if it causes bad feeling\") là bẫy sát nghĩa nhất: bài có nhắc trẻ \"show annoyance at being corrected\", nhưng chữ \"usually\" quá mạnh và đó chỉ là một trường hợp (\"particularly the case\"), trong khi lý do nêu trước tiên và rõ nhất là cha mẹ song ngữ nên vẫn hiểu con."
+    },
+    {
+      "para": "Đoạn 4",
+      "idea": "Khó hơn nữa là khi trẻ dùng thứ ngôn ngữ không xếp được vào bên nào: một bé gọi hai cây kem là \"aisukurimuzu\" – phát âm kiểu Nhật nhưng thêm đuôi số nhiều kiểu Anh, tức là tạo ra một dạng nằm giữa hai ngôn ngữ.",
+      "answers": [
+        { "q": 32, "ans": "D", "quote": "But what if a child uses language that cannot readily be categorised as either one language or the other?... The child had created something in between", "how": "Câu mở đoạn đã nêu thẳng vấn đề: không phân loại được là tiếng nào → D (\"it may be difficult to distinguish which language a bilingual child is using\"). C (\"invent new word forms\") mô tả đúng hiện tượng nhưng không phải điều ví dụ được đưa ra để chứng minh; B (thử thách cha mẹ) và A (ít bối rối hơn trẻ khác) không có trong bài." }
+      ],
+      "note": "Bẫy C và D rất gần nhau. Hãy bám vào câu hỏi: \"to show that\" = mục đích tác giả nêu ví dụ, mà mục đích đó được viết ngay ở câu mở đoạn, không phải ở chi tiết cái từ lai."
+    },
+    {
+      "para": "Đoạn 5",
+      "idea": "Ví dụ thứ hai: bé gái sáu tuổi muốn mượn đồ chơi của em trai bốn tuổi, bị từ chối thẳng, liền huy động toàn bộ vốn giao tiếp – hạ giọng xuống mức lịch sự, giả sắp khóc, rồi chuyển từ tiếng Anh sang tiếng Nhật kèm các yếu tố văn hóa Nhật như kính ngữ, quan hệ phụ thuộc và bổn phận chăm sóc của người anh – và bé đã thành công.",
+      "answers": [
+        { "q": 33, "ans": "H", "quote": "Following firm rejections by her brother", "how": "\"Faced with her little brother's ___ to let her play with his toys\" ↔ \"firm rejections by her brother\": refusal = rejection. Từ F (agreement) ngược nghĩa, D (misunderstandings) không có." },
+        { "q": 34, "ans": "C", "quote": "the girl drew on her communicative repertoire to convince him", "how": "\"used all of her communication ___ to change his mind\" ↔ \"drew on her communicative repertoire to convince him\"; repertoire ở đây là kho cách nói, tức strategies. B (attempts) nghe hợp văn phạm nhưng \"communication attempts\" không phải thứ người ta \"use all of\" để thuyết phục, và câu cuối đã dành chữ attempts rồi." },
+        { "q": 35, "ans": "A", "quote": "she shifted from an authoritative demand to a softer and humbler appeal. She rephrased the question by using various polite forms", "how": "\"she expressed her ___ in gentler, more polite language\" ↔ \"shifted from an authoritative demand to a softer and humbler appeal\": điều bé nói ra là một lời yêu cầu (demand/appeal/question) → request." },
+        { "q": 36, "ans": "E", "quote": "an assumed obligation to care on the part of the brother", "how": "\"reminding him of his ___ to her as her brother\" ↔ \"an assumed obligation to care on the part of the brother\": obligation ↔ responsibility." }
+      ],
+      "note": "Bốn chỗ trống đều nằm trong một đoạn và theo đúng trình tự câu chuyện: bị từ chối → dùng chiến lược → nói lịch sự hơn → viện bổn phận. Với dạng bank, luôn kiểm tra từ loại: cả bốn chỗ đều cần danh từ nên phải dựa vào nghĩa chứ không dựa vào ngữ pháp."
+    },
+    {
+      "para": "Đoạn 6",
+      "idea": "Các ví dụ cho thấy con người nói chung dùng ngôn ngữ rất sáng tạo và có chủ đích: dù song ngữ hay không, ai cũng chọn trong vốn của mình thứ phục vụ mục đích tốt nhất, kể cả giọng điệu, nét mặt và ngôn ngữ cơ thể.",
+      "answers": [
+        { "q": 37, "ans": "YES", "quote": "Whether bilingual or not, we all constantly select from our repertoire anything that will best serve our purpose", "how": "\"Even people who speak only one language know how to adapt their way of communicating according to the situation\" ↔ \"Whether bilingual or not, we all constantly select... anything that will best serve our purpose\", kèm ví dụ nhờ hàng xóm giúp (giọng thân thiện, nét mặt, cử chỉ) → tác giả khẳng định, YES." }
+      ]
+    },
+    {
+      "para": "Đoạn 7",
+      "idea": "Vốn ngôn ngữ của mỗi người được hình thành từ ý nghĩa tích lũy suốt đời, và cách dùng ngôn ngữ lại định hình chính ý nghĩa đó; OPOL trong gia đình tạo ra ý nghĩa riêng mà trẻ tận dụng triệt để.",
+      "answers": []
+    },
+    {
+      "para": "Đoạn 8",
+      "idea": "OPOL được ưa chuộng vì thông điệp đơn giản \"cứ áp dụng nhất quán\", nhưng việc trẻ chủ động điều chỉnh và thương lượng vốn ngôn ngữ của mình khiến niềm tin \"trộn ngôn ngữ là xấu\" trở nên đáng ngờ.",
+      "answers": [
+        { "q": 39, "ans": "NO", "quote": "The popularity of OPOL amongst parents rests on the simplicity of its message, which is that it should be applied consistently", "how": "Câu hỏi nói OPOL được ưa chuộng vì nó khuyến khích chuyển đổi ngôn ngữ khi cần; bài nói ngược lại: nó được ưa chuộng vì thông điệp đơn giản là phải áp dụng NHẤT QUÁN (tức không chuyển đổi) → NO. Đây là bẫy lấy đúng lý do (\"popularity\") nhưng gắn sai nội dung." }
+      ]
+    },
+    {
+      "para": "Đoạn 9",
+      "idea": "Song ngữ không chỉ là biết nói hai thứ tiếng; siết chặt tính nhất quán của OPOL có thể kìm hãm năng lực và sự sáng tạo ngôn ngữ của trẻ, đồng thời hạn chế cả khả năng bộc lộ vốn song ngữ của cha mẹ.",
+      "answers": [
+        { "q": 38, "ans": "NOT GIVEN", "how": "Đọc hết bài không có câu nào nói về việc những đứa trẻ lớn lên trong gia đình OPOL sau này có áp dụng OPOL cho con mình hay không. Đoạn 9 chỉ nói tới cha mẹ ở hiện tại (\"their parents' ability to reveal their own bilingual skills\"), không nói tới thế hệ sau." },
+        { "q": 40, "ans": "NOT GIVEN", "how": "Bài chỉ bàn việc trẻ trộn ngôn ngữ một cách linh hoạt và sáng tạo, không ở đâu nói trẻ rốt cuộc sẽ thiên về một ngôn ngữ. Việc đoạn 2 nói trẻ gắn tiếng Nhật với mẹ không đồng nghĩa với \"develop a preference for one of the languages\"." }
+      ],
+      "note": "Hai câu NOT GIVEN đều nói về tương lai hoặc kết quả lâu dài – thứ mà một bài trình bày nghiên cứu hiện tại thường không đề cập. Khi gặp câu kiểu \"will go on to...\", \"eventually develop...\" mà bài không có mốc thời gian tương lai, khả năng NOT GIVEN rất cao."
+    }
+  ],
+  "tips": [
+    "Với trắc nghiệm hỏi \"the writer uses X to show/illustrate\", đáp án nằm ở câu nêu vấn đề (thường là câu mở đoạn), không nằm ở chi tiết của ví dụ – xem Q32.",
+    "Yes/No/Not Given ở bài này đo quan điểm tác giả. Q39 là bẫy kinh điển: giữ nguyên chủ đề (vì sao OPOL phổ biến) nhưng đổi nội dung thành điều ngược lại, nên là NO chứ không phải NOT GIVEN.",
+    "Dạng summary có bảng từ (33–36) hầu như luôn gói gọn trong một đoạn và theo đúng trình tự đoạn đó: tìm được câu chuyện là điền một lèo, không cần quét cả bài."
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "step1": "Tiêu đề \"Conscious and Unconscious Thought\" báo bài tâm lý học so sánh tư duy có ý thức và vô thức. Đoán mạch bài: Freud và vô thức → câu nói của Whitehead và khái niệm incubation → thí nghiệm ở Amsterdam → thí nghiệm ở Virginia → kết luận về vấn đề phức tạp → giấc mơ và REM → mơ mộng ban ngày và các rào cản tự đặt ra. Q14–17 (matching people) chỉ chốt được khi đọc tới tên từng người; Q18–20 là summary theo thứ tự ba đoạn 2–4; Q21–26 (TFNG) nằm ở nửa sau bài.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["14–17", "Matching features – tên người (A–F)", "Có một phần: cứ gặp tên người là dừng lại đối chiếu", "Whitehead, Dijksterhuis, Wilson, Walker, Goleman, Gardner"],
+    ["18–20", "Summary completion (NO MORE THAN TWO WORDS)", "Có, theo thứ tự bài", "Whitehead, Amsterdam, unconnected, Virginia, selection"],
+    ["21–26", "True / False / Not Given", "Có, theo thứ tự bài", "complex problems, resting before sleep, dreamless sleep, memory test, daydreams, own barriers"]
+  ],
+  "typesNote": "Mỗi khi đọc tới một cái tên, hãy hỏi ngay \"người này nói/làm điều gì?\" rồi gán cho câu 14–17 phù hợp, vì cả bốn câu đều quy về một người xuất hiện đúng một lần.",
+  "walk": [
+    {
+      "para": "Đoạn 1",
+      "idea": "Giới khoa học và nghệ thuật từ lâu đã biết đến vô thức: Freud cho rằng phần lớn động cơ thật nằm dưới mức ý thức, còn những người cho rằng Freud phóng đại vẫn coi vô thức là thứ nên học cách kiểm soát và tận dụng.",
+      "answers": []
+    },
+    {
+      "para": "Đoạn 2",
+      "idea": "Whitehead phản bác lời khuyên \"hãy nghĩ kỹ về việc mình đang làm\": những đột phá sáng tạo lớn đến khi ta tạm gác vấn đề sang một bên để vô thức đưa ra lời giải – quá trình gọi là incubation.",
+      "answers": [
+        { "q": 17, "ans": "A", "quote": "some of the greatest breakthroughs in creativity occur when a problem is consciously shelved for a while", "how": "\"ideas which are more innovative\" ↔ \"breakthroughs in creativity\"; \"temporarily put a problem aside\" ↔ \"consciously shelved for a while\". Người nói là Whitehead = A." },
+        { "q": 18, "ans": "incubation", "quote": "This is a process which psychoanalysts call 'incubation'", "how": "Tóm tắt viết \"gave support for the idea of ___ a term for people deliberately ignoring a problem\"; chữ \"a term\" báo rằng chỗ trống là TÊN GỌI của quá trình ↔ \"a process which psychoanalysts call 'incubation'\"." }
+      ],
+      "note": "Đừng điền \"unconscious mind\" cho Q18: chỗ trống cần một thuật ngữ, và chính bài đóng khung chữ incubation trong ngoặc kép."
+    },
+    {
+      "para": "Đoạn 3",
+      "idea": "Nghiên cứu mới của Ap Dijksterhuis (Amsterdam): sinh viên giải các vấn đề đời thường phức tạp, nhóm bị phân tâm bởi một nhiệm vụ không liên quan lại ra quyết định tốt hơn nhóm được nghĩ kỹ.",
+      "answers": [
+        { "q": 19, "ans": "task", "quote": "they were distracted by an irrelevant task whilst making a decision", "how": "\"carrying out an unconnected ___\" ↔ \"an irrelevant task\"; unconnected = irrelevant. Chỉ cần một từ: task." }
+      ]
+    },
+    {
+      "para": "Đoạn 4",
+      "idea": "Thí nghiệm của Timothy Wilson (Virginia): người chọn áp phích ngay lập tức lại hài lòng hơn người cân nhắc kỹ ưu nhược điểm – cân nhắc có ý thức dẫn tới quyết định kém hơn.",
+      "answers": [
+        { "q": 20, "ans": "posters", "quote": "Participants were presented with five posters and asked to choose one to take home", "how": "\"make a selection from a number of different ___\" ↔ \"presented with five posters and asked to choose one\". Dùng số nhiều posters vì có \"a number of different\"." }
+      ],
+      "note": "Thí nghiệm này đo mức HÀI LÒNG chủ quan (\"how satisfied they were\"), không đo đúng/sai khách quan – nhớ điều đó để không chọn sai ở các câu TFNG."
+    },
+    {
+      "para": "Đoạn 5",
+      "idea": "Kết luận trái trực giác: vấn đề càng phức tạp thì tư duy có ý thức càng ít giúp được, vì phải xử lý quá nhiều thông tin, nên hãy để vô thức lo.",
+      "answers": [
+        { "q": 21, "ans": "TRUE", "quote": "the more complex a problem is, the less likely it becomes that conscious thought can contribute much", "how": "Câu hỏi nói vô thức giúp ta nhiều hơn ý thức với vấn đề phức tạp ↔ cấu trúc so sánh kép \"the more complex... the less likely... conscious thought can contribute\" cộng với \"you should let the unconscious deal with it\"." }
+      ]
+    },
+    {
+      "para": "Đoạn 6",
+      "idea": "Giấc mơ gắn với REM giúp tăng sáng tạo: thí nghiệm của Matthew Walker (Harvard) cho thấy người được đánh thức ngay sau giấc ngủ REM giải ô chữ tốt hơn 32% so với người đánh thức sau giấc ngủ không mơ.",
+      "answers": [
+        { "q": 14, "ans": "D", "quote": "if you want to enhance unconscious problem-solving, you should try to think about your problems immediately after dreaming", "how": "\"a particular point in the sleep cycle\" ↔ \"immediately after REM sleep\"; đây là kết quả thí nghiệm của Matthew Walker = D. Bẫy: Dijksterhuis (B) và Wilson (C) cũng làm thí nghiệm nhưng không liên quan đến giấc ngủ." },
+        { "q": 22, "ans": "NOT GIVEN", "how": "Bài nói về việc ngủ, mơ và thời điểm tỉnh dậy, nhưng không có câu nào về việc NGHỈ NGƠI TRƯỚC KHI đi ngủ. Bẫy: thấy \"sleep\" khớp là vội chọn TRUE." },
+        { "q": 23, "ans": "FALSE", "quote": "REM awakenings provided a 32 per cent advantage in the number of puzzles solved, compared with non-REM awakenings", "how": "\"dreamless sleep\" ↔ \"sleep with no dreams\"/non-REM; bài nói nhóm REM giải được NHIỀU HƠN 32%, tức ngược với câu hỏi nên FALSE." },
+        { "q": 24, "ans": "FALSE", "quote": "then asked them to solve crossword puzzles", "how": "Câu hỏi nói nhóm Walker dùng bài kiểm tra TRÍ NHỚ; bài nói rõ họ cho giải ô chữ (đo khả năng giải vấn đề) – mâu thuẫn." }
+      ],
+      "note": "Câu thí nghiệm rất dài: xương sống là \"Walker and colleagues woke up half of their subjects... and the other half... and then asked them to solve crossword puzzles\". Hai vế \"immediately after REM sleep\" / \"just after sleep with no dreams\" là hai nhóm đối chứng; câu kế tiếp mới đưa kết quả so sánh (32 per cent advantage) – đó là chỗ chốt Q23."
+    },
+    {
+      "para": "Đoạn 7",
+      "idea": "Không cần ngủ mới dùng được vô thức: mơ mộng ban ngày cũng hữu ích; Goleman khuyên nhận diện và gạt bỏ sự tự kiểm duyệt, còn Gardner khuyên thoát khỏi lối làm việc rập khuôn để tin vào vô thức.",
+      "answers": [
+        { "q": 15, "ans": "F", "quote": "suggests that we free ourselves from the straitjacket of always doing things the same way", "how": "\"change their general behaviour patterns\" ↔ \"free ourselves from... always doing things the same way\"; người nói là Howard Gardner = F." },
+        { "q": 16, "ans": "E", "quote": "urges us to be more aware of, and discount, a key obstacle that the conscious mind imposes on the unconscious: that of self-censorship", "how": "\"try to ignore negative thoughts\" ↔ \"discount... self-censorship\", tức những giọng nói kiểu \"they'll think I'm foolish\". Người nói là Daniel Goleman = E; dễ nhầm với Gardner (F) vì hai người đứng sát nhau trong cùng một đoạn." },
+        { "q": 25, "ans": "NOT GIVEN", "how": "Bài khen cả giấc mơ khi ngủ (đoạn 6) lẫn mơ mộng ban ngày (đoạn 7) nhưng không hề SO SÁNH cái nào hữu ích hơn. Bẫy so sánh hơn: \"more helpful than\" là do câu hỏi thêm vào." },
+        { "q": 26, "ans": "TRUE", "quote": "keeping you imprisoned within the boundaries of what is deemed acceptable", "how": "\"create their own barriers\" ↔ sự tự kiểm duyệt do chính tâm trí có ý thức dựng lên (\"a key obstacle that the conscious mind imposes\") và giam ta trong ranh giới của cái được coi là chấp nhận được." }
+      ]
+    }
+  ],
+  "tips": [
+    "Matching people: gán ngay khi gặp tên, vì hai tên cuối (Goleman và Gardner) nằm liền nhau trong một đoạn và rất dễ đảo nhầm.",
+    "Hai câu NOT GIVEN ở bài này đều do câu hỏi thêm một phép so sánh hoặc một tình huống mới (resting before sleep, daydreams more helpful than dreams) – bài không bao giờ nói điều đó.",
+    "Đừng lẫn hai thí nghiệm: Amsterdam = nhiệm vụ gây phân tâm, Virginia = chọn áp phích. Mỗi thí nghiệm có một chỗ trống riêng trong summary."
+  ]
+}

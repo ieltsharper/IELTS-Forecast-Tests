@@ -1,0 +1,62 @@
+{
+  "step1": "Tiêu đề \"Why are we ticklish?\" và sapo (\"a scientific mystery\") cho biết bài đi tìm lời giải cho việc vì sao con người bị nhột. Đoán mạch bài: bí ẩn lâu đời của các nhà tư tưởng → phân loại hai kiểu nhột → nhột như hành vi gắn kết xã hội → không phải ai cũng thích bị nhột (kể cả tra tấn) → giả thuyết nhột là phản xạ tự vệ. Q1–5 là Matching Headings nên mỗi đoạn một câu; Q6–7 (MCQ) nằm ở đoạn A, Q8–9 ở đoạn B; Q10–13 điền từ chạy theo thứ tự đoạn A → D.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["1–5", "Matching Headings (i–vii) cho đoạn A–E", "Không, phải đọc xong từng đoạn mới chốt", "defence, two types, bonding, not ticklish, mystery, infants, not everyone enjoys"],
+    ["6–9", "Multiple choice (A–D)", "Có, nhờ từ khóa", "scientists and philosophers, causes laughter, knismesis, most ticklish areas / nerves"],
+    ["10–13", "Sentence completion (ONE WORD ONLY)", "Có, theo thứ tự bài", "sensitivity to touch, back away / twitching, parent and child, torture"]
+  ],
+  "typesNote": "Chiến thuật one-shot: đọc hết một đoạn thì chốt luôn heading của đoạn đó cùng mọi câu MCQ và điền từ nằm trong đoạn, rồi đi tiếp, không quay lại.",
+  "walk": [
+    {
+      "para": "Đoạn A",
+      "idea": "Nhột là đặc điểm chung của gần như mọi người nhưng vẫn là bí ẩn kéo dài hàng thế kỷ: nó có vẻ vô dụng, không thể tự làm mình nhột, và việc nhạy cảm với chạm lại gây ra tiếng cười.",
+      "answers": [
+        { "q": 1, "ans": "v", "quote": "it is also a biological and psychological mystery that has intrigued scientists and philosophers for centuries", "how": "Ý chính của đoạn là một bí ẩn tồn tại nhiều thế kỷ (Aristotle, Francis Bacon, Darwin) ↔ heading v \"The centuries-old mystery of why we are ticklish\"." },
+        { "q": 6, "ans": "D", "quote": "particularly as it appears to be an entirely useless trait", "how": "\"interested many scientists and philosophers because\" ↔ câu trong bài; \"useless trait\" = không có công dụng thực tế ↔ D. Bẫy B (\"varies from person to person\") lấy từ \"to varying degrees\" nhưng đó không phải lý do khiến giới khoa học tò mò; A và C không được nói đến." },
+        { "q": 7, "ans": "A", "quote": "The element of laughter may therefore be evidence that being ticklish is more of a psychological or social phenomenon than a biological one", "how": "Câu hỏi \"the fact that tickling causes laughter implies that\" ↔ \"The element of laughter may therefore be evidence that...\"; \"psychological or social... rather than biological\" ↔ A. B trái ngược hẳn (bài bác bỏ cách giải thích thuần thể chất); C (phòng vệ trước kẻ săn mồi) là của đoạn E; D không có." },
+        { "q": 10, "ans": "laughter", "quote": "who have been confused by the strange fact that a sensitivity to touch should prompt laughter", "how": "\"questioned why the sensitivity to touch encourages ___\" ↔ \"a sensitivity to touch should prompt laughter\"; encourage ↔ prompt. Chỉ một từ: laughter." }
+      ],
+      "note": "Heading iv (\"People who are not ticklish\") là bẫy cho đoạn A vì có \"almost everybody\", nhưng bài không bàn về người không bị nhột."
+    },
+    {
+      "para": "Đoạn B",
+      "idea": "Ngoài cười, nhột còn gây giật người, nổi da gà, rụt người lại; và có hai loại nhột: knismesis (ngứa nhẹ) và gargalesis (nhột mạnh gây cười).",
+      "answers": [
+        { "q": 2, "ans": "ii", "quote": "These are all evident to varying degrees in the two categories of tickling: knismesis and gargalesis", "how": "Cả đoạn dành để phân biệt hai loại nhột ↔ heading ii \"Two types of tickling\"." },
+        { "q": 8, "ans": "B", "quote": "knismesis, refers to a mild but irritating sensation and is more like a 'moving itch'", "how": "\"What defines knismesis\" ↔ định nghĩa ngay sau tên; \"mild\" = gentle, \"moving itch\" = giống cảm giác ngứa ↔ B. A sai vì chiếc lông vũ chỉ là ví dụ so sánh (\"rather like\"), không phải định nghĩa; C (rụt ra xa) là phản ứng chung với nhột nói chung; D sai vì bài nói cảm giác có thấy, chỉ là nhẹ." },
+        { "q": 9, "ans": "C", "quote": "these areas that are the most vulnerable to tickling are not the parts of the human body with the most nerves", "how": "\"the areas... most ticklish\" ↔ \"areas that are the most vulnerable to tickling\"; đáp án C lặp đúng ý \"not the parts with the most nerves\". Bẫy D đảo ngược: bài so sánh dây thần kinh liên quan đến xúc giác (touch), không phải đau (pain); B chỉ lấy lại từ \"vulnerable\" mà không nói gì thêm." },
+        { "q": 11, "ans": "involuntary", "quote": "other common responses include involuntary twitching, goosebumps, and a rapid withdrawal from the tickler", "how": "\"back away\" ↔ \"a rapid withdrawal from the tickler\"; từ đứng ngay trước \"twitching\" trong bài là involuntary." }
+      ]
+    },
+    {
+      "para": "Đoạn C",
+      "idea": "Phản ứng khi bị nhột phụ thuộc vào quan hệ giữa hai người, nên nhột được xem là nghi thức gắn kết: giữa bạn bè, trong gia đình, và là bài học xây dựng lòng tin giữa cha mẹ và con.",
+      "answers": [
+        { "q": 3, "ans": "iii", "quote": "This supports a social view of tickling as a ritual which strengthens interpersonal relationships", "how": "Cả đoạn nói nhột củng cố quan hệ, là \"integral bonding activity\" ↔ heading iii \"Bonding through tickling\"." },
+        { "q": 12, "ans": "trust", "quote": "it is considered an essential trust-building exercise which teaches children about touch and sensation", "how": "\"an important way of creating ___\" ↔ \"an essential trust-building exercise\"; chỉ lấy một từ trong từ ghép: trust." }
+      ],
+      "note": "Heading vi (\"When infants begin to feel ticklish\") là bẫy vì đoạn có \"children\" và \"child psychologists\", nhưng bài không nói trẻ bắt đầu biết nhột từ lúc nào."
+    },
+    {
+      "para": "Đoạn D",
+      "idea": "Nhột có thể khó chịu: khảo sát sinh viên Mỹ cho thấy chỉ 32% thích bị nhột trong khi 36% không thích, và nhột từng bị dùng làm hình thức tra tấn ở châu Âu và Nhật thời trung cổ.",
+      "answers": [
+        { "q": 4, "ans": "vii", "quote": "It is important to note, however, that tickling can be unpleasant for many people", "how": "Ý chính là nhiều người không thấy dễ chịu (số liệu 32% / 36%, rồi tra tấn) ↔ heading vii \"Not everyone enjoys being tickled\"." },
+        { "q": 13, "ans": "medieval", "quote": "a practice that was common in both Europe and Japan in medieval times", "how": "\"a form of torture in the ___ period\" ↔ \"a torture mechanism; a practice that was common... in medieval times\"; period ↔ times nên từ cần điền là medieval." }
+      ]
+    },
+    {
+      "para": "Đoạn E",
+      "idea": "Một số nhà nghiên cứu coi nhột là cơ chế tự vệ: tiếng cười có thể là lời cảnh báo cho người thân hoặc dấu hiệu đầu hàng trước người gây nhột.",
+      "answers": [
+        { "q": 5, "ans": "i", "quote": "tickling could be part of our natural defence mechanisms, and that the response to tickling is a protective reflex", "how": "Đoạn chỉ bàn về giả thuyết phòng vệ ↔ heading i \"Ticklishness as a defence method\"." }
+      ]
+    }
+  ],
+  "tips": [
+    "Với Matching Headings, đừng chọn theo một từ trùng (children, almost everybody): phải hỏi \"cả đoạn đang chứng minh điều gì\". Heading iv và vi ở đây là hai mồi nhử không dùng đến.",
+    "Hai câu MCQ 8 và 9 nằm cùng đoạn B: chốt cả hai trước khi sang đoạn C, vì đoạn sau không nhắc lại knismesis nữa.",
+    "Câu điền từ yêu cầu ONE WORD ONLY nên với từ ghép có gạch nối (trust-building) chỉ viết phần được hỏi: trust."
+  ]
+}

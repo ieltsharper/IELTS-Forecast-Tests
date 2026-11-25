@@ -1,0 +1,75 @@
+{
+  "step1": "Tiêu đề \"The life of Beatrix Potter\" và sapo \"The children's author and illustrator who created Peter Rabbit\" cho biết đây là bài tiểu sử, nên mạch bài gần như chắc chắn đi theo dòng thời gian: nổi tiếng → tuổi thơ → năng khiếu vẽ → tuổi trẻ và hôn nhân → xuất bản sách đầu tay → Norman Warne → về Lake District và cuối đời. Q1–6 là ghi chú (notes) chia sẵn theo mục Childhood / Life as a young adult nên nằm gọn ở đoạn 2–3; Q7–13 là TRUE/FALSE/NOT GIVEN theo thứ tự bài nên rải từ đoạn 4 đến đoạn 7.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["1–6", "Note completion (ONE WORD ONLY)", "Có, theo thứ tự và theo tiêu đề mục", "lessons at home, code, work of some ___, visited ___, career in natural history, research into ___"],
+    ["7–13", "True / False / Not Given", "Có (từ khóa riêng), nhưng phải đọc hết câu mới kết luận", "typical married woman, title of her first book, publishers doubted, black and white illustrations, parents disapproved, until her death, National Trust"]
+  ],
+  "typesNote": "Cả hai dạng đều chạy theo thứ tự bài, nên chỉ cần đọc một lượt từ trên xuống: xong đoạn nào chốt câu của đoạn đó rồi đi tiếp, không quay lại.",
+  "walk": [
+    {
+      "para": "Đoạn 1",
+      "idea": "Beatrix Potter là một trong những tác giả thiếu nhi bán chạy nhất mọi thời đại; bộ sách có The Tale of Peter Rabbit in liên tục hơn 100 năm.",
+      "answers": [],
+      "note": "Đoạn 1 chỉ xác nhận dòng đầu của phần ghi chú (\"in print for more than 100 years\") – không có câu hỏi nào, đừng mất thời gian."
+    },
+    {
+      "para": "Đoạn 2",
+      "idea": "Sinh năm 1866 tại London, Potter lớn lên khá cô độc: học ở nhà với gia sư, ít tiếp xúc bạn cùng tuổi, nên viết nhật ký bằng mật mã tự nghĩ ra và trong đó phê phán tranh của nhiều họa sĩ đương thời.",
+      "answers": [
+        { "q": 1, "ans": "governess", "quote": "She was educated in her parents' house by a governess", "how": "\"received lessons at home from a ___\" ↔ \"educated in her parents' house by a governess\"; cần một danh từ chỉ người nên chọn \"governess\"." },
+        { "q": 2, "ans": "diary", "quote": "she began to keep a diary written in a secret code of her own invention", "how": "\"wrote in her ___ in code\" ↔ \"keep a diary written in a secret code\"; chỗ trống đứng sau \"her\" nên là danh từ số ít." },
+        { "q": 3, "ans": "artists", "quote": "she was critical of the paintings of a number of artists of the day", "how": "\"disliked the work of some ___ of the time\" ↔ \"was critical of the paintings of a number of artists of the day\": disliked ↔ critical of, work ↔ paintings, of the time ↔ of the day." }
+      ],
+      "note": "Đoạn này nhiều mốc số (1866, 15 tuổi, 15 năm sau khi bà mất) nhưng không câu nào hỏi số – đừng để các con số kéo sự chú ý."
+    },
+    {
+      "para": "Đoạn 3",
+      "idea": "Potter có năng khiếu vẽ tự nhiên, luyện tay nghề bằng cách ký họa trong bảo tàng; bà muốn theo lịch sử tự nhiên nhưng bị Kew từ chối vì là nữ, dù vẫn được giới khoa học ghi nhận nhờ tranh minh họa về nấm.",
+      "answers": [
+        { "q": 4, "ans": "museums", "quote": "gradually improving the standard of her work by sketching in museums", "how": "\"practised drawing things she saw when she visited ___\" ↔ \"sketching in museums\"; practised ↔ improving... by sketching." },
+        { "q": 5, "ans": "ambition", "quote": "at one time she had an ambition to develop this scientific interest", "how": "\"Her ___ to have a career in natural history was not realised\" ↔ \"she had an ambition to develop this scientific interest\" + bị Kew từ chối nên tham vọng không thành." },
+        { "q": 6, "ans": "fungi", "quote": "for her illustrations and contribution to mycology, the study of fungi", "how": "\"illustrations were recognised as assisting research into ___\" ↔ \"respect from the scientific establishment for her illustrations and contribution to mycology\"; bài tự giải thích mycology = \"the study of fungi\" nên từ cần điền là fungi, không phải mycology (vì câu hỏi cần đối tượng nghiên cứu)." }
+      ],
+      "note": "Câu 6 là bẫy chọn từ: hai từ mycology và fungi nằm cạnh nhau. \"research into ___\" đòi lĩnh vực được nghiên cứu, mà mycology đã chính là \"research\" rồi, nên đáp án là fungi."
+    },
+    {
+      "para": "Đoạn 4",
+      "idea": "Ngoài 20 tuổi, Potter từ chối mọi đám cha mẹ sắp đặt vì bà rất độc lập và ghét viễn cảnh bị trói vào đời sống nội trợ, nên ở vậy trong nhà cha mẹ.",
+      "answers": [
+        { "q": 7, "ans": "FALSE", "quote": "she disliked the idea of being tied down to a domestic life that, at that time, consisted mostly of staying at home and bringing up children", "how": "Câu hỏi nói đời sống của một phụ nữ đã lập gia đình thời đó \"appealed to Potter\" (hấp dẫn bà); bài nói ngược hẳn: bà \"disliked\" cuộc sống nội trợ đó → FALSE chứ không phải NOT GIVEN, vì có thông tin mâu thuẫn trực tiếp." }
+      ]
+    },
+    {
+      "para": "Đoạn 5",
+      "idea": "Sau nhiều lần bị từ chối, The Tale of Peter Rabbit được Frederick Warne & Company in năm 1902; nhà xuất bản không kỳ vọng bán chạy nên giao cho Norman Warne như một bài kiểm tra, nhưng ông chính là người đòi mọi hình vẽ phải in màu.",
+      "answers": [
+        { "q": 8, "ans": "NOT GIVEN", "how": "Đoạn 5 kể rất kỹ quá trình xuất bản (bị từ chối, được Frederick Warne & Company nhận, in màu, giữ khổ sách nhỏ) nhưng không có một chữ nào về việc đổi tên sách. Tên sách The Tale of Peter Rabbit xuất hiện nguyên vẹn từ đoạn 1 đến đoạn 5 → NOT GIVEN." },
+        { "q": 9, "ans": "TRUE", "quote": "the publishers did not expect it would sell many copies", "how": "\"doubted whether Potter's first book would be successful\" ↔ \"did not expect it would sell many copies\": nghi ngờ thành công = không nghĩ sẽ bán được nhiều → TRUE." },
+        { "q": 10, "ans": "FALSE", "quote": "It was Norman who insisted that each drawing would be in colour", "how": "Câu hỏi nói Norman Warne đề nghị dùng tranh đen trắng; bài nói ông \"insisted\" mọi tranh phải \"in colour\" → trái ngược hoàn toàn nên FALSE. Bẫy ở đây là tên người đúng, động từ \"insisted\" đúng, chỉ có màu bị đảo." }
+      ],
+      "note": "Câu dài mang đáp án Q9: xương sống là \"the publishers did not expect it would sell many copies\" (AI + LÀM GÌ). Phần trước (\"The book finally came out in 1902, when Potter was 36\") chỉ là mốc thời gian, và câu kế (\"the project was given to the youngest brother...\") là hệ quả của sự nghi ngờ đó – đọc theo chuỗi nguyên nhân này sẽ thấy Q9 là TRUE rất rõ."
+    },
+    {
+      "para": "Đoạn 6",
+      "idea": "Potter và Warne đính hôn; cha mẹ bà phản đối vì nghề nghiệp của ông, sau đó miễn cưỡng đồng ý nhưng bắt hai người xa nhau sáu tháng; Warne mắc bệnh máu và qua đời trước đám cưới.",
+      "answers": [
+        { "q": 11, "ans": "TRUE", "quote": "Potter's parents were unhappy about this because of his occupation", "how": "\"At first... disapproved of Norman Warne as a potential husband\" ↔ \"were unhappy about this because of his occupation\"; chữ \"at first\" được bài xác nhận bằng \"They eventually relented\" (về sau mới nguôi) → TRUE." }
+      ],
+      "note": "Chi tiết \"live apart for six months\" dễ bị nhầm thành thông tin cho một câu khác; ở bộ câu hỏi này không có câu nào hỏi về nó."
+    },
+    {
+      "para": "Đoạn 7",
+      "idea": "Sau khi Warne mất, Potter chuyển về Lake District, mua nông trại năm 1905, viết thêm sách trong tám năm rồi phải ngừng viết sách thiếu nhi vì mắt kém; bà chuyển sang nuôi cừu, bảo tồn nông trại và để lại hơn 4.000 mẫu đất cho National Trust.",
+      "answers": [
+        { "q": 12, "ans": "FALSE", "quote": "due to failing eyesight she was forced to stop writing children's books", "how": "Câu hỏi nói bà viết sách thiếu nhi \"until her death\"; bài nói bà buộc phải ngừng viết vì mắt kém và chuyển sang nuôi cừu/bảo tồn → mâu thuẫn, FALSE. Bẫy là cụm \"She lived there for the remainder of her life\" đứng ngay trước: đó là nói về nơi ở, không phải việc viết sách." },
+        { "q": 13, "ans": "NOT GIVEN", "how": "Bài chỉ cho biết bà để lại \"over 4,000 acres to the National Trust\" và tác dụng của việc đó, hoàn toàn không so sánh món quà này với các món quà khác hay nói nó lớn nhất. Con số 4.000 lớn khiến người đọc tự suy ra \"the largest\" – đó đúng là bẫy suy diễn, nên NOT GIVEN." }
+      ]
+    }
+  ],
+  "tips": [
+    "Bài tiểu sử luôn đi theo trình tự thời gian: nếu một câu TRUE/FALSE/NOT GIVEN có từ khóa thuộc giai đoạn cuối đời (National Trust, until her death) thì chắc chắn nó nằm ở đoạn cuối, không cần tìm lại từ đầu.",
+    "Với Q6 và các câu điền một từ, hãy kiểm tra từ loại và vai trò ngữ pháp của chỗ trống trước khi chép từ gần nhất: hai từ đồng chủ đề (mycology / fungi) nằm sát nhau là bẫy quen thuộc.",
+    "FALSE khác NOT GIVEN ở chỗ có câu trong bài nói ngược lại. Q7, Q10, Q12 đều có một mệnh đề đối lập rõ ràng; Q8 và Q13 thì không có chữ nào về tên sách hay về việc so sánh các khoản hiến tặng."
+  ]
+}

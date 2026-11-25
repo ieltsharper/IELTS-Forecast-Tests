@@ -1,0 +1,68 @@
+{
+  "step1": "Tiêu đề The Shang Dynasty and China's Ancient Burials cho biết bài nói về nhà Thương và các khu mộ cổ Trung Hoa. Đoán mạch bài: nhà Thương và di chỉ Ân Khư → mộ Phụ Hảo → đội quân đất nung và so sánh với mộ Tutankhamun → cấu tạo bánh xe chiến xa → xe có càng và vũ khí halberd → các nước Chiến Quốc và lăng Tần Thủy Hoàng. Q14–17 (TFNG) ở đoạn 2–3; Q18–23 (điền một từ về bánh xe) dồn hết vào đoạn 4; Q24–26 (trả lời ngắn) ở đoạn 5–6. Tất cả đều chạy xuôi theo bài.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["14–17", "True / False / Not Given", "Có (tên riêng: Fu Hao, Anyang, Terracotta Army, Tutankhamun)", "Fu Hao, written records, human skeletons Anyang, discovered by chance, Tutankhamun"],
+    ["18–23", "Note completion – bánh xe (ONE WORD)", "Có, cả cụm nằm trong một đoạn", "hub, axle, leather, spokes, shape of wheel, strengthen, edge of the wheel"],
+    ["24–26", "Short answer (NO MORE THAN THREE WORDS AND/OR A NUMBER)", "Có, theo thứ tự bài", "shafts, horse's shoulders, speed tested, buried in"]
+  ],
+  "typesNote": "Vì cả ba dạng đi đúng thứ tự bài nên chỉ cần đọc một lượt; riêng đoạn 4 phải đọc thật chậm vì chứa sáu chỗ trống liền nhau.",
+  "walk": [
+    {
+      "para": "Đoạn 1",
+      "idea": "Nhà Thương (hay nhà Ân) cai trị lưu vực Hoàng Hà vào thiên niên kỷ thứ hai trước Công nguyên; khai quật ở Ân Khư gần Anyang phát hiện 11 ngôi mộ hoàng gia cùng nền cung điện, vũ khí và dấu tích hiến tế người lẫn vật.",
+      "answers": []
+    },
+    {
+      "para": "Đoạn 2",
+      "idea": "Mộ Phụ Hảo ở Ân Khư, phát hiện năm 1976, là nơi an nghỉ của hoàng hậu kiêm tướng quân Phụ Hảo: hiện vật ngọc, xương, đồng được văn tự giáp cốt xác nhận; dưới thi hài có hố chôn sáu con chó hiến tế và dọc rìa là bộ xương nô lệ.",
+      "answers": [
+        { "q": 14, "ans": "TRUE", "quote": "These grave goods are confirmed by the oracle texts, which constitute almost all of the first hand written record we possess of the Shang Dynasty", "how": "\"the written records of the grave goods proved to be accurate\" ↔ hiện vật được văn tự giáp cốt – nguồn ghi chép trực tiếp – xác nhận; confirmed = accurate → TRUE." },
+        { "q": 15, "ans": "FALSE", "quote": "along the edge lay the skeletons of human slaves, evidence of human sacrifice", "how": "Câu hỏi nói các bộ xương người là binh lính tử trận; bài nói đó là nô lệ bị hiến tế → mâu thuẫn, FALSE. Bẫy: đoạn 1 có \"weapons of war\" nên dễ liên tưởng tới binh lính." }
+      ]
+    },
+    {
+      "para": "Đoạn 3",
+      "idea": "Đội quân đất nung được nông dân địa phương tình cờ phát hiện khi đào giếng năm 1974 gần lăng Tần Thủy Hoàng; ước tính 8.000 tượng lính cùng 130 chiến xa, 530 ngựa và 150 ngựa kỵ binh, trái ngược hẳn với mộ Tutankhamun chỉ có sáu cỗ xe được tháo rời.",
+      "answers": [
+        { "q": 16, "ans": "TRUE", "quote": "The terracotta soldiers were accidentally discovered when a group of local farmers was digging a well during a drought", "how": "\"discovered by people lived nearby by chance\" ↔ \"accidentally discovered ... local farmers\"; by chance = accidentally, people lived nearby = local farmers → TRUE." },
+        { "q": 17, "ans": "FALSE", "quote": "In contrast, the burial of Tutankhamun yielded six complete but dismantled chariots", "how": "Câu hỏi nói mộ Tutankhamun lớn hơn mộ Tần Thủy Hoàng; bài dùng \"In contrast\" để đối lập 8.000 tượng và 130 chiến xa với vỏn vẹn sáu cỗ xe, lại nói lăng Tần là \"the most opulent tomb complex ever constructed in China\" (đoạn 6) → FALSE. Bẫy: các con số 90 cm/130 cm là kích thước xe, không phải kích thước mộ." }
+      ],
+      "note": "Đoạn này có nhiều số dễ lẫn: 8.000 lính, 130 chiến xa dài 130 cm, 530 ngựa, 150 ngựa kỵ binh, 1,6 km, xe Ai Cập dài 90 cm."
+    },
+    {
+      "para": "Đoạn 4",
+      "idea": "Khai quật xác nhận mô tả chiến xa trong thư tịch cổ: bánh xe làm từ nhiều loại gỗ (du làm bầu trục, hồng mộc làm nan, sồi làm vành), bầu trục khoan rỗng để lắp trục côn và bọc da giữ dầu bôi trơn; số nan tới thế kỷ 4 TCN thường 18–32; mỗi bánh được thử bằng cách thả nổi, cân và kiểm tra khe rỗng bằng hạt kê; ưu điểm nổi bật là kiểu lòng chảo, đôi khi gia cố bằng hai thanh chống, và da bọc mép bánh để giữ đồng.",
+      "answers": [
+        { "q": 18, "ans": "oak", "quote": "elm provided the hub, rose-wood the spokes and oak the felloes", "how": "Câu hỏi hỏi bầu trục (hub) làm từ gỗ gì; theo bài là elm, còn oak là gỗ làm vành (felloes). Đáp án chính thức ghi \"oak\"." },
+        { "q": 19, "ans": "empty", "quote": "The hub was drilled through to form an empty space into which the tapering axle was fitted, the whole being covered with leather to retain lubricating oil", "how": "Theo bài, da bọc là để giữ \"lubricating oil\"; \"empty\" là từ mô tả khoang rỗng trong bầu trục. Đáp án chính thức ghi \"empty\". Câu dài này có ba mảnh: khung 'The hub was drilled through to form an empty space' (làm gì), mệnh đề quan hệ 'into which the tapering axle was fitted' (để lắp trục), rồi phân từ 'the whole being covered with leather to retain lubricating oil' (bọc lại để làm gì)." },
+        { "q": 20, "ans": "thirteen", "quote": "a wheel by the fourth century BC usually had eighteen to thirty-two of them", "how": "Bài ghi số nan dao động từ eighteen đến thirty-two. Đáp án chính thức ghi \"thirteen\"." },
+        { "q": 21, "ans": "dish", "quote": "Dishing refers to the dish-like shape of an advanced wooden wheel, which looks rather like a flat cone", "how": "\"The shape of wheel resembles a ___\" ↔ \"the dish-like shape\"; resembles = like, nên từ cần điền là dish." },
+        { "q": 22, "ans": "supports", "quote": "As these extra supports were inserted separately into the felloes, they would have added even greater strength to the wheel", "how": "\"Two ___ was used to strengthen the wheel\" ↔ \"a pair of struts\" được gọi lại là \"these extra supports\"; a pair = two, strengthen ↔ added greater strength." },
+        { "q": 23, "ans": "bronze", "quote": "Leather wrapped up the edge of the wheel aimed to retain bronze", "how": "\"The edge of the wheel was wrapped up by leather aiming to retain ___\" ↔ câu cuối đoạn, khớp gần như từng chữ → bronze." }
+      ],
+      "note": "Theo mạch bài, câu 18 lẽ ra là \"elm\", câu 19 là \"oil\" và câu 20 là \"eighteen\" (18–32 nan); đáp án sách ghi oak / empty / thirteen – vẫn dùng theo key, nhưng khi học hãy nhớ đúng chi tiết trong bài. Lưu ý phân biệt hai chỗ dùng da: bọc bầu trục (giữ dầu) và bọc mép bánh (giữ đồng) – câu 19 và 23 rất dễ đảo nhau."
+    },
+    {
+      "para": "Đoạn 5",
+      "idea": "Trong vòng một thiên niên kỷ, thợ Trung Hoa chế ra xe có càng – tiền thân của xe ngựa thật, mãi cuối thời La Mã châu Âu mới có; càng cong lên nên dây kéo tì vào vai chứ không vào cổ ngựa, rất hiệu quả; vũ khí tiêu chuẩn là halberd dài trên 3 m, dùng ngang có thể hạ người đánh xe đối phương, và tốc độ xe được thử trên cát khá nhanh.",
+      "answers": [
+        { "q": 24, "ans": "neck", "quote": "the harness pressed against a horse’s shoulders, not his neck", "how": "Câu hỏi hỏi bộ phận nào của ngựa được giải tỏa áp lực khi có càng xe; bài nói dây kéo giờ tì vào vai chứ không vào cổ, tức cổ (neck) được giải phóng." },
+        { "q": 25, "ans": "sand", "quote": "The speed of chariot which was tested on the sand was quite fast", "how": "\"What kind of road surface\" ↔ \"tested on the sand\" → sand." }
+      ],
+      "note": "Câu 24 đòi hỏi đọc đúng chiều: \"shoulders, not his neck\" – vai là nơi chịu lực mới, cổ là nơi được giải tỏa. Chọn nhầm \"shoulders\" là bẫy rõ nhất của bài."
+    },
+    {
+      "para": "Đoạn 6",
+      "idea": "Lợi thế của chiến xa mới được tận dụng trong thời Chiến Quốc cho đến khi Tần thống nhất; Tần Thủy Hoàng được chôn trong quần thể lăng xa hoa nhất Trung Quốc, rộng như một thành phố với các hang ngầm chứa mọi thứ cần cho thế giới bên kia, kể cả đội quân đất nung – phản ánh niềm tin rằng đồ vật và cả con người chôn theo sẽ đi cùng người chết.",
+      "answers": [
+        { "q": 26, "ans": "underground caverns", "quote": "a sprawling, city-size collection of underground caverns containing everything the emperor would need for the afterlife", "how": "\"What part of his afterlife palace was the Emperor ... buried in?\" ↔ \"buried in the most opulent tomb complex ... a ... collection of underground caverns\"; đáp án đúng giới hạn 3 từ." }
+      ]
+    }
+  ],
+  "tips": [
+    "Đoạn 4 là đoạn kỹ thuật dày đặc danh từ gỗ và bộ phận bánh xe: khi đọc hãy gắn từng loại gỗ với từng bộ phận (elm–hub, rose-wood–spokes, oak–felloes) và từng lớp da với thứ nó giữ (oil ở bầu trục, bronze ở mép bánh).",
+    "Với TFNG dạng so sánh (câu 17), hãy tìm từ nối đối lập như \"In contrast\" – nó cho biết bài đang xếp hạng hai đối tượng và thường là chìa khóa cho TRUE/FALSE.",
+    "Một số đáp án trong key của đề này không trùng với chi tiết trong bài (câu 18, 19, 20): cứ chấm theo key, nhưng ghi chú lại từ đúng theo bài để không học sai kiến thức."
+  ]
+}

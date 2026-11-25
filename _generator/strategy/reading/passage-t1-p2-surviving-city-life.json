@@ -1,0 +1,70 @@
+{
+  "step1": "Tiêu đề \"Surviving city life\" và sapo (thuộc địa hóa Australia, nhiều loài lại phát triển mạnh sau khi người châu Âu định cư, một số sống tốt giữa \"concrete jungle\" Sydney) cho biết bài liệt kê từng nhóm loài sống khỏe trong đô thị. Đoán mạch bài: vì sao nhà sinh thái quan tâm thành phố → chim ibis ăn rác → thay đổi đời sống chim → côn trùng/nhện/kiến → thú nhỏ (bandicoot) → loài ngoại lai và cỏ dại. Q14–19 (headings) phủ đúng sáu đoạn A–F; Q20–23 (matching researchers) định vị được nhờ tên riêng; Q24–26 nằm ở đoạn cuối.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["14–19", "Matching Headings (i–vii) cho đoạn A–F", "Không, chỉ chốt được sau khi đọc xong mỗi đoạn", "đọc câu chủ đề + ý lặp lại của từng đoạn"],
+    ["20–23", "Matching features – nhà nghiên cứu (A–D)", "Có, nhờ tên riêng", "Dieter Hochuli, John Martin, Richard Major, Catherine Price"],
+    ["24–26", "Summary completion (ONE WORD ONLY)", "Có, dồn ở đoạn F", "non-native rats, Michelle Leishman, Macquarie University, drainage network, water gathers"]
+  ],
+  "typesNote": "Headings phải chốt ngay khi đọc xong từng đoạn (đúng tinh thần one-shot: không quay lại), còn hai nhóm kia chỉ cần bắt từ khóa tên riêng và đoạn cuối.",
+  "walk": [
+    {
+      "para": "Đoạn A",
+      "idea": "Ngày càng nhiều nhà sinh thái chuyển sang nghiên cứu \"rừng bê tông\" vì hơn một nửa dân số thế giới sống ở thành phố và cần hiểu đô thị đang làm thay đổi hệ sinh thái ra sao.",
+      "answers": [
+        { "q": 14, "ans": "vi", "quote": "a growing number have turned their attention to the complex interactions of the wildlife that inhabits concrete jungles", "how": "Ý chính = lý do giới khoa học tự nhiên quan tâm khu đô thị ↔ heading vi \"Why natural scientists are interested in studying urban areas\"." },
+        { "q": 23, "ans": "A", "quote": "we need to understand how cities are changing the ecology of the systems they are built on, and how plants and animals are adapting to them", "how": "Câu 23 (\"Research into the natural world's responses to urban settings is vital\") ↔ lời của Associate Professor Dieter Hochuli = A. \"we need to understand\" chính là \"vital\"." }
+      ],
+      "note": "Hochuli xuất hiện cả ở đoạn A và đoạn D, nên ông là đáp án của hai câu khác nhau (23 và 21) — đề đã nhắc \"NB You may use any letter more than once\"."
+    },
+    {
+      "para": "Đoạn B",
+      "idea": "Chim ibis trắng bản địa, biệt danh \"garbage turkey\", đã chuyển vào thành phố từ thập niên 1970 và nay kiếm ăn trong thùng rác, công viên và bãi rác.",
+      "answers": [
+        { "q": 15, "ans": "iv", "quote": "The bird's reputation for digging through inner-city bins and scavenging street garbage", "how": "Cả đoạn chỉ nói về một loài chim sống nhờ rác ↔ heading iv \"A creature which likes rubbish\"." }
+      ]
+    },
+    {
+      "para": "Đoạn C",
+      "idea": "Đời sống chim ở Sydney thay đổi mạnh sau hai thế kỷ: vườn nhà nhiều cây cao và bãi cỏ cắt tỉa không che chở được chim nhỏ ăn sâu bọ, trong khi vườn nhiều hoa và cây ăn quả lại có lợi cho các loài ăn tạp như noisy miner.",
+      "answers": [
+        { "q": 16, "ans": "iii", "quote": "Gardens filled with flowering plants and fruit trees favour omnivorous birds such as currawongs, bowerbirds, and the city's most despised resident - the noisy miner bird.", "how": "Đáp án chính thức là iii. Cách hiểu của key: đoạn nói về những loài thích nghi và thắng thế trong đô thị, gắn với chuỗi chim – côn trùng." },
+        { "q": 22, "ans": "C", "quote": "The predominant driver in the decline of small birds is that we've made a suitable environment for native noisy miners.", "how": "\"Sydney's residential gardens suit some species better than others\" ↔ lời ornithologist Richard Major = C: vườn nhà tạo môi trường hợp với noisy miner nhưng khiến chim nhỏ suy giảm. Bẫy: John Martin (B) cũng nói về nơi kiếm ăn, nhưng là về ibis và \"city parks and landfill\", không phải vườn nhà." }
+      ],
+      "note": "Theo nội dung, heading hợp lý nhất cho đoạn C là vii (\"Changes in the urban built environments encourage particular species\") vì cả đoạn nói về vườn nhà thay đổi làm lợi cho một số loài chim, còn iii nói về côn trùng. Nhưng key chính thức ghi iii nên mình dùng iii; đây gần như chắc chắn là lỗi lệch của sách."
+    },
+    {
+      "para": "Đoạn D",
+      "idea": "Nhiều loài không xương sống (nhện golden orb, bướm, kiến xanh) sống rất tốt trong thành phố: nhện ở Sydney to và khỏe hơn, có thể nhờ nhiều thức ăn hoặc nhiệt độ đô thị cao hơn tới bốn độ.",
+      "answers": [
+        { "q": 17, "ans": "v", "quote": "The golden orb spiders in Sydney are fatter and fitter than species found elsewhere", "how": "Đáp án chính thức là v. Cách hiểu của key: nhện và kiến có thay đổi về hình dáng/kích thước và tập tính trong đô thị." },
+        { "q": 21, "ans": "A", "quote": "We're trying to determine whether it's more food or the urban heat, as it's up to four degrees warmer in the city.", "how": "\"Hot weather might positively affect the health of a species\" ↔ Hochuli (A) nghi \"urban heat\" là nguyên nhân nhện \"fatter and fitter\". Mệnh đề \"as it's up to four degrees warmer\" giải thích vì sao nhiệt là một giả thuyết." }
+      ],
+      "note": "Nội dung đoạn D thật ra khớp với heading iii (\"Insects that thrive in urban areas\"), còn v (\"change their shape and colour\") không có trong bài — bài chỉ nói nhện béo và khỏe hơn, không nói đổi màu. Key vẫn ghi v nên mình giữ v, nhưng nên biết đây là chỗ đáng ngờ của sách."
+    },
+    {
+      "para": "Đoạn E",
+      "idea": "Thú có vú phần lớn bị giới hạn trong các mảng rừng còn sót, riêng bandicoot mũi dài đã mạnh dạn ra khỏi công viên quốc gia vào vườn ngoại ô; các nhà nghiên cứu chưa rõ vì sao.",
+      "answers": [
+        { "q": 18, "ans": "i", "quote": "the rabbit-sized, long-nosed bandicoot has discovered the advantages of venturing out of Sydney Harbour National Park and into suburban gardens", "how": "Một loài thú nhỏ mở rộng vùng sống ↔ heading i \"The behaviour of a small animal expanding its territory\"." },
+        { "q": 20, "ans": "D", "quote": "We don't know if it's an overflow from the park, or if they've got particular survival traits", "how": "\"It is not clear why one small animal is moving from its natural environment\" ↔ Dr Catherine Price (D) nói thẳng \"We don't know\". Backbone: We don't know + hai khả năng nối bằng \"or\" (tràn dân số từ công viên / có đặc tính sinh tồn riêng)." }
+      ]
+    },
+    {
+      "para": "Đoạn F",
+      "idea": "Không chỉ loài bản địa: chuột đen, gián, cáo ngoại lai cũng thích nghi, nhưng cỏ dại mới gây hại nhất — bê tông và hệ thống thoát nước mưa mang hóa chất giàu dinh dưỡng vào đất, có lợi cho cây ngoại lai và bất lợi cho cây bản địa.",
+      "answers": [
+        { "q": 19, "ans": "ii", "quote": "Non-native species such as black rodents, cockroaches and foxes have developed survival strategies too. But weeds are the pest that has gained the most advantage.", "how": "Đoạn nói môi trường đô thị (bê tông + thoát nước) giúp động thực vật nhập nội lan rộng ↔ heading ii \"The urban environment encouraging the spread of imported flora and fauna\"." },
+        { "q": 24, "ans": "cockroaches", "quote": "Non-native species such as black rodents, cockroaches and foxes", "how": "\"small, non-native rats\" ↔ black rodents, nên \"non-native insects such as ___\" lấy côn trùng kế tiếp trong danh sách = cockroaches (foxes là thú, không phải côn trùng)." },
+        { "q": 25, "ans": "concrete", "quote": "Sydney's huge stretches of impermeable concrete, together with the stormwater system, have helped weeds infiltrate", "how": "\"large areas of ___ and its drainage network\" ↔ \"huge stretches of impermeable concrete, together with the stormwater system\"; chỉ một từ nên bỏ \"impermeable\"." },
+        { "q": 26, "ans": "chemicals", "quote": "As rain washes over backyards and roadways, it collects chemicals which enter the stormwater system", "how": "\"Water gathers ___ as it passes from gardens and streets\" ↔ \"it collects chemicals\"; backyards = gardens, roadways = streets." }
+      ],
+      "note": "Câu cuối đảo chiều: \"Indigenous plants prefer a low-fertility soil\" — đất giàu dinh dưỡng có lợi cho cây ngoại lai chứ không phải cây bản địa. Đừng điền \"nutrients\" cho câu 26: bài dùng từ \"chemicals\" ở đúng chỗ nước thu gom."
+    }
+  ],
+  "tips": [
+    "Bài có cấu trúc \"mỗi đoạn một nhóm loài\", nên đọc xong một đoạn là chốt heading ngay bằng một câu tóm ý; đừng đọc hết bài rồi mới so headings.",
+    "Dạng matching researchers: bám tên riêng chứ đừng bám chủ đề, vì nhiều người cùng nói về \"thành phố\"; một tên có thể dùng lại (Hochuli cho cả 21 và 23).",
+    "Hai câu heading 16 và 17 là điểm yếu của bộ đáp án sách (iii và v đổi chỗ so với logic bài). Khi học, hãy nhớ cách lập luận theo ý đoạn, nhưng khi chấm thì theo key."
+  ]
+}

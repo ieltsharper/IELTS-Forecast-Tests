@@ -1,0 +1,75 @@
+{
+  "step1": "Tiêu đề \"Social Smiling\" cho thấy bài nói về nụ cười mang tính xã hội ở trẻ sơ sinh. Nhìn bảng ghi chú của câu 27–31 (Analysing an Infant's Smile → Endogenous Smile → Exogenous Smile → Social Smile) là biết ngay mạch bài: định nghĩa và phân loại nụ cười ở đoạn đầu, rồi mới đến tranh luận social smile thật hay giả. Vậy Q27–31 nằm gọn ở đoạn A–C, Q32–36 (Yes/No/Not Given) chạy theo thứ tự từ đoạn D đến G, còn Q37–40 (ghép thông tin với đoạn) phải vừa đọc vừa gán.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["27–31", "Note completion (ONE WORD ONLY)", "Có: tiêu đề nhỏ trong bảng ghi chú chính là tên từng loại nụ cười", "essence of, sleeping, nervous system, outside, social"],
+    ["32–36", "Yes / No / Not Given – ý kiến của người viết", "Có (từ khóa), nhưng phải đọc hết đoạn mới kết luận", "self-awareness, anatomical movements, Facial Action Coding System, only... emotion, easy to distinguish"],
+    ["37–40", "Matching information – đoạn nào chứa ý này (A–G)", "Không: chỉ gán được khi đọc tới đoạn đó", "mother and stranger, nearby objects, muscles, gift"]
+  ],
+  "typesNote": "Vì dạng 37–40 không locate trước được, cứ đọc tuần tự và mỗi khi gặp một chi tiết cụ thể (người lạ, gấu bông, cơ mặt, món quà) thì đánh dấu đoạn đang đọc rồi đi tiếp.",
+  "walk": [
+    {
+      "para": "Đoạn A",
+      "idea": "Các nhà tâm lý nghiên cứu trẻ sơ sinh vì nét mặt của trẻ chưa bị chuẩn mực xã hội uốn nắn, nên là cửa sổ tốt nhất để hiểu bản chất cảm xúc con người, đặc biệt là nụ cười.",
+      "answers": [
+        { "q": 27, "ans": "emotion", "quote": "Infants' facial expressions are particularly useful for understanding the nature of human emotion", "how": "\"reveal the essence of ___\" ↔ \"useful for understanding the nature of human emotion\"; essence ↔ nature nên từ cần điền là emotion." }
+      ]
+    },
+    {
+      "para": "Đoạn B",
+      "idea": "Hai loại nụ cười nền tảng: endogenous (tuần đầu sau sinh, gắn với giấc ngủ, do biến đổi vô thức trong hệ thần kinh, không do kích thích bên ngoài) và exogenous (do kích thích bên ngoài, khi trẻ thức, xuất hiện từ tuần thứ hai hoặc ba).",
+      "answers": [
+        { "q": 28, "ans": "sleeping", "quote": "the endogenous smile, which can occur in the first week following birth and is usually associated with sleeping", "how": "\"Most often related to ___\" ↔ \"is usually associated with sleeping\"; related to ↔ associated with." },
+        { "q": 29, "ans": "processes", "quote": "Endogenous smiles happen automatically due to unconscious changes in the nervous system", "how": "\"Result of ___ that are not conscious in the nervous system\" ↔ \"due to unconscious changes in the nervous system\"; not conscious ↔ unconscious. Đáp án chính thức ghi processes nên cứ viết theo key." },
+        { "q": 30, "ans": "stimulus", "quote": "A smile that is a response to an external stimulus", "how": "\"Set off by an outside ___\" ↔ \"a response to an external stimulus\"; outside ↔ external, set off ↔ response to. Giữ dạng số ít stimulus như trong bài." }
+      ],
+      "note": "Theo mạch bài, từ trong đoạn cho câu 29 là \"changes\"; đáp án in ra lại là \"processes\". Đi thi vẫn chọn theo key, nhưng cần biết chỗ này key có vẻ lệch với từ gốc."
+    },
+    {
+      "para": "Đoạn C",
+      "idea": "Social smile là một dạng exogenous smile, nảy sinh từ tương tác xã hội: trẻ cười với mặt và giọng của mẹ, người chăm sóc, cả người lạ, thậm chí với đồ vật quen thuộc; cười xã hội chung có từ cuối tháng đầu, chọn lọc từ khoảng năm tuần tuổi.",
+      "answers": [
+        { "q": 31, "ans": "interaction", "quote": "the 'social smile', which, as its name suggests, arises through social interaction", "how": "\"Comes about through social ___\" ↔ \"arises through social interaction\"; comes about ↔ arises." },
+        { "q": 38, "ans": "C", "quote": "the term may even be extended to describe how an infant smiles at inanimate, though familiar, objects like teddy bears", "how": "\"an infant smiling at nearby objects\" ↔ \"smiles at inanimate, though familiar, objects like teddy bears\" → đoạn C. Đây là chi tiết duy nhất trong cả bài nói về đồ vật." }
+      ]
+    },
+    {
+      "para": "Đoạn D",
+      "idea": "Social smile là dấu hiệu trẻ tò mò hơn, gắn kết hơn với môi trường và ý thức rõ hơn về bản thân; social referencing cho thấy khoảng bảy tháng trẻ sợ người lạ, còn ở mười lăm tháng trẻ nhìn phản ứng của mẹ trước khi cười với người lạ.",
+      "answers": [
+        { "q": 32, "ans": "YES", "quote": "the social smile, as one of explicit interaction, also indicates a child's growing awareness of himself or herself as a distinct individual", "how": "\"increasing self-awareness\" ↔ \"growing awareness of himself or herself as a distinct individual\"; đây là lập luận của chính người viết (\"It follows, therefore, that...\") nên → YES." },
+        { "q": 37, "ans": "D", "quote": "the researchers found that if the mother smiled at a stranger, the baby was far more likely to smile", "how": "\"an infant reacting to its mother's interaction with a stranger\" ↔ thí nghiệm của Feiring, Lewis và Starr ở đoạn D. Xương sống câu dài phía trước: WHO = \"a study by the psychologists Feiring, Lewis, and Starr\", DOES WHAT = \"revealed that by fifteen months, babies were cautiously attentive to their mother's response to strangers\" – mệnh đề \"if the mother smiled...\" là điều kiện cho thấy trẻ bắt chước phản ứng của mẹ." }
+      ],
+      "note": "Đoạn D có hai mốc tuổi dễ lẫn: bảy tháng (bắt đầu sợ người lạ) và mười lăm tháng (nhìn theo phản ứng của mẹ)."
+    },
+    {
+      "para": "Đoạn E",
+      "idea": "Một số chuyên gia chỉ gọi là social smile khi chỉ có cơ zygomaticus major hoạt động, còn có thêm cơ orbicularis oculi thì là \"emotional\" smile; người viết coi cách quy cảm xúc về cử động cơ là lối giản lược đã bị chứng minh là sai, ví dụ hệ FACS của Paul Ekman.",
+      "answers": [
+        { "q": 33, "ans": "NO", "quote": "This view is partly a result of reductionistic attempts to directly connect human emotions with anatomical movements, which have been proved to be incorrect", "how": "Câu hỏi nói NÊN phân loại nụ cười theo cử động giải phẫu; người viết gọi đó là \"reductionistic attempts\" và nói thẳng \"have been proved to be incorrect\" → NO. Bẫy: nửa đầu đoạn trình bày quan điểm đó rất chi tiết, dễ tưởng là người viết đồng tình; phải đọc đến chữ \"however/incorrect\"." },
+        { "q": 34, "ans": "NOT GIVEN", "how": "FACS chỉ được nhắc như một ví dụ về nỗ lực tìm cơ sở khách quan cho cảm xúc; bài không nói gì về việc nó được giới nghiên cứu dùng rộng rãi hay không → NOT GIVEN. Bẫy có tên riêng nên dễ vội chọn YES/NO." },
+        { "q": 39, "ans": "E", "quote": "the zygomaticus major muscles, which are responsible for raising the corners of the lips", "how": "\"the particular muscles involved in certain smiles\" ↔ hai nhóm cơ được gọi tên ở đoạn E (zygomaticus major và orbicularis oculi) → đoạn E." }
+      ]
+    },
+    {
+      "para": "Đoạn F",
+      "idea": "Theo cách phân tích trên thì social smile về cơ bản là nụ cười giả, và điều đó có lý vì nó có thể xuất hiện khi không có cảm xúc nào; nụ cười xã hội kéo dài đến tuổi trưởng thành, ví dụ người nhận món quà đáng thất vọng vẫn cười.",
+      "answers": [
+        { "q": 35, "ans": "NO", "quote": "the social smile can happen even in the absence of emotion", "how": "Câu hỏi khẳng định social smile CHỈ xảy ra khi có cảm xúc; người viết nói nó xảy ra ngay cả khi không có cảm xúc nên mâu thuẫn → NO. Lại là bẫy \"only\"." },
+        { "q": 40, "ans": "F", "quote": "imagine a grown person receiving a birthday present that is a huge disappointment", "how": "\"an example of a person reacting to getting a gift\" ↔ ví dụ người lớn nhận quà sinh nhật rồi vẫn cười thay vì cau mày → đoạn F." }
+      ]
+    },
+    {
+      "para": "Đoạn G",
+      "idea": "Khó tách bạch nụ cười xã hội và nụ cười cảm xúc vì giữa hai cực là cả một phổ rộng; một nụ cười có thể vừa xã hội vừa cảm xúc, từ nhoẻn miệng nhẹ đến cười cả khuôn mặt vì vui sướng thật sự.",
+      "answers": [
+        { "q": 36, "ans": "NO", "quote": "The difficulty with distinguishing 'social' from 'emotional' smiles, however, is that there is a broad spectrum of facial expressions and emotional states between the two extremes", "how": "Câu hỏi nói phân biệt hai loại nụ cười là DỄ; người viết mở đoạn bằng \"The difficulty with distinguishing...\" tức là khó → NO." }
+      ]
+    }
+  ],
+  "tips": [
+    "Bảng ghi chú 27–31 bám sát trật tự đoạn A → C, nên điền xong tới đâu thì gạch tới đó; nếu đã sang đoạn D mà còn trống thì chắc chắn đã bỏ sót, không phải câu nằm ở sau.",
+    "Yes/No/Not Given ở bài này kiểm tra ý kiến của NGƯỜI VIẾT: đoạn E trình bày dài quan điểm của người khác rồi mới bác bỏ, nên phải đọc hết đoạn mới chốt (câu 33).",
+    "Hai câu bẫy \"only\" (câu 35) và \"easy\" (câu 36) đều thành NO; thấy từ tuyệt đối hoặc đánh giá dễ/khó là phải tìm đúng câu người viết nói ngược lại."
+  ]
+}

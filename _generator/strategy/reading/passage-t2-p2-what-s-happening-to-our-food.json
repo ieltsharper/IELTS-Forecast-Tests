@@ -1,0 +1,68 @@
+{
+  "step1": "Tiêu đề \"What's happening to our food?\" và sapo (\"cách sản xuất và chế biến có khiến thức ăn kém bổ hơn thời ông bà không?\") báo trước một bài tranh luận: ý kiến cho rằng dinh dưỡng giảm, rồi ý kiến phản bác, rồi vận chuyển – bảo quản – chế biến, cuối cùng là kết luận cân bằng. Q14–18 hỏi \"section nào chứa thông tin\" nên chỉ gán được sau khi đọc xong từng phần; Q19–22 dò theo tên chuyên gia; Q23–26 dồn ở phần nói về vận chuyển và đông lạnh. Lưu ý bài chia làm 5 phần A–E nhưng in thành 6 đoạn: phần C gồm hai đoạn (vận chuyển và hái xanh).",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["14–18", "Matching information (phần A–E)", "Không, chốt sau khi đọc xong mỗi phần", "harvested too soon / taste, not a great difference, a comparison, attractive appearance, popularity of a new development"],
+    ["19–22", "Matching features – chuyên gia (A–F)", "Có, nhờ tên riêng", "Davis, Finglas, Decker, Wagstaff, Collins, Buttriss"],
+    ["23–26", "Summary completion (ONE WORD ONLY)", "Có, nằm ở phần C và D", "chilling, picked before ripe, cabbage, frozen"]
+  ],
+  "typesNote": "Vừa đọc vừa chốt theo từng đoạn: tên chuyên gia hiện ở đâu thì giải quyết câu 19–22 ở đó, còn câu 14–18 thì tóm ý đoạn rồi gán ngay chữ cái phần tương ứng.",
+  "walk": [
+    {
+      "para": "Đoạn A",
+      "idea": "Donald Davis thấy dinh dưỡng trong nhiều loại rau quả giảm rõ rệt và quy trách nhiệm cho canh tác chạy theo sản lượng: cây năng suất cao không kịp tạo/hấp thụ dưỡng chất nên dinh dưỡng bị \"pha loãng\" như pha nước vào nước cam; tuy vậy ý này vẫn gây tranh cãi.",
+      "answers": [
+        { "q": 16, "ans": "A", "quote": "It's like taking a glass of orange juice and adding water to it. If you do that, the concentration of nutrients that was in the original juice drops", "how": "\"a comparison which illustrates why developments in agriculture may reduce the amounts of nutrients\" ↔ đúng phép so sánh với ly nước cam pha loãng, dùng để giải thích vì sao cây năng suất cao kém dinh dưỡng." }
+      ],
+      "note": "Phần A cũng nói dinh dưỡng \"vary widely\" tùy giống và thời điểm thu hoạch — đó là lý do ý kiến này còn gây tranh cãi, không phải đáp án cho câu 15."
+    },
+    {
+      "para": "Đoạn B",
+      "idea": "Mặt khác, canh tác thâm canh làm nguồn thực phẩm dồi dào hơn: Finglas thừa nhận một số vi chất giảm nhưng không coi là vấn đề vì ta ăn đa dạng hơn; Decker nói mức giảm không đáng kể vì tuổi thọ đã tăng; chính Davis cũng công nhận chênh lệch là nhỏ, dù thiếu vi chất làm tăng nguy cơ bệnh tật.",
+      "answers": [
+        { "q": 15, "ans": "B", "quote": "If nutrients are declining, the losses are insignificant, he says", "how": "\"not a great difference between the quantity of nutrients in our food now and in the past\" ↔ \"the losses are insignificant\" và \"any differences in nutrient levels are relatively small\" → phần B." },
+        { "q": 19, "ans": "A", "quote": "They aren't overt deficiencies in the usual sense, but they increase susceptibility to lots of different problems.", "how": "\"People are more likely to become ill if they have low levels of some nutrients\" ↔ \"increase susceptibility to lots of different problems\"; người nói là Davis = A (câu trước: \"many people don't get the recommended amounts of nutrients such as iron, magnesium, and calcium\")." },
+        { "q": 21, "ans": "C", "quote": "Over the last century, lifespans have got longer, people are bigger and stronger, and a lot of that has to do with the food supply being better.", "how": "\"An improved diet has made people nowadays live longer and be healthier\" ↔ lời Eric Decker = C. Bẫy: Finglas (B) cũng khen nguồn thực phẩm nhưng nói về sự đa dạng, không nói tuổi thọ." },
+        { "q": 22, "ans": "B", "quote": "we eat a wider range of foods today than we did 10 years ago, let alone 40 years ago", "how": "\"People's diets are more varied now than they were in the past\" ↔ \"a wider range of foods today\"; người nói là Paul Finglas = B." }
+      ],
+      "note": "Phần B có ba người nói liên tiếp (Finglas, Decker, Davis). Phải gắn đúng câu trích với đúng người: ai nói về đa dạng (B), ai nói về tuổi thọ (C), ai nói về nguy cơ bệnh (A)."
+    },
+    {
+      "para": "Đoạn C (phần đầu)",
+      "idea": "Thực phẩm bị vận chuyển ngày càng xa: rau quả trong siêu thị trông bóng bẩy tươi mới nhưng thường đã hái từ mấy ngày trước; vitamin C và axit folic phân hủy ngay sau khi hái, và theo Wagstaff làm lạnh là cách tốt nhất để làm chậm các phản ứng do enzyme gây ra, nên nên ưu tiên chuỗi cung ứng ngắn.",
+      "answers": [
+        { "q": 17, "ans": "C", "quote": "Fruit and vegetables in supermarkets might look shiny and fresh, but often they were picked several days earlier.", "how": "\"customers could be deceived by the attractive appearance\" ↔ \"might look shiny and fresh, but... picked several days earlier\"; chữ \"but\" chính là ý \"bị đánh lừa\" → phần C." },
+        { "q": 23, "ans": "enzymes", "quote": "Lots of these reactions are driven by enzymes,' says Carol Wagstaff, from the University of Reading, UK, who points out that chilling is the best way of slowing down such reactions", "how": "\"chilling is used to slow down the effect that ___ have on them\" ↔ các phản ứng \"driven by enzymes\" và \"chilling is the best way of slowing down such reactions\"." }
+      ]
+    },
+    {
+      "para": "Đoạn C (phần sau)",
+      "idea": "Nhiều loại quả, nổi tiếng nhất là cà chua, bị hái khi còn xanh; Wagstaff thừa nhận điều này làm mất một phần hương vị nhưng để chín rồi vận chuyển sẽ bị dập nát; ngoài ra mỗi cách vận chuyển và bảo quản tác động khác nhau: vitamin C mất trong bóng tối, còn glucosinolate trong rau cải mất dưới ánh sáng.",
+      "answers": [
+        { "q": 14, "ans": "C", "quote": "Wagstaff agrees that this may cause some loss of flavor, compared with a tomato that you have grown at home", "how": "\"an admission that if one type of food is harvested too soon, its taste may be affected\" ↔ \"agrees\" (= thừa nhận) + \"some loss of flavor\" với cà chua hái xanh → phần C." },
+        { "q": 24, "ans": "bruising", "quote": "because of the bruising and other types of damage that would occur if ripe fruits were transported through a typical supply chain", "how": "\"must be picked before they are ripe to avoid problems such as ___ during transportation\" ↔ \"bruising and other types of damage\"; điều kiện \"if ripe fruits were transported\" cho biết đó là lý do phải hái xanh." },
+        { "q": 25, "ans": "light", "quote": "glucosinolates – found in vegetables like cabbage – deplete in the light", "how": "\"Other foods, such as cabbage, lose nutrients when kept in the ___\" ↔ \"deplete in the light\". Bẫy đảo chiều: vitamin C mới là chất mất trong \"the dark\", đừng điền nhầm." }
+      ],
+      "note": "Cặp đối lập dark ↔ light ngay trong một câu là bẫy kinh điển: gắn cabbage với light, vitamin C với dark."
+    },
+    {
+      "para": "Đoạn D",
+      "idea": "Bất ngờ là rau quả đông lạnh thường bổ hơn hàng tươi (đậu Hà Lan đông lạnh bổ hơn đậu mua còn vỏ) và ít phụ gia hơn; chế biến đôi khi làm tăng lợi ích (lycopene trong tương cà dễ hấp thụ hơn cà chua tươi); rau quả \"fresh-cut\" bán chạy, cứ năm người Anh thì một người mua hằng tuần, và Buttriss cho rằng dù mất chút vitamin thì ăn được nhiều hơn vẫn có lợi.",
+      "answers": [
+        { "q": 18, "ans": "D", "quote": "One in five adults in the UK regularly buys fruit and vegetables in this form every week, according to market research firm Mintel.", "how": "\"evidence of the popularity of a new development in food processing which aims to save customers trouble\" ↔ số liệu Mintel về \"fresh-cut\" (gọt, cắt sẵn, salad đóng túi) → phần D. Chính chữ \"A recent trend\" cho biết đây là cái mới." },
+        { "q": 20, "ans": "F", "quote": "But if their availability means that such vegetables are consumed in greater quantities, then the net effect is beneficial.", "how": "\"Making healthy foods easy to cook may be more important than their vitamin content\" ↔ lời Judy Buttriss = F: dù \"may have a lower content of some vitamins\", việc tiện dụng khiến người ta ăn nhiều hơn nên \"the net effect is beneficial\"." },
+        { "q": 26, "ans": "peas", "quote": "Frozen peas are much more nutritious than those you buy ready to shell", "how": "\"Vegetables such as ___, which are picked fresh and transported to the supermarket, may be less nutritious than those which are frozen\" ↔ đúng phép so sánh về đậu Hà Lan; \"those you buy ready to shell\" là hàng tươi còn vỏ." }
+      ]
+    },
+    {
+      "para": "Đoạn E",
+      "idea": "Kết luận: sản xuất, chế biến và bảo quản hiện đại có thể làm thực phẩm kém bổ đi một chút nhưng làm nó sẵn có hơn nhiều, và theo Davis điều quan trọng nhất là ăn nhiều rau quả, ngũ cốc nguyên hạt và giảm đồ tinh chế, chứ không phải lo về cách trồng hay vận chuyển.",
+      "answers": []
+    }
+  ],
+  "tips": [
+    "Bài chia 5 phần A–E nhưng in thành 6 đoạn: phần C gồm cả đoạn về vận chuyển và đoạn về hái xanh, nên hai câu 14 và 17 cùng ra đáp án C (đề đã nhắc \"may use any letter more than once\").",
+    "Dạng matching chuyên gia: mỗi người chỉ nói một ý cốt lõi — Davis (dinh dưỡng giảm, thiếu vi chất), Finglas (ăn đa dạng hơn), Decker (tuổi thọ tăng), Wagstaff (vận chuyển, làm lạnh), Collins (đông lạnh), Buttriss (tiện dụng). Nhớ cặp người–ý là xong.",
+    "Chú ý các cặp đối lập trong cùng một câu: dark ↔ light (Q25), fresh ↔ frozen (Q26), ripe ↔ unripe (Q24). Đọc hết câu rồi mới điền."
+  ]
+}

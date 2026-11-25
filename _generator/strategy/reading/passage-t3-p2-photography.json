@@ -1,0 +1,77 @@
+{
+  "step1": "Tiêu đề PHOTOGRAPHY và sapo nói nhiếp ảnh ra đời giữa thế kỷ 19 và lập tức gây tranh cãi về địa vị thẩm mỹ lẫn công dụng xã hội. Đoán mạch bài: tranh luận ảnh có phải nghệ thuật không → ý kiến phản đối (Baudelaire) → ảnh như tư liệu → hai cách phản ứng của nhiếp ảnh gia → trường phái 'straight photography' → họa sĩ tham gia nhiếp ảnh và chân dung → ảnh hưởng ngược lên hội họa → ảnh tái hiện tác phẩm nghệ thuật. Q14–17 (Matching Information) rải khắp bài, chỉ chốt được khi đọc xong từng đoạn; Q18–22 nằm gọn trong đoạn D–E; Q23–26 (TFNG) ở nửa sau, chủ yếu đoạn F–G.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["14–17", "Matching information (đoạn A–H)", "Không: phải đọc xong đoạn mới gán", "threat posed to art, skills of artists, imitate art, influence on painters"],
+    ["18–22", "Summary completion – đoạn D hoặc E (ONE WORD ONLY)", "Có, theo thứ tự trong hai đoạn", "two ways, carefully arranging, rather ___, look like a canvas, some sort of ___ painting"],
+    ["23–26", "True / False / Not Given", "Có (từ khóa), nhưng cần đọc kỹ cả đoạn", "1850s trained artists, art courses, portrait painting, accuracy"]
+  ],
+  "typesNote": "Chỉ Q18–22 và Q23–26 chạy theo thứ tự bài; Q14–17 phải vừa đọc vừa hỏi 'đoạn này nói ý nào trong bốn ý kia?' rồi chốt luôn, không để dành.",
+  "walk": [
+    {
+      "para": "Đoạn A",
+      "idea": "Trung tâm của tranh luận thế kỷ 19 là nhiếp ảnh có phải nghệ thuật không: nó được ca ngợi vì ghi hình chính xác bằng máy móc, nhưng cũng chính vì thế bị cho là không có chỗ cho sáng tạo của nghệ sĩ.",
+      "answers": [],
+      "note": "Đoạn A chỉ nêu hai mặt của cùng một lập luận, chưa phải là 'nỗi lo nhiếp ảnh đe dọa nghệ thuật' (Q14) – đừng vội chọn A."
+    },
+    {
+      "para": "Đoạn B",
+      "idea": "Tranh luận tiếp diễn trên báo chí; nhà thơ Baudelaire cảnh báo nhiếp ảnh sẽ thay thế hoặc làm hỏng nghệ thuật, và cho rằng nó chỉ nên phục vụ nghiên cứu trí tuệ.",
+      "answers": [
+        { "q": 14, "ans": "B", "quote": "it will not be long before it has supplanted or corrupted art altogether", "how": "\"fears voiced about the potential threat posed to art\" ↔ lời cảnh báo của Baudelaire rằng nhiếp ảnh sẽ \"supplanted or corrupted art\"; \"voiced\" ↔ \"asserted\". Câu dài: bộ khung là 'if photography is allowed to deputize for art' (điều kiện) + 'it will not be long before it has supplanted or corrupted art' (kết quả) – chính mệnh đề kết quả mới là nỗi lo." }
+      ]
+    },
+    {
+      "para": "Đoạn C",
+      "idea": "Không chỉ Baudelaire: độ chính xác tuyệt đối bị xem là đặc trưng của nhiếp ảnh, và nhu cầu khám phá, ghi chép, phân loại trải nghiệm con người khiến người ta coi nhiếp ảnh là tư liệu tự nhiên chủ nghĩa hơn là nghệ thuật.",
+      "answers": []
+    },
+    {
+      "para": "Đoạn D",
+      "idea": "Nhiếp ảnh gia phản ứng theo hai hướng: hoặc chấp nhận nhiếp ảnh khác nghệ thuật và đi tìm đặc tính riêng, hoặc chứng minh ảnh có thể được dàn dựng để giống tranh – trường phái 'Pictorial' từ thập niên 1850 bố cục kỹ, làm ảnh hơi mờ, chọn đề tài ngụ ngôn và cào xước bản in cho giống mặt toan.",
+      "answers": [
+        { "q": 16, "ans": "D", "quote": "produce pictures which in some ways resembled paintings", "how": "\"the attempts of photographers to imitate art\" ↔ cả đoạn D nói về cách làm cho ảnh giống tranh (blurred, allegorical subjects, scratched prints để \"imitate something of the appearance of a canvas\")." },
+        { "q": 18, "ans": "paintings", "quote": "pictures which in some ways resembled paintings", "how": "\"certain that they could create pictures similar to ___\" ↔ \"pictures which ... resembled paintings\"; similar to = resembled." },
+        { "q": 19, "ans": "composition", "quote": "careful arrangement of all the elements of the composition", "how": "\"carefully arranging the different parts of the ___\" ↔ \"careful arrangement of all the elements of the composition\"; parts = elements." },
+        { "q": 20, "ans": "blurred", "quote": "they ensured that the image was somewhat blurred", "how": "\"causing the picture to be rather ___\" ↔ \"the image was somewhat blurred\"; rather = somewhat." },
+        { "q": 21, "ans": "scratched", "quote": "scratched their prints in an effort to imitate something of the appearance of a canvas", "how": "\"wanted to try to make the print look like a canvas even ___ their photographs\" ↔ \"scratched their prints ... to imitate ... a canvas\"; cần động từ quá khứ nên là scratched." }
+      ],
+      "note": "Đoạn D rất dày đáp án (4 chỗ trống) và đi đúng thứ tự: paintings → composition → blurred → scratched. Đọc chậm một lượt là đủ."
+    },
+    {
+      "para": "Đoạn E",
+      "idea": "Phe còn lại đề cao 'straight photography' theo hướng tư liệu trực tiếp, không muốn coi nhiếp ảnh là một kiểu tranh đơn sắc, mà quan tâm khả năng ghi lại thế giới thị giác một cách chính xác.",
+      "answers": [
+        { "q": 22, "ans": "monochrome", "quote": "did not want to treat the medium as a kind of monochrome painting", "how": "\"should not be looked upon as some sort of ___ painting\" ↔ \"did not want to treat the medium as a kind of monochrome painting\"; some sort of = a kind of." }
+      ]
+    },
+    {
+      "para": "Đoạn F",
+      "idea": "Ở Anh và Pháp ban đầu nhiếp ảnh được coi trọng vì khả năng ghi chép kỹ thuật; theo Margaret Harker, nhiếp ảnh phát triển thành nghệ thuật cuối thập niên 1850 nhờ ngày càng nhiều người được đào tạo hội họa tham gia; ảnh chân dung rẻ hơn nên phổ cập, dù tranh chân dung vẫn dành cho giới giàu có.",
+      "answers": [
+        { "q": 15, "ans": "F", "quote": "the increasing involvement of people trained as artists. They brought with them a concern for form and composition and, in particular, the use of light", "how": "\"the skills of artists being used in photography\" ↔ người được đào tạo làm họa sĩ mang theo hiểu biết về hình khối, bố cục và ánh sáng. Phân biệt với đoạn G: G nói ảnh tác động lên họa sĩ, còn F nói họa sĩ đóng góp cho ảnh." },
+        { "q": 23, "ans": "FALSE", "quote": "the increasing involvement of people trained as artists", "how": "Câu hỏi nói họa sĩ được đào tạo \"reluctant to take up photography\" vào thập niên 1850; bài nói họ tham gia ngày càng nhiều → mâu thuẫn, FALSE. Bẫy: mốc \"late 1850s\" khớp nên dễ tưởng là đúng, nhưng chiều của thông tin ngược lại." },
+        { "q": 24, "ans": "NOT GIVEN", "how": "Bài chỉ nói những người \"trained as artists\" tham gia nhiếp ảnh, không hề nói nhiếp ảnh gia thấy cần đi học các khóa nghệ thuật → NOT GIVEN. Bẫy: \"trained\" khiến dễ nhầm với \"art courses\"." },
+        { "q": 25, "ans": "FALSE", "quote": "the painted portrait was still commissioned by the wealthy and the aristocracy", "how": "Câu hỏi nói nhiếp ảnh chấm dứt nhu cầu vẽ chân dung; bài nói tranh chân dung vẫn tiếp tục được giới giàu đặt hàng (\"a continuing hierarchy\") → FALSE. Câu dài: khung chính là 'the studio photographer could offer a similar service more cheaply', còn 'while few could afford the time and cost of sitting for a painted portrait' là mệnh đề tương phản nêu bối cảnh, và câu 'But it did allow...' nhấn thêm rằng tranh vẽ không mất đi." }
+      ]
+    },
+    {
+      "para": "Đoạn G",
+      "idea": "Nhiếp ảnh buộc họa sĩ xem lại tiềm năng của sơn dầu: ảnh bắt được nét giống và cảm giác tức thời, có thể đã thúc đẩy phái Ấn tượng thử nghiệm, và giải phóng hội họa khỏi nhiệm vụ mô tả y như thật; quan hệ hai bên là cộng sinh.",
+      "answers": [
+        { "q": 17, "ans": "G", "quote": "photography provoked artists to re-examine the nature and potential of paint as a particular medium", "how": "\"the influence of photography on artists and painting\" ↔ cả đoạn G: ảnh thúc đẩy Impressionists thử nghiệm và giải phóng hội họa." },
+        { "q": 26, "ans": "TRUE", "quote": "photography released painting from its responsibility for literal depiction, allowing it to become more experimental", "how": "\"some painters no longer concerned themselves with accuracy\" ↔ hội họa được giải phóng khỏi \"responsibility for literal depiction\" (mô tả y như thật = accuracy) → TRUE." }
+      ]
+    },
+    {
+      "para": "Đoạn H",
+      "idea": "Nhiếp ảnh còn mở rộng nghệ thuật ở vai trò tái hiện tác phẩm: không cần đến Florence hay Ai Cập, người xem có thể ngắm bản sao tại triển lãm.",
+      "answers": []
+    }
+  ],
+  "tips": [
+    "Với Matching Information, hãy phân biệt chiều ảnh hưởng: đoạn F = họa sĩ giúp nhiếp ảnh, đoạn G = nhiếp ảnh tác động lên hội họa, đoạn D = ảnh bắt chước tranh.",
+    "Đề Q18–22 yêu cầu lấy từ trong đoạn D hoặc E và đúng dạng của câu – chú ý dạng động từ quá khứ (scratched) và tính từ (blurred).",
+    "Ba câu TFNG 23–25 đều nằm trong một đoạn F: đọc hết đoạn rồi mới chốt cả ba, đừng dừng ở nửa đoạn."
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "step1": "Tiêu đề \"The History of Steel\" báo trước một bài lịch sử theo trình tự thời gian: cách luyện thép thời cổ (Ấn Độ, Trung Quốc, La Mã) → Cách mạng Công nghiệp ở châu Âu → quy trình Bessemer → công trình thép ở Mỹ → thép thế kỷ 20. Vì bài theo mốc thời gian nên: Q14–18 (ghép tên người) rải từ đoạn 2 đến đoạn 5, Q19–22 (tóm tắt \"The Steel Industry in the 20th Century\") chắc chắn dồn ở đoạn cuối, Q23–26 (TRUE/FALSE/NOT GIVEN) đi theo thứ tự bài từ đoạn 1 trở đi.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["14–18", "Matching features – ghép với tên người (A–E)", "Có: quét tên riêng in hoa", "Huntsman, Carnegie, Bessemer, Liu Bang, Cort"],
+    ["19–22", "Summary completion (NO MORE THAN TWO WORDS) – chỉ về thế kỷ 20", "Có: cả nhóm nằm ở đoạn cuối, theo thứ tự", "early decades of the 20th century, surgery, storage, world wars, American coin"],
+    ["23–26", "True / False / Not Given", "Có (từ khóa), nhưng phải đọc kỹ cả câu", "wootz exported, Bessemer process in China, wrought iron rails, Brooklyn Bridge largest"]
+  ],
+  "typesNote": "Đọc một lượt theo dòng thời gian: gặp tên người thì chốt ngay câu 14–18 tương ứng, gặp từ khóa của 23–26 thì kết luận luôn, và để dành đoạn 6 cho toàn bộ bài tóm tắt.",
+  "walk": [
+    {
+      "para": "Đoạn 1",
+      "idea": "Thép là hợp kim sắt–carbon làm ra bằng quá trình smelting; kỹ thuật này có từ khoảng thế kỷ 13 TCN, còn thép sản xuất quy mô lớn đầu tiên là wootz steel ở Nam Ấn Độ và Sri Lanka, nổi tiếng bền và được xuất khẩu khắp nơi.",
+      "answers": [
+        { "q": 23, "ans": "FALSE", "quote": "It was exported throughout the world, but became particularly prevalent in the Middle East", "how": "Câu hỏi có chữ \"only exported to the Middle East\"; bài nói xuất khẩu khắp thế giới, Trung Đông chỉ là nơi phổ biến nhất nên mâu thuẫn → FALSE. Bẫy nằm ở từ chỉ giới hạn \"only\": thấy only/all/never là phải kiểm tra lại phạm vi." }
+      ],
+      "note": "Hai mốc thời gian dễ lẫn: thế kỷ 13 TCN là lúc biết smelting, thế kỷ 6 TCN mới là sản xuất thép quy mô lớn đầu tiên."
+    },
+    {
+      "para": "Đoạn 2",
+      "idea": "Ngoài nồi nấu (crucible) của wootz, Trung Quốc và châu Âu dùng cách khác: người La Mã tìm ra tempering, còn Trung Quốc đã có kỹ thuật tinh vi từ thế kỷ 11, kể cả một dạng sơ khai của quy trình Bessemer.",
+      "answers": [
+        { "q": 16, "ans": "D", "quote": "Some of this steel was probably produced through combining wrought iron and high-quality cast iron, as was the case with the sword of Liu Bang", "how": "\"a weapon made of two types of iron\" ↔ \"sword\" + \"combining wrought iron and high-quality cast iron\" (hai loại sắt) → Liu Bang = D. Các tên khác trong bài đều gắn với phát minh, không gắn với vũ khí cá nhân." },
+        { "q": 24, "ans": "TRUE", "quote": "including an early version of the Bessemer process which would revolutionise European steel manufacturing around eight centuries later", "how": "Xương sống câu dài: WHO = \"Sophisticated methods of steel production\", DOES WHAT = \"were in use in China from at least the 11th century AD\"; phần \"including...\" nói rõ đã có một dạng sơ khai của Bessemer, rồi mệnh đề quan hệ \"which would revolutionise European steel manufacturing\" + \"around eight centuries later\" cho biết châu Âu dùng sau tám thế kỷ → TRUE." }
+      ],
+      "note": "Tempering là phát minh của người La Mã (không có tên riêng trong danh sách A–E) nên không dùng cho câu 14–18."
+    },
+    {
+      "para": "Đoạn 3",
+      "idea": "Cách mạng Công nghiệp thế kỷ 18 làm nhu cầu thép tăng vọt nhờ ba đổi mới: kỹ thuật nấu trong nồi của Huntsman (1740), động cơ hơi nước, và hệ thống cán thép của Henry Cort (1783).",
+      "answers": [
+        { "q": 15, "ans": "A", "quote": "Huntsman was a clockmaker who wanted to make a better quality of steel for his clock springs", "how": "\"better steel for clocks\" ↔ \"a better quality of steel for his clock springs\" → Benjamin Huntsman = A." },
+        { "q": 17, "ans": "E", "quote": "Henry Cort's invention of the steel rolling system in 1783", "how": "\"invented a steel rolling production system\" khớp gần như nguyên văn với \"the steel rolling system\" → Henry Cort = E. Đừng nhầm với Huntsman ở cùng đoạn: ông này là crucible, không phải rolling." }
+      ]
+    },
+    {
+      "para": "Đoạn 4",
+      "idea": "Quy trình Bessemer (Henry Bessemer, 1856) thổi khí vào sắt nóng chảy để loại tạp chất, cho thép bền hơn và rẻ hơn, mở đường cho sản xuất hàng loạt và cho thép thay sắt rèn trong đường ray.",
+      "answers": [
+        { "q": 14, "ans": "C", "quote": "It was developed by Henry Bessemer in 1856, although it had been used in various forms for centuries, and subsequently allowed for the inexpensive mass production of steel", "how": "\"cheaply produce large quantities\" ↔ \"inexpensive mass production\" → Henry Bessemer = C. Bẫy: đoạn 2 cũng nhắc Bessemer process nhưng đó là bản sơ khai ở Trung Quốc, không phải người phát triển." },
+        { "q": 25, "ans": "FALSE", "quote": "where it would soon replace less durable wrought iron rails", "how": "Câu hỏi nói sắt rèn bền hơn thép; bài gọi đường ray sắt rèn là \"less durable\" (kém bền hơn) nên ngược lại → FALSE. Bẫy đảo chiều so sánh: đọc kỹ ai là \"less\"." }
+      ]
+    },
+    {
+      "para": "Đoạn 5",
+      "idea": "Hai công trình Mỹ thập niên 1880 – cầu Brooklyn (cầu treo thép đầu tiên) và Home Insurance Building (nhà chọc trời thép đầu tiên) – đánh dấu Mỹ dẫn đầu thế giới, một phần nhờ đế chế thép của Andrew Carnegie, chủ yếu cung cấp thép làm đường sắt.",
+      "answers": [
+        { "q": 18, "ans": "B", "quote": "Andrew Carnegie, who built a massive steel empire which stretched across the United States", "how": "\"constructed a huge steel business in America\" ↔ \"built a massive steel empire\" → Andrew Carnegie = B." },
+        { "q": 26, "ans": "NOT GIVEN", "how": "Bài chỉ nói cầu Brooklyn là cây cầu treo bằng thép ĐẦU TIÊN (\"the first steel suspension bridge\"), hoàn toàn không nói nó LỚN NHẤT hay còn giữ vị trí đó đến nay. First ≠ largest: đây là bẫy đổi tính từ so sánh nhất." }
+      ]
+    },
+    {
+      "para": "Đoạn 6",
+      "idea": "Thế kỷ 20: thép không gỉ (1912) mở rộng ứng dụng sang đồ gia dụng, dụng cụ phẫu thuật, bồn chứa; hai cuộc thế chiến đẩy sản lượng lên cao và thép còn thay đồng trong đồng xu Mỹ; gần đây Trung Quốc vượt Mỹ với hơn 50% sản lượng thế giới.",
+      "answers": [
+        { "q": 19, "ans": "stainless steel", "quote": "steel's role as the material of modern industry was further established by the invention of rust-resistant stainless steel in 1912", "how": "\"grew... in the early decades of the 20th century due to the creation of ___\" ↔ \"the invention of rust-resistant stainless steel in 1912\"; creation ↔ invention. Tối đa hai từ nên viết stainless steel (bỏ rust-resistant)." },
+        { "q": 20, "ans": "housewares", "quote": "It led to the use of steel in housewares, surgical instruments and storage tanks", "how": "Bài tóm tắt liệt kê \"surgery, storage, and as ___\", tức là lấy lại hai mục surgical instruments và storage tanks, nên mục còn lại trong danh sách là housewares." },
+        { "q": 21, "ans": "world wars", "quote": "the two world wars both resulted in a spike in the production of steel", "how": "Chỗ trống nằm trong \"Although steel was in ___ during these conflicts\" và đáp án chính thức là world wars, nên cứ viết theo key." },
+        { "q": 22, "ans": "copper", "quote": "even replaced copper, which was much rarer, as the material of the American one cent coin", "how": "\"replace ___ as the material of one of the American coins\" ↔ \"replaced copper... as the material of the American one cent coin\"; mệnh đề \"which was much rarer\" giải thích lý do, không phải đáp án." }
+      ],
+      "note": "Theo mạch bài, chỗ trống câu 21 hợp lý nhất là \"high demand\" (\"Despite this high demand\"); đáp án chính thức lại ghi \"world wars\". Làm bài thì vẫn ghi theo key, nhưng biết là key có vẻ sai."
+    }
+  ],
+  "tips": [
+    "Bài lịch sử: luôn bám mốc năm và tên riêng. Danh sách A–E của câu 14–18 chính là bản đồ đoạn, quét tên là chốt được ngay mà không cần đọc lại.",
+    "TRUE/FALSE/NOT GIVEN ở đây toàn bẫy từ chỉ phạm vi và so sánh: \"only\" (câu 23), \"less durable\" (câu 25), \"first\" bị đổi thành \"largest\" (câu 26).",
+    "Bài tóm tắt câu 19–22 chỉ nói về thế kỷ 20 nên không cần đọc lại năm đoạn đầu; cứ đọc thẳng đoạn 6 và điền theo thứ tự."
+  ]
+}

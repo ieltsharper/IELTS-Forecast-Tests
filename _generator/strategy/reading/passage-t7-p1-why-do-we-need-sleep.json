@@ -1,0 +1,74 @@
+{
+  "step1": "Tiêu đề \"Why Do We Need Sleep?\" cho biết bài khoa học thường thức về giấc ngủ. Đoán trước mạch bài: số liệu thiếu ngủ và hậu quả → các rối loạn giấc ngủ → vì sao giấc ngủ dễ bị phá → thiếu ngủ hại gì → hai pha NREM và REM → có chữa được không. Q1–7 (matching information) rải khắp bài nên không đoán vị trí được, phải chốt khi đọc xong từng đoạn; Q8–11 chắc chắn nằm ở hai đoạn nói về NREM và REM; Q12–13 là gap-fill nên bám từ khóa CDC, car crashes, most common.",
+  "types": [
+    ["Câu", "Dạng", "Locate trước được?", "Từ khóa để scan"],
+    ["1–7", "Matching information (đoạn A–G, có thể lặp lại)", "Không, chỉ chốt được sau khi đọc xong mỗi đoạn", "accused of a crime, brain activity recordings, present-day society, overweight, medication, discovery, life-threatening"],
+    ["8–9", "Multiple choice chọn TWO (A–E) về NREM", "Có, nằm ở đoạn nói về NREM", "NREM, stages, EEG pattern, hormones"],
+    ["10–11", "Multiple choice chọn TWO (A–E) về REM", "Có, nằm ở đoạn nói về REM", "REM, eye movements, dreaming, creative"],
+    ["12–13", "Sentence completion (ONE WORD ONLY)", "Có, theo thứ tự bài", "CDC, car crashes, most common sleep disorder"]
+  ],
+  "typesNote": "Chỉ Q12–13 và Q8–11 là định vị trước được; Q1–7 phải dùng kỹ thuật One-shot: đọc hết một đoạn, hỏi ngay \"đoạn này chứa thông tin của câu nào?\" rồi chốt, không quay lại.",
+  "walk": [
+    {
+      "para": "Đoạn A",
+      "idea": "Hơn 80 triệu người Mỹ thiếu ngủ kinh niên; sự mệt mỏi gây tai nạn xe, sai sót y khoa, và chỉ lệch một giờ đồng hồ cũng làm tăng đau tim.",
+      "answers": [
+        { "q": 7, "ans": "A", "quote": "contributes to more than a million auto accidents each year", "how": "\"life-threatening consequences\" ↔ tai nạn ô tô, sai sót y khoa, \"24 percent increase in heart attacks\" và \"fatal car crashes\" – đều là hậu quả chết người. Đoạn duy nhất liệt kê hậu quả gây chết." },
+        { "q": 12, "ans": "fatigue", "quote": "The resulting fatigue contributes to more than a million auto accidents each year", "how": "Câu hỏi có đủ hai mốc \"According to the CDC\" và \"car crashes\" nên chắc chắn ở đoạn A; \"leads to\" ↔ \"The resulting\", nên từ cần điền là danh từ chỉ kết quả: fatigue (ONE WORD ONLY nên không viết \"the fatigue\")." }
+      ],
+      "note": "Chỗ này có nhiều con số (80 million, 24 percent) dễ hút mắt, nhưng Q12 cần một DANH TỪ, không phải số."
+    },
+    {
+      "para": "Đoạn B",
+      "idea": "Khoảng một phần ba người Mỹ mắc ít nhất một rối loạn giấc ngủ; liệt kê các hội chứng lạ, nhưng mất ngủ (insomnia) là phổ biến nhất.",
+      "answers": [
+        { "q": 13, "ans": "insomnia", "quote": "insomnia is by far the most prevalent of these problems", "how": "\"the most common sleep disorder\" ↔ \"by far the most prevalent\". Bẫy: đoạn này còn nêu sleep apnea, exploding head syndrome, Kleine-Levin – đó là các bệnh HIẾM (\"much rarer and stranger\"), không phải phổ biến nhất." }
+      ]
+    },
+    {
+      "para": "Đoạn C",
+      "idea": "Tiến hóa cho ta giấc ngủ dễ bị đánh thức để ứng phó khẩn cấp, nhưng xã hội hiện đại (đồng hồ báo thức, giờ làm cố định, lo lắng, còi xe) liên tục kích hoạt cơ chế đó.",
+      "answers": [
+        { "q": 3, "ans": "C", "quote": "in the modern world, our ancient innate wake-up call is constantly triggered by something that is non-life threatening", "how": "\"present-day society interrupts sleep\" ↔ \"in the modern world\" + \"the industrial revolution, which brought us alarm clocks and fixed work schedules\". Đoạn duy nhất đối lập đời sống hiện đại với thời trước." }
+      ],
+      "note": "Câu dài then chốt: xương sống là \"our wake-up call is triggered by something non-life threatening\"; mệnh đề phụ \"which brought us alarm clocks and fixed work schedules\" giải thích industrial revolution, còn \"Before the industrial revolution... we could often counteract a sleep deficit\" là vế tương phản với \"That is no longer possible\"."
+    },
+    {
+      "para": "Đoạn D",
+      "idea": "Thiếu ngủ làm hỏng vỏ não trước trán: suy giảm nhận thức, cáu gắt, nghi phạm nhận tội để được ngủ, nguy cơ trầm cảm và béo phì do hormone ghrelin.",
+      "answers": [
+        { "q": 1, "ans": "D", "quote": "sleep-deprived suspects held by the police will often confess to anything in exchange for rest", "how": "\"a person accused of a crime\" ↔ \"suspects held by the police\"; \"an example of\" ↔ \"For instance\"." },
+        { "q": 4, "ans": "D", "quote": "lack of sleep has been directly tied to obesity", "how": "\"the relationship between being overweight and sleep\" ↔ \"obesity\" + \"directly tied to\". Cùng đoạn D nên nhớ đề ghi \"You may use any letter more than once\"." }
+      ],
+      "note": "Một đoạn có thể chứa hai đáp án (Q1 và Q4 đều là D). Đừng vì đã dùng D mà loại trừ."
+    },
+    {
+      "para": "Đoạn E",
+      "idea": "Pha NREM gồm bốn giai đoạn, mỗi giai đoạn có kiểu sóng não đo bằng EEG riêng; giai đoạn ba và bốn là giấc ngủ sâu, nơi tế bào tiết phần lớn hormone tăng trưởng.",
+      "answers": [
+        { "q": 2, "ans": "E", "quote": "a distinctive regular pattern of brain activity, as shown on an EEG (electroencephalogram) device – a machine that measures electrical impulses", "how": "\"recordings of different types of brain activity\" ↔ các chỉ số EEG khác nhau ở từng giai đoạn: \"electric sparks\", \"big, rolling waves of brain activity as measured on an EEG\"." }
+      ],
+      "note": "Q8–9 (chọn TWO đặc điểm của NREM) chốt ngay tại đây: B vì \"makes up the first of two distinct and repetitive phases\", D vì mỗi giai đoạn có \"a distinctive regular pattern\" riêng trên EEG. Loại C (não vẫn \"stays active\"), loại E (hormone tiết nhiều ở giấc ngủ SÂU, không phải suốt NREM), loại A (bài nói NREM cần thiết như thức ăn với cơ thể nhưng không khẳng định là để \"duy trì chức năng não\")."
+    },
+    {
+      "para": "Đoạn F",
+      "idea": "REM ban đầu bị coi chỉ là một biến thể của NREM, nhưng khi phát hiện chuyển động mắt đặc trưng và việc mơ xảy ra ở đây, REM được công nhận là pha ngủ chính thứ hai.",
+      "answers": [
+        { "q": 6, "ans": "F", "quote": "REM (Rapid Eye Movement) sleep was at first believed to be only a variation of a stage in NREM sleep... once scientists documented the distinctive eye movements in REM... REM sleep was recognized as the second major phase of sleep", "how": "\"a discovery that changed ideas about how sleep is understood\" ↔ cặp đối lập \"at first believed\" / \"was recognized as\". Bẫy: đoạn E cũng có phát hiện của nhà nghiên cứu nhưng không có sự THAY ĐỔI quan niệm." }
+      ],
+      "note": "Q10–11 (chọn TWO đặc điểm của REM) chốt tại đây: B vì \"distinctive eye movements\" là dấu hiệu thể chất nhận ra REM, E vì \"REM sleep is when we are our most intelligent, insightful, creative\". Loại A (bài chỉ nói khoảng hai giờ mơ, không nói dài nhất), C (REM xử lý ký ức MỚI, không phải xóa ký ức khó chịu), D (đó là quan niệm CŨ đã bị bác bỏ)."
+    },
+    {
+      "para": "Đoạn G",
+      "idea": "Không có lối tắt cho thiếu ngủ: các chuyên gia phản đối việc dùng thuốc hay thiết bị can thiệp khi hiểu biết về giấc ngủ còn hạn chế.",
+      "answers": [
+        { "q": 5, "ans": "G", "quote": "It's tempting to manipulate sleep with drugs or devices, but we don't yet understand sleep enough to risk artificially manipulating the parts", "how": "\"medication is an ineffective solution\" ↔ \"pharmaceuticals\" / \"drugs\" + \"experts argue against shortcuts\". Bẫy: đoạn B cũng nhắc \"sleeping pills\" nhưng chỉ nêu số liệu, không đánh giá thuốc là giải pháp tồi." }
+      ]
+    }
+  ],
+  "tips": [
+    "Matching information cho phép dùng lại chữ cái: đoạn D chứa cả Q1 và Q4, nên đừng loại trừ đoạn đã dùng.",
+    "Từ khóa lặp lại ở nhiều đoạn (sleeping pills ở B và drugs ở G; EEG ở E) – phải xét Ý của câu hỏi (ví dụ, đánh giá hay chỉ nêu số liệu) chứ không chỉ khớp từ.",
+    "Với dạng chọn TWO letters, loại nhanh phương án dùng từ tuyệt đối (continuously, longest, throughout) vì bài thường chỉ nói về một giai đoạn cụ thể."
+  ]
+}
