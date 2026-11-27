@@ -390,8 +390,11 @@
     overlay.innerHTML =
       '<form class="name-box" role="dialog" aria-modal="true" aria-labelledby="name-title" novalidate>' +
       '<h2 id="name-title">' + (change ? 'Change your name' : 'Before you start: what is your name?') + '</h2>' +
-      '<p>Your answers are saved online under this name, so your teacher can see your progress and you can continue on another device.</p>' +
-      '<p class="name-rule"><strong>Please use only one name on this website</strong>, spelt the same way every time (for example, your full name). A different name starts again with no answers.</p>' +
+      (IS_LISTENING
+        ? '<p>When you check your answers, your score is saved online under this name so your teacher can see it.</p>' +
+          '<p class="name-rule"><strong>Please use only one name on this website</strong>, spelt the same way every time (for example, your full name), the same name as on the Reading pages.</p>'
+        : '<p>Your answers are saved online under this name, so your teacher can see your progress and you can continue on another device.</p>' +
+          '<p class="name-rule"><strong>Please use only one name on this website</strong>, spelt the same way every time (for example, your full name). A different name starts again with no answers.</p>') +
       '<label for="name-input">Your name</label>' +
       '<input id="name-input" type="text" autocomplete="name" maxlength="40" spellcheck="false">' +
       '<p class="name-error" id="name-error" role="alert"></p>' +
@@ -403,7 +406,7 @@
     setInert(true);
     var input = $('name-input');
     var error = $('name-error');
-    if (change && who) input.value = who.name;
+    if (change) input.value = IS_LISTENING ? storedName() : who ? who.name : '';
     if (problem) error.textContent = problem;
     input.focus();
     function close() {
@@ -424,6 +427,20 @@
       if (bad) {
         error.textContent = bad;
         input.focus();
+        return;
+      }
+      if (IS_LISTENING) {
+        // Listening pages keep the answers on this device; the name is only for the score.
+        try {
+          localStorage.setItem(NAME_KEY, n);
+        } catch (err) {}
+        close();
+        drawListenWho();
+        if (listenWaiting !== null) {
+          var waiting = listenWaiting;
+          listenWaiting = null;
+          logListening(waiting);
+        }
         return;
       }
       if (change && who && n.toLowerCase() === who.name.toLowerCase()) return close();
@@ -566,7 +583,7 @@
     showTranscripts(true);
     save();
     flush(false);
-    if (IS_LISTENING) logListening(score);
+    if (IS_LISTENING && hasAnswers(currentValues())) logListening(score);
   }
   function showAnswers() {
     data.questions.forEach(function (q) {
@@ -704,26 +721,76 @@
   }
   var sendingScore = false;
   var againScore = null;
-  // A signed-in student's score goes to their Listening progress (action listening.result, as on the other Listening pages).
-  function logListening(score) {
-    if (!token()) {
-      say('Want this result in your Listening progress? <a href="' + PORTAL + '" target="_blank" rel="noopener">Sign in to the portal</a>, then check your answers again.');
-      return;
+  var listenWaiting = null; // a score waiting for the name
+  var sentKey = storeKey + ':sent';
+  function markSent() {
+    try {
+      localStorage.setItem(sentKey, '1');
+    } catch (e) {}
+  }
+  function wasSent() {
+    try {
+      return !!localStorage.getItem(sentKey);
+    } catch (e) {
+      return true;
     }
+  }
+  // A visitor's name, under the buttons, with a way to change it
+  var listenWho = document.createElement('p');
+  listenWho.className = 'plain visitor-name';
+  listenWho.hidden = true;
+  if (portalNote) portalNote.parentNode.insertBefore(listenWho, portalNote);
+  function drawListenWho() {
+    var n = token() ? '' : storedName();
+    listenWho.hidden = !n;
+    listenWho.innerHTML = n
+      ? 'Your results are saved for your teacher under the name <strong>' + esc(n) + '</strong> <button type="button" class="link-btn" id="change-name">Change</button>'
+      : '';
+    var btn = $('change-name');
+    if (btn)
+      btn.addEventListener('click', function () {
+        askName(true);
+      });
+  }
+  // A signed-in student's score goes to their Listening progress (action listening.result, as on the other Listening pages).
+  // Anyone else types a name first and the score is saved under it for the teacher (listening.visitor.result).
+  function logListening(score) {
     if (sendingScore) {
       againScore = score;
       return;
     }
+    var signedIn = !!token();
+    var name = signedIn ? '' : storedName();
+    if (!signedIn && !name) {
+      listenWaiting = score;
+      askName(false);
+      return;
+    }
     sendingScore = true;
-    say('Saving to your portal…');
-    apiCall('listening.result', { test: data.listening.test, set: data.listening.set, correct: score })
-      .then(function () {
-        say('✓ Saved to your portal <a href="' + PORTAL + '" target="_blank" rel="noopener">Listening progress</a> (' + score + ' / ' + data.total + ', 40 minutes; you can change the minutes there).');
+    say(signedIn ? 'Saving to your portal…' : 'Saving your result for your teacher…');
+    var call = signedIn
+      ? apiCall('listening.result', { test: data.listening.test, set: data.listening.set, correct: score })
+      : apiCall('listening.visitor.result', { test: data.listening.test, set: data.listening.set, name: name, correct: score });
+    call
+      .then(function (res) {
+        if (signedIn) say('✓ Saved to your portal <a href="' + PORTAL + '" target="_blank" rel="noopener">Listening progress</a> (' + score + ' / ' + data.total + ', 40 minutes; you can change the minutes there).');
+        else {
+          markSent();
+          say('✓ Result saved for your teacher under the name <strong>' + esc(res.name) + '</strong> (' + score + ' / ' + data.total + ').');
+        }
       })
       .catch(function (e) {
-        if (e.code === 'forbidden') say(''); // a teacher account (or a locked day): nothing to log
+        if (!signedIn && e.code === 'invalid' && /name/i.test(e.message || '')) {
+          try {
+            localStorage.removeItem(NAME_KEY);
+          } catch (err) {}
+          drawListenWho();
+          say('');
+          listenWaiting = score;
+          askName(false, e.message);
+        } else if (e.code === 'forbidden') say(''); // a teacher account (or a locked day): nothing to log
         else if (e.code === 'unauthorized') say('Your portal sign-in has ended. <a href="' + PORTAL + '" target="_blank" rel="noopener">Sign in again</a>, then check your answers again.');
-        else say('Could not save to the portal: ' + esc(e.message || 'no connection') + '. Check your answers again later.');
+        else say('Could not save your result: ' + esc(e.message || 'no connection') + '. Check your answers again later.');
       })
       .then(function () {
         sendingScore = false;
@@ -806,6 +873,14 @@
   drawTimer();
   // Listening pages keep the answers in this browser only; Reading pages also save them online.
   if (!IS_LISTENING) startSync();
+  else if (!token()) {
+    // Listening pages: a visitor gives a name before starting; a result checked before names existed is sent once.
+    drawListenWho();
+    if (!storedName()) {
+      if (typeof local.score === 'number' && !wasSent()) listenWaiting = local.score;
+      askName(false);
+    } else if (typeof local.score === 'number' && !wasSent()) logListening(local.score);
+  }
 
   // For the automated checks only (no effect on students).
   window.__reading = { normalize: normalize, overLimit: overLimit, result: result, check: check, data: data, setValue: setValue };

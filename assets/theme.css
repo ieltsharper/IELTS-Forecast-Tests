@@ -1174,3 +1174,8 @@ details.transcript summary {
     padding: 6px 10px 8px;
   }
 }
+
+.visitor-name {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
