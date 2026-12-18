@@ -1175,6 +1175,38 @@ details.transcript summary {
   }
 }
 
+/* ---- Listening pages: the question-number bar stays at the bottom of the window while the page scrolls ---- */
+body.listening .pane {
+  overflow: visible; /* the page scrolls, not the pane, so the bar can stick to the window */
+}
+
+body.listening .q-nav {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  gap: 4px;
+  margin: 0 -28px -48px;
+  padding: 8px 28px 10px;
+  max-height: 5.6em;
+  overflow-y: auto;
+  background: var(--card);
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 899px) {
+  body.listening .q-nav {
+    margin: 0 -14px -28px;
+    padding: 6px 14px 8px;
+  }
+}
+
+body.listening .nav-btn {
+  width: 1.9em;
+  height: 1.9em;
+  border-radius: 6px;
+  font-size: 0.75rem;
+}
+
 .visitor-name {
   margin: 10px 0 0;
   font-size: 14px;
