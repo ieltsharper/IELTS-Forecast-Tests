@@ -1180,13 +1180,19 @@ body.listening .pane {
   overflow: visible; /* the page scrolls, not the pane, so the bar can stick to the window */
 }
 
+body.listening {
+  overflow-x: clip; /* the full-width bar below must not add a sideways scrollbar */
+}
+
 body.listening .q-nav {
   position: sticky;
   bottom: 0;
   z-index: 5;
+  justify-content: center;
   gap: 4px;
-  margin: 0 -28px -48px;
-  padding: 8px 28px 10px;
+  /* stretch to the full width of the window, whatever the width of the questions column */
+  margin: 0 calc(50% - 50vw) -48px;
+  padding: 8px 12px 10px;
   max-height: 5.6em;
   overflow-y: auto;
   background: var(--card);
@@ -1195,8 +1201,9 @@ body.listening .q-nav {
 
 @media (max-width: 899px) {
   body.listening .q-nav {
-    margin: 0 -14px -28px;
-    padding: 6px 14px 8px;
+    margin-bottom: -28px;
+    padding-top: 6px;
+    padding-bottom: 8px;
   }
 }
 
