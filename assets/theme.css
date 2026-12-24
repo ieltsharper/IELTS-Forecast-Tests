@@ -1225,3 +1225,15 @@ body.listening .nav-btn {
 /* Arrows in links and buttons are drawn larger than the words beside them. */
 @font-face{font-family:"IHArrow";src:local("Segoe UI Symbol"),local("Segoe UI"),local("Helvetica Neue"),local("Arial"),local("Roboto"),local("Noto Sans"),local("DejaVu Sans");unicode-range:U+2190-2192;size-adjust:170%}
 .topbar-link{font-family:"IHArrow",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+
+/* Map or diagram on the left, its answers on the right, so both stay in view. */
+@media (min-width: 900px) {
+  body.listening .listen-main:has(.q-group > .instr img.chart) { max-width: 1240px; }
+  body.listening .q-group:has(> .instr img.chart) { display: flow-root; }
+  body.listening .q-group > .instr:has(img.chart) { display: contents; }
+  body.listening .q-group > .instr:has(img.chart) > p { font-size: 0.95rem; margin-bottom: 4px; }
+  body.listening .q-group > .instr > p:has(> img.chart) { float: left; width: 62%; margin-top: 0; position: sticky; top: 155px; }
+  body.listening .q-group > .instr > p > img.chart { width: auto; max-height: max(360px, calc(100vh - 230px)); margin: 0 auto; }
+  body.listening .q-group > .instr > p:has(> img.chart) ~ *,
+  body.listening .q-group > .instr:has(img.chart) ~ * { margin-left: calc(62% + 16px); }
+}
