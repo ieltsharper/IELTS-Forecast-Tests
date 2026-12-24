@@ -14,6 +14,12 @@
     return document.getElementById(id);
   };
   var announce = $('announce');
+  // ?review=<id>: the teacher looking back at a student's work; nothing is loaded or saved then.
+  var REVIEW = (/[?&]review=([a-z0-9]{1,64})/.exec(location.search) || [])[1] || '';
+  // Tells the recorder (ih-track.js) what happened.
+  function tell(name, detail) {
+    document.dispatchEvent(new CustomEvent(name, { detail: detail }));
+  }
 
   // ---- Answer comparison ----
   function normalize(s) {
@@ -204,6 +210,7 @@
 
   // Called after every change on the page.
   function save() {
+    if (REVIEW) return;
     local.values = currentValues();
     local.at = new Date().toISOString();
     local.who = whoKey(who);
@@ -393,7 +400,7 @@
       (IS_LISTENING
         ? '<p>When you check your answers, your score is saved online under this name so your teacher can see it.</p>' +
           '<p class="name-rule"><strong>Please use only one name on this website</strong>, spelt the same way every time (for example, your full name), the same name as on the Reading pages.</p>'
-        : '<p>Your answers are saved online under this name, so your teacher can see your progress and you can continue on another device.</p>' +
+        : '<p>Your answers are saved online under this name, so your teacher can see your progress and you can continue on another device. Your time on the page, the answers you change and your highlights are recorded for your teacher too.</p>' +
           '<p class="name-rule"><strong>Please use only one name on this website</strong>, spelt the same way every time (for example, your full name). A different name starts again with no answers.</p>') +
       '<label for="name-input">Your name</label>' +
       '<input id="name-input" type="text" autocomplete="name" maxlength="40" spellcheck="false">' +
@@ -583,9 +590,11 @@
     showTranscripts(true);
     save();
     flush(false);
+    tell('ih:check', { score: score });
     if (IS_LISTENING && hasAnswers(currentValues())) logListening(score);
   }
   function showAnswers() {
+    tell('ih:show');
     data.questions.forEach(function (q) {
       $('fb-' + q.id).hidden = false;
     });
@@ -594,6 +603,7 @@
   }
   function reset() {
     if (!window.confirm('Clear all your answers on this page?')) return;
+    tell('ih:reset');
     data.questions.forEach(function (q) {
       setValue(q, q.kind === 'multi' ? [] : '');
       clearMark(q);
@@ -868,18 +878,53 @@
     });
   }
 
-  restore();
+  if (!REVIEW) restore();
   update();
   drawTimer();
   // Listening pages keep the answers in this browser only; Reading pages also save them online.
-  if (!IS_LISTENING) startSync();
-  else if (!token()) {
+  if (!IS_LISTENING) {
+    if (!REVIEW) startSync();
+    startRecord();
+  } else if (!token()) {
     // Listening pages: a visitor gives a name before starting; a result checked before names existed is sent once.
     drawListenWho();
     if (!storedName()) {
       if (typeof local.score === 'number' && !wasSent()) listenWaiting = local.score;
       askName(false);
     } else if (typeof local.score === 'number' && !wasSent()) logListening(local.score);
+  }
+
+  // How the page was done, for the teacher: time per question group, answers changed, highlights.
+  // The script is part of the IELTS Harper Portal (same website).
+  function startRecord() {
+    window.IHPage = {
+      url: pageAddr,
+      title: pageTitle,
+      data: data,
+      review: REVIEW,
+      call: apiCall,
+      who: function () {
+        return who;
+      },
+      storedName: storedName,
+      signedIn: function () {
+        return !!token();
+      },
+      values: currentValues,
+      value: valueOf,
+      points: function (q) {
+        return result(q).points;
+      },
+      // Review: a student's answers, put on the page and marked.
+      show: function (values) {
+        showValues(values);
+        data.questions.forEach(mark);
+        update();
+      },
+    };
+    var tracker = document.createElement('script');
+    tracker.src = '/portal/ih-track.js';
+    document.head.appendChild(tracker);
   }
 
   // For the automated checks only (no effect on students).
