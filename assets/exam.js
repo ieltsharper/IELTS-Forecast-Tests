@@ -398,7 +398,7 @@
       '<form class="name-box" role="dialog" aria-modal="true" aria-labelledby="name-title" novalidate>' +
       '<h2 id="name-title">' + (change ? 'Change your name' : 'Before you start: what is your name?') + '</h2>' +
       (IS_LISTENING
-        ? '<p>When you check your answers, your score is saved online under this name so your teacher can see it.</p>' +
+        ? '<p>When you check your answers, your answers and score are saved online under this name so your teacher can see them, with the time you spend on this page, the answers you change and what you highlight.</p>' +
           '<p class="name-rule"><strong>Please use only one name on this website</strong>, spelt the same way every time (for example, your full name), the same name as on the Reading pages.</p>'
         : '<p>Your answers are saved online under this name, so your teacher can see your progress and you can continue on another device. Your time on the page, the answers you change and your highlights are recorded for your teacher too.</p>' +
           '<p class="name-rule"><strong>Please use only one name on this website</strong>, spelt the same way every time (for example, your full name). A different name starts again with no answers.</p>') +
@@ -590,7 +590,7 @@
     showTranscripts(true);
     save();
     flush(false);
-    tell('ih:check', { score: score });
+    if (!IS_LISTENING || hasAnswers(currentValues())) tell('ih:check', { score: score });
     if (IS_LISTENING && hasAnswers(currentValues())) logListening(score);
   }
   function showAnswers() {
@@ -884,8 +884,7 @@
   // Listening pages keep the answers in this browser only; Reading pages also save them online.
   if (!IS_LISTENING) {
     if (!REVIEW) startSync();
-    startRecord();
-  } else if (!token()) {
+  } else if (!REVIEW && !token()) {
     // Listening pages: a visitor gives a name before starting; a result checked before names existed is sent once.
     drawListenWho();
     if (!storedName()) {
@@ -893,6 +892,7 @@
       askName(false);
     } else if (typeof local.score === 'number' && !wasSent()) logListening(local.score);
   }
+  startRecord();
 
   // How the page was done, for the teacher: time per question group, answers changed, highlights.
   // The script is part of the IELTS Harper Portal (same website).
@@ -904,7 +904,10 @@
       review: REVIEW,
       call: apiCall,
       who: function () {
-        return who;
+        // Listening pages ask only for a name; it is not confirmed by the portal as on Reading pages.
+        if (who || !IS_LISTENING) return who;
+        var n = token() ? '' : storedName();
+        return n ? { name: n, signedIn: false } : null;
       },
       storedName: storedName,
       signedIn: function () {
@@ -915,10 +918,17 @@
       points: function (q) {
         return result(q).points;
       },
+      // A recording is playing: the student is working without touching the page.
+      busy: function () {
+        return Array.prototype.some.call(document.querySelectorAll('audio'), function (a) {
+          return !a.paused;
+        });
+      },
       // Review: a student's answers, put on the page and marked.
       show: function (values) {
         showValues(values);
         data.questions.forEach(mark);
+        if (IS_LISTENING) showTranscripts(true);
         update();
       },
     };
