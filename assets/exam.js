@@ -1,6 +1,6 @@
 /* IELTS Forecast Tests (Reading passages and Listening tests): checking, saving answers, timer and question navigator.
    The page carries its answers in <script type="application/json" id="answer-data">:
-   { total, questions: [{ id, ns: [numbers], kind: 'choice' | 'text' | 'multi', accept: [...], limit?, choose? }], listening?: { test, set } }
+   { total, questions: [{ id, ns: [numbers], kind: 'choice' | 'text' | 'multi', accept: [...], limit?, choose? }], listening?: { test, set, section?, clip? } }
    Reading pages (body.reading) save the answers online (see "Saving"); Listening pages (body.listening) keep them in this
    browser and log the score to a signed-in student's Listening progress. No libraries. The only network requests go to the
    IELTS Harper Portal. */
@@ -9,6 +9,8 @@
 
   var data = JSON.parse(document.getElementById('answer-data').textContent);
   var IS_LISTENING = !!data.listening;
+  // A Listening page with one section on its own: no band, 10 minutes, sent with its section number.
+  var SECTION = IS_LISTENING ? data.listening.section : 0;
   var storeKey = 'ih-reading:' + location.pathname;
   var $ = function (id) {
     return document.getElementById(id);
@@ -582,7 +584,7 @@
       score += mark(q);
     });
     var msg = 'Score: ' + score + ' / ' + data.total;
-    if (IS_LISTENING) msg += ' · Estimated band: ' + bandFor(score);
+    if (IS_LISTENING && !SECTION) msg += ' · Estimated band: ' + bandFor(score);
     $('score').textContent = msg;
     announce.textContent = msg + '. Correct answers are shown below each question' + (IS_LISTENING ? ', and the transcripts are open.' : ' with explanations.');
     local.score = score;
@@ -777,13 +779,14 @@
       return;
     }
     sendingScore = true;
+    var sent = { test: data.listening.test, set: data.listening.set, correct: score };
+    if (SECTION) sent.section = SECTION;
+    if (!signedIn) sent.name = name;
     say(signedIn ? 'Saving to your portal…' : 'Saving your result for your teacher…');
-    var call = signedIn
-      ? apiCall('listening.result', { test: data.listening.test, set: data.listening.set, correct: score })
-      : apiCall('listening.visitor.result', { test: data.listening.test, set: data.listening.set, name: name, correct: score });
+    var call = apiCall(signedIn ? 'listening.result' : 'listening.visitor.result', sent);
     call
       .then(function (res) {
-        if (signedIn) say('✓ Saved to your portal <a href="' + PORTAL + '" target="_blank" rel="noopener">Listening progress</a> (' + score + ' / ' + data.total + ', 40 minutes; you can change the minutes there).');
+        if (signedIn) say('✓ Saved to your portal <a href="' + PORTAL + '" target="_blank" rel="noopener">Listening progress</a> (' + score + ' / ' + data.total + ', ' + (SECTION ? 10 : 40) + ' minutes; you can change the minutes there).');
         else {
           markSent();
           say('✓ Result saved for your teacher under the name <strong>' + esc(res.name) + '</strong> (' + score + ' / ' + data.total + ').');
@@ -815,6 +818,17 @@
   $('check-btn').addEventListener('click', check);
   $('show-btn').addEventListener('click', showAnswers);
   $('reset-btn').addEventListener('click', reset);
+
+  // One section of a one-file recording: the player keeps to that part of it.
+  var clip = IS_LISTENING && data.listening.clip;
+  var recording = clip && document.querySelector('audio');
+  if (recording)
+    recording.addEventListener('timeupdate', function () {
+      if (recording.currentTime >= clip[1]) {
+        recording.pause();
+        recording.currentTime = clip[0];
+      } else if (recording.currentTime < clip[0] - 1) recording.currentTime = clip[0];
+    });
 
   // ---- Resizable panes: drag the divider (or focus it and use the arrow keys); double-click resets ----
   var splitter = $('splitter');

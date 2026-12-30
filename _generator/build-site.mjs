@@ -1,5 +1,6 @@
 // Step 2 of the generator: data/reading.json + data/listening.json -> HTML pages
-// (index.html, reading/index.html, reading/<passage>.html, listening/index.html, listening/test-NN.html).
+// (index.html, reading/index.html, reading/<passage>.html, listening/index.html, listening/test-NN.html,
+// and listening/test-NN-sK.html: one section on its own, from the times in data/sections.json).
 // Usage: node _generator/build-site.mjs
 // Never edit the generated HTML by hand: change this file or the data, then run it again.
 import fs from 'node:fs';
@@ -320,9 +321,15 @@ ${items}
 const listeningCount = (t) => t.sections.reduce((s, sec) => s + sec.groups.reduce((a, g) => a + g.numbers.length, 0), 0);
 const testSlug = (t) => `test-${String(t.test).padStart(2, '0')}`;
 
-function listeningPage(lt, topic) {
+// "7:05"
+const clock = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+
+// With `only` (and `clip`: where it is in the recording, [start, end] in seconds) the page holds that one
+// section: its own address, so the portal counts it apart from the full test.
+function listeningPage(lt, topic, only, clip) {
   const qs = [];
-  const sections = lt.sections
+  const chosen = only ? lt.sections.filter((s) => s.n === only) : lt.sections;
+  const sections = chosen
     .map((s) => {
       const groups = s.groups.map((g) => groupHtml(g, { key: s.key }, qs)).join('\n');
       const ctx = s.context.length ? `<div class="instr">${blocksHtml(s.context)}</div>` : '';
@@ -342,10 +349,14 @@ ${transcript}
 </section>`;
     })
     .join('\n');
-  const total = listeningCount(lt);
+  const total = listeningCount({ sections: chosen });
+  const label = only ? `${lt.label}, Section ${only}` : lt.label;
+  const note = only
+    ? `Section ${only} of the test recording (${clock(clip[0])} to ${clock(clip[1])}): the player starts there and stops at the end of the section. In the real test you hear it once. <a href="${testSlug(lt)}.html">Do the full test</a>`
+    : 'The whole test is one recording. In the real test you hear it once, so try a first listen without pausing.';
   const html = `<div class="sticky-head">
 <div class="toolbar" role="region" aria-label="Test controls">
-  <p class="toolbar-title">${esc(topic.topic)} · ${esc(lt.label)}</p>
+  <p class="toolbar-title">${esc(topic.topic)} · ${esc(label)}</p>
   <p class="answered" aria-live="polite">Answered <strong id="answered">0</strong> / ${total}</p>
   <div class="actions">
     <button type="button" class="btn btn-primary" id="check-btn">Check answers</button>
@@ -354,8 +365,8 @@ ${transcript}
   </div>
 </div>
 <div class="audio-bar">
-  <audio controls preload="none" src="../${esc(lt.audio)}" aria-label="Recording of ${esc(lt.label)}"></audio>
-  <p class="audio-note">The whole test is one recording. In the real test you hear it once, so try a first listen without pausing.</p>
+  <audio controls preload="none" src="../${esc(lt.audio)}${only && clip[0] ? `#t=${clip[0]}` : ''}" aria-label="Recording of ${esc(label)}"></audio>
+  <p class="audio-note">${note}</p>
 </div>
 </div>
 <main class="listen-main">
@@ -368,12 +379,12 @@ ${transcript}
 </main>
 <div class="sr-only" id="announce" aria-live="assertive"></div>`;
   return page({
-    title: `${topic.topic}: ${lt.label} – ${SITE}`,
+    title: `${topic.topic}: ${label} – ${SITE}`,
     depth: 1,
     back: { href: 'index.html', label: `${topic.topic}` },
     newTab: true,
     body: html,
-    data: { total, questions: qs, listening: { test: lt.test, set: 'forecast' } },
+    data: { total, questions: qs, listening: { test: lt.test, set: 'forecast', ...(only ? { section: only, clip } : {}) } },
     scripts: ['exam.js'],
     bodyClass: 'listening',
     roots: 'section.q-group, details.transcript',
@@ -431,8 +442,13 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   const ldir = path.join(root, listening.slug);
   clean(ldir);
   fs.writeFileSync(path.join(ldir, 'index.html'), listeningIndex(listening));
-  for (const t of listening.tests) fs.writeFileSync(path.join(ldir, `${testSlug(t)}.html`), listeningPage(t, listening));
-  console.log(`${listening.slug}: ${listening.tests.length} test pages`);
+  const clips = read('sections.json');
+  for (const t of listening.tests) {
+    fs.writeFileSync(path.join(ldir, `${testSlug(t)}.html`), listeningPage(t, listening));
+    for (const s of t.sections)
+      fs.writeFileSync(path.join(ldir, `${testSlug(t)}-s${s.n}.html`), listeningPage(t, listening, s.n, clips[t.test][s.n - 1]));
+  }
+  console.log(`${listening.slug}: ${listening.tests.length} test pages and their sections`);
   fs.writeFileSync(path.join(root, 'index.html'), rootPage(reading, listening));
   decorate(root); // Test/Practice mode and pictures
 }
