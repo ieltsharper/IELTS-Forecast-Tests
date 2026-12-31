@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { decorate } from './decorate.mjs';
+import { withStudy } from './study.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PORTAL = 'https://ieltsharper.github.io/portal/';
@@ -432,7 +433,7 @@ function clean(dir) {
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
   const read = (f) => JSON.parse(fs.readFileSync(path.join(root, 'data', f), 'utf8'));
-  const reading = read('reading.json');
+  const reading = withStudy(read('reading.json'), root);
   const listening = read('listening.json');
   const rdir = path.join(root, reading.slug);
   clean(rdir);
