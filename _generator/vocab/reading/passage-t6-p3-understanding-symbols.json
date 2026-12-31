@@ -1,0 +1,42 @@
+{
+ "awl": [
+  {"word": "assume", "forms": ["assumed"], "sublist": 1, "vi": "cho rằng, giả định", "context": "We **assumed** such behaviour would be rare and therefore difficult to study."},
+  {"word": "concept", "forms": ["conceptual", "concept"], "sublist": 1, "vi": "thuộc khái niệm; khái niệm", "context": "The confusion seems to be **conceptual** not perceptual."},
+  {"word": "indicate", "forms": ["indicated"], "sublist": 1, "vi": "cho thấy, chỉ ra", "context": "…an inference about the real room **indicated** that they did not appreciate the…"},
+  {"word": "individual", "forms": ["individual"], "sublist": 1, "vi": "riêng lẻ, từng", "context": "…book of highly realistic colour photographs of **individual** objects in front of nine-month-olds."},
+  {"word": "research", "forms": ["research"], "sublist": 1, "vi": "nghiên cứu", "context": "Judy Deloache describes her **research** into the difficulties children experience with symbols"},
+  {"word": "similar", "forms": ["similar"], "sublist": 1, "vi": "tương tự", "context": "The miniature version was as **similar** as possible to its larger counterpart: the…"},
+  {"word": "source", "forms": ["source"], "sublist": 1, "vi": "nguồn, nguồn gốc", "context": "Pictures are not the only **source** of confusion for very young children."},
+  {"word": "acquisition", "forms": ["acquire"], "sublist": 2, "vi": "có được, tiếp thu", "context": "…something about how and when children **acquire** the ability to understand that one…"},
+  {"word": "appropriate", "forms": ["appropriate"], "sublist": 2, "vi": "phù hợp", "context": "…a simple old-fashioned alphabet book with each letter accompanied by an **appropriate** picture."},
+  {"word": "features", "forms": ["features"], "sublist": 2, "vi": "đặc điểm", "context": "Modern children’s books are often 3D, with **features** that encourage children to interact directly…"},
+  {"word": "items", "forms": ["items"], "sublist": 2, "vi": "món đồ, mục", "context": "…the same actions with the miniature **items** that they had with the larger ones."},
+  {"word": "perceived", "forms": ["perceptual", "perceive"], "sublist": 2, "vi": "thuộc tri giác; nhận thấy, cảm nhận", "context": "The confusion seems to be conceptual not **perceptual**."},
+  {"word": "traditional", "forms": ["traditional"], "sublist": 2, "vi": "truyền thống", "context": "The children using the **traditional** book subsequently recognised more letters than those using…"},
+  {"word": "demonstrate", "forms": ["demonstrate"], "sublist": 3, "vi": "chứng minh, cho thấy", "context": "To **demonstrate** this, we taught six- and seven-year-olds a difficult subtraction problem using blocks."},
+  {"word": "initial", "forms": ["initially"], "sublist": 3, "vi": "ban đầu", "context": "No symbols seem simpler to adults, but infants **initially** find pictures perplexing."},
+  {"word": "interaction", "forms": ["interact"], "sublist": 3, "vi": "tương tác", "context": "…with features that encourage children to **interact** directly with the book itself, for…"},
+  {"word": "reaction", "forms": ["reaction"], "sublist": 3, "vi": "phản ứng", "context": "Interestingly, most of the children showed little or no **reaction** to their failed attempts."},
+  {"word": "concentration", "forms": ["concentrate"], "sublist": 4, "vi": "tập trung", "context": "Presumably, the children could **concentrate** more easily with the plain 2-D book, whereas…"},
+  {"word": "implications", "forms": ["implications"], "sublist": 4, "vi": "hệ quả, ý nghĩa", "context": "This confusion has **implications** for educational practice."},
+  {"word": "project", "forms": ["project"], "sublist": 4, "vi": "dự án", "context": "For the **project**, I had built a model of a room that was…"},
+  {"word": "subsequent", "forms": ["subsequently"], "sublist": 4, "vi": "sau đó", "context": "The children using the traditional book **subsequently** recognised more letters than those using…"},
+  {"word": "symbolic", "forms": ["symbols", "symbolic"], "sublist": 5, "vi": "biểu tượng, ký hiệu; mang tính biểu tượng", "context": "Judy Deloache describes her research into the difficulties children experience with **symbols**"},
+  {"word": "version", "forms": ["version"], "sublist": 5, "vi": "phiên bản", "context": "The miniature **version** was as similar as possible to its larger counterpart: the…"},
+  {"word": "whereas", "forms": ["whereas"], "sublist": 5, "vi": "trong khi", "context": "…easily with the plain 2-D book, **whereas** with the other one they were…"},
+  {"word": "nevertheless", "forms": ["nevertheless"], "sublist": 6, "vi": "tuy nhiên", "context": "**Nevertheless**, it takes several years for the nature of pictures to be completely understood."},
+  {"word": "presumption", "forms": ["presumably"], "sublist": 6, "vi": "có lẽ, chắc là", "context": "**Presumably**, the children could concentrate more easily with the plain 2-D book, whereas…"},
+  {"word": "revealed", "forms": ["reveal"], "sublist": 6, "vi": "tiết lộ, cho thấy", "context": "…the book itself, for example flaps that can be lifted to **reveal** pictures."},
+  {"word": "adults", "forms": ["adults"], "sublist": 7, "vi": "người trưởng thành", "context": "No symbols seem simpler to **adults**, but infants initially find pictures perplexing."},
+  {"word": "identical", "forms": ["identical"], "sublist": 7, "vi": "giống hệt nhau", "context": "Then we secretly replaced each object with an **identical** miniature version."},
+  {"word": "inferred", "forms": ["inference"], "sublist": 7, "vi": "sự suy luận", "context": "…about the model to draw an **inference** about the real room indicated that…"},
+  {"word": "accompany", "forms": ["accompanied"], "sublist": 8, "vi": "đi kèm, đi cùng", "context": "…a simple old-fashioned alphabet book with each letter **accompanied** by an appropriate picture."},
+  {"word": "appreciation", "forms": ["appreciate"], "sublist": 8, "vi": "trân trọng, hiểu rõ", "context": "…room indicated that they did not **appreciate** the relation between the model and…"},
+  {"word": "manipulation", "forms": ["manipulating"], "sublist": 8, "vi": "xử lý, thao tác", "context": "…merely represents an object; instead of **manipulating** the paper, they point to pictures…"},
+  {"word": "inherent", "forms": ["inherent"], "sublist": 9, "vi": "vốn có, cố hữu", "context": "The problem stems from the duality **inherent** in all symbolic objects: they are…"}
+ ],
+ "collocations": [
+  {"collocation": "bear resemblance", "forms": ["bear little resemblance"], "vi": "có nét giống"},
+  {"collocation": "fully understand", "forms": ["fully understand"], "vi": "hiểu đầy đủ"}
+ ]
+}

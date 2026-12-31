@@ -1,0 +1,37 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["area", "areas"], "sublist": 1, "vi": "khu vực", "context": "…writing more books, some of which were based in or around the **area**."},
+  {"word": "consistent", "forms": ["consisted"], "sublist": 1, "vi": "bao gồm, gồm có", "context": "…domestic life that, at that time, **consisted** mostly of staying at home and…"},
+  {"word": "create", "forms": ["created"], "sublist": 1, "vi": "tạo ra", "context": "The children’s author and illustrator who **created** Peter Rabbit"},
+  {"word": "established", "forms": ["establishment"], "sublist": 1, "vi": "giới (khoa học) chính thống", "context": "…measure of respect from the scientific **establishment** for her illustrations and contribution to…"},
+  {"word": "individual", "forms": ["individual"], "sublist": 1, "vi": "riêng lẻ, từng", "context": "…relationship with Potter as they pored over the **individual** details of the book."},
+  {"word": "achieve", "forms": ["achieved"], "sublist": 2, "vi": "đạt được", "context": "Nevertheless, she **achieved** a measure of respect from the scientific establishment for her…"},
+  {"word": "final", "forms": ["finally"], "sublist": 2, "vi": "cuối cùng", "context": "The book **finally** came out in 1902, when Potter was 36, but the…"},
+  {"word": "contribution", "forms": ["contribution"], "sublist": 3, "vi": "sự đóng góp", "context": "…scientific establishment for her illustrations and **contribution** to mycology, the study of fungi."},
+  {"word": "illustrated", "forms": ["illustrator", "illustrations"], "sublist": 3, "vi": "họa sĩ minh họa; hình minh họa, ví dụ", "context": "The children’s author and **illustrator** who created Peter Rabbit"},
+  {"word": "initial", "forms": ["initial"], "sublist": 3, "vi": "ban đầu", "context": "Her **initial** attempts proved unsuccessful, but she persevered and eventually the book was…"},
+  {"word": "published", "forms": ["published", "publishers"], "sublist": 3, "vi": "xuất bản, công bố; nhà xuất bản", "context": "…Tale of Peter Rabbit was first **published** over one hundred years ago, and…"},
+  {"word": "technical", "forms": ["technical"], "sublist": 3, "vi": "thuộc kỹ thuật", "context": "…aid of some art lessons she also learnt the **technical** side of drawing."},
+  {"word": "access", "forms": ["accessible"], "sublist": 4, "vi": "dễ tiếp cận", "context": "It has meant that her beloved countryside is now **accessible** to many visitors."},
+  {"word": "code", "forms": ["code"], "sublist": 4, "vi": "mật mã", "context": "…to keep a diary written in a secret **code** of her own invention."},
+  {"word": "domestic", "forms": ["domestic"], "sublist": 4, "vi": "trong nhà, gia đình", "context": "…of being tied down to a **domestic** life that, at that time, consisted…"},
+  {"word": "occupational", "forms": ["occupation"], "sublist": 4, "vi": "nghề nghiệp", "context": "However, Potter’s parents were unhappy about this because of his **occupation**."},
+  {"word": "project", "forms": ["project"], "sublist": 4, "vi": "dự án", "context": "In fact, the **project** was given to the youngest brother in the family…"},
+  {"word": "series", "forms": ["series"], "sublist": 4, "vi": "chuỗi, loạt", "context": "Her popular **series** of books that includes The Tale of Peter Rabbit was…"},
+  {"word": "contact", "forms": ["contact"], "sublist": 5, "vi": "sự tiếp xúc, liên lạc", "context": "Having little social **contact** with children of her own age, Potter began to…"},
+  {"word": "generation", "forms": ["generations"], "sublist": 5, "vi": "thế hệ", "context": "**Generations** of children have enjoyed her many stories and illustrations, all of which…"},
+  {"word": "rejected", "forms": ["rejected"], "sublist": 5, "vi": "bác bỏ, từ chối", "context": "…Gardens at Kew in London, but she was **rejected** because of her gender."},
+  {"word": "author", "forms": ["author", "authors"], "sublist": 6, "vi": "tác giả", "context": "The children’s **author** and illustrator who created Peter Rabbit"},
+  {"word": "gender", "forms": ["gender"], "sublist": 6, "vi": "giới tính", "context": "…Gardens at Kew in London, but she was rejected because of her **gender**."},
+  {"word": "nevertheless", "forms": ["nevertheless"], "sublist": 6, "vi": "tuy nhiên", "context": "**Nevertheless**, she achieved a measure of respect from the scientific establishment for her…"},
+  {"word": "aid", "forms": ["aid"], "sublist": 7, "vi": "sự hỗ trợ, công cụ hỗ trợ", "context": "…naturally gifted artist, and with the **aid** of some art lessons she also…"},
+  {"word": "couple", "forms": ["couple"], "sublist": 7, "vi": "cặp đôi, vợ chồng", "context": "They eventually relented, but insisted the **couple** live apart for six months to…"},
+  {"word": "publication", "forms": ["publication"], "sublist": 7, "vi": "ấn phẩm, sự xuất bản", "context": "…and eventually the book was accepted for **publication** by Frederick Warne & Company."},
+  {"word": "eventually", "forms": ["eventually"], "sublist": 8, "vi": "cuối cùng, rốt cuộc", "context": "…proved unsuccessful, but she persevered and **eventually** the book was accepted for publication…"},
+  {"word": "devoted", "forms": ["devoted"], "sublist": 9, "vi": "dành cho, tận tụy", "context": "Instead, she **devoted** her time to the breeding of sheep and helping with…"}
+ ],
+ "collocations": [
+  {"collocation": "natural history", "forms": ["natural history"], "vi": "lịch sử tự nhiên"},
+  {"collocation": "social contact", "forms": ["social contact"], "vi": "sự tiếp xúc xã hội"}
+ ]
+}

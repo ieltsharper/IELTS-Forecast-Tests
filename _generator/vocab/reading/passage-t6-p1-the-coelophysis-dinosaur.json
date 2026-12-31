@@ -1,0 +1,39 @@
+{
+ "awl": [
+  {"word": "analysis", "forms": ["analysis"], "sublist": 1, "vi": "phép phân tích", "context": "But now a new **analysis** of the existing fossil* evidence indicates that, in…"},
+  {"word": "evidence", "forms": ["evidence"], "sublist": 1, "vi": "bằng chứng", "context": "…new analysis of the existing fossil* **evidence** indicates that, in this belief, scientists…"},
+  {"word": "indicate", "forms": ["indicates"], "sublist": 1, "vi": "cho thấy, chỉ ra", "context": "…analysis of the existing fossil* evidence **indicates** that, in this belief, scientists may…"},
+  {"word": "issues", "forms": ["issue"], "sublist": 1, "vi": "số (tạp chí)", "context": "…the team concluded in a recent **issue** of Biology Letters, a publication of…"},
+  {"word": "research", "forms": ["research", "researchers"], "sublist": 1, "vi": "nghiên cứu; nhà nghiên cứu", "context": "…at Columbia University who led the **research** that debunked the decades-old presumption about Coelophysis."},
+  {"word": "conclusion", "forms": ["concluded"], "sublist": 2, "vi": "kết luận", "context": "…evidence for cannibalism exists,’ the team **concluded** in a recent issue of Biology…"},
+  {"word": "distinction", "forms": ["distinctive"], "sublist": 2, "vi": "đặc trưng, dễ nhận ra", "context": "…dinosaur’s stomach, trying to feel the **distinctive** head of the femur - a…"},
+  {"word": "features", "forms": ["featured"], "sublist": 2, "vi": "trưng bày, có", "context": "…blockbuster exhibition called ‘Dino Jaws’, which **featured** life-sized, motorised dinosaurs - including a…"},
+  {"word": "primary", "forms": ["primary"], "sublist": 2, "vi": "chính, chủ yếu", "context": "…of a baby Coelophysis and the **primary** evidence for cannibalism in that species,…"},
+  {"word": "location", "forms": ["locate", "location"], "sublist": 3, "vi": "xác định vị trí; vị trí, địa điểm", "context": "However hard he tried, he said, he could not **locate** it."},
+  {"word": "published", "forms": ["publishers"], "sublist": 3, "vi": "nhà xuất bản", "context": "…prepare to alter their displays, and **publishers** to revise their textbooks to take…"},
+  {"word": "removed", "forms": ["removed"], "sublist": 3, "vi": "loại bỏ, lấy đi", "context": "…made to have the display’s glass **removed** early one morning before the museum opened."},
+  {"word": "alter", "forms": ["alter"], "sublist": 5, "vi": "thay đổi, biến đổi", "context": "But as museums prepare to **alter** their displays, and publishers to revise their…"},
+  {"word": "orientation", "forms": ["orientation"], "sublist": 5, "vi": "định hướng", "context": "And other details, including the **orientation** of those supposedly swallowed bones, make it…"},
+  {"word": "precise", "forms": ["precise"], "sublist": 5, "vi": "chính xác", "context": "…was most likely a kind of crocodile, although the **precise** species remains unknown."},
+  {"word": "accurate", "forms": ["accurately"], "sublist": 6, "vi": "một cách chính xác", "context": "He thought it **accurately** represented the real specimen, which he had only ever…"},
+  {"word": "display", "forms": ["displays", "display"], "sublist": 6, "vi": "thể hiện, trưng bày", "context": "But as museums prepare to alter their **displays**, and publishers to revise their textbooks…"},
+  {"word": "presumption", "forms": ["presumption"], "sublist": 6, "vi": "sự giả định", "context": "…Columbia University who led the research that debunked the decades-old **presumption** about Coelophysis."},
+  {"word": "adults", "forms": ["adult", "adults"], "sublist": 7, "vi": "(con vật) trưởng thành; con trưởng thành", "context": "…inside the fossilised stomach of an **adult** Coelophysis, long believed to be the…"},
+  {"word": "decades", "forms": ["decades"], "sublist": 7, "vi": "thập kỷ", "context": "…Columbia University who led the research that debunked the **decades**-old presumption about Coelophysis."},
+  {"word": "definite", "forms": ["definitely"], "sublist": 7, "vi": "chắc chắn, rõ ràng", "context": "…told his supervisor that they should **definitely** re-examine the original, because he was…"},
+  {"word": "inferred", "forms": ["inferring"], "sublist": 7, "vi": "suy luận", "context": "…a reminder of the difficulty of **inferring** animal behaviours from bits of fossilised bones."},
+  {"word": "publication", "forms": ["publication"], "sublist": 7, "vi": "ấn phẩm, sự xuất bản", "context": "…in a recent issue of Biology Letters, a **publication** of the Royal Society."},
+  {"word": "exhibit", "forms": ["exhibits", "exhibition"], "sublist": 8, "vi": "hiện vật trưng bày; triển lãm", "context": "…with replicas of the actual museum **exhibits**, including one of the famed Coelophysis dinosaurs."},
+  {"word": "revision", "forms": ["revise"], "sublist": 8, "vi": "chỉnh sửa, xem lại", "context": "…alter their displays, and publishers to **revise** their textbooks to take account of…"},
+  {"word": "virtually", "forms": ["virtually"], "sublist": 8, "vi": "gần như", "context": "…those supposedly swallowed bones, make it **virtually** certain that they are from a…"},
+  {"word": "team", "forms": ["team"], "sublist": 9, "vi": "đội, nhóm", "context": "…no evidence for cannibalism exists,’ the **team** concluded in a recent issue of…"},
+  {"word": "convinced", "forms": ["convincing"], "sublist": 10, "vi": "có sức thuyết phục", "context": "‘It’s a **convincing** story,’ he said of the new work, and he was…"},
+  {"word": "straightforward", "forms": ["straightforward"], "sublist": 10, "vi": "đơn giản, dễ hiểu", "context": "The verdict was **straightforward**: that dinosaur’s last meal had not been a baby…"}
+ ],
+ "collocations": [
+  {"collocation": "add information", "forms": ["add new information"], "vi": "bổ sung thông tin"},
+  {"collocation": "closer examination", "forms": ["closer examination"], "vi": "sự xem xét kỹ hơn"},
+  {"collocation": "make arrangements", "forms": ["arrangements were made"], "vi": "sắp xếp, thu xếp"},
+  {"collocation": "natural history", "forms": ["natural history"], "vi": "lịch sử tự nhiên"}
+ ]
+}
