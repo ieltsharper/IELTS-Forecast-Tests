@@ -1,0 +1,38 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["areas"], "sublist": 1, "vi": "vùng", "context": "The **areas** used for learning and developing more skills are activated."},
+  {"word": "concept", "forms": ["misconception"], "sublist": 1, "vi": "quan niệm sai lầm", "context": "One earlier **misconception** that has now been revised is that the body completely…"},
+  {"word": "consistent", "forms": ["consists"], "sublist": 1, "vi": "bao gồm, gồm có", "context": "NREM sleep **consists** of four stages of deeper and deeper sleep."},
+  {"word": "factors", "forms": ["factors"], "sublist": 1, "vi": "yếu tố", "context": "…that for a number of different **factors**, they often get less sleep or…"},
+  {"word": "major", "forms": ["major"], "sublist": 1, "vi": "lớn, quan trọng", "context": "…is now clear that the body’s **major** organs and regulatory systems continue to…"},
+  {"word": "occur", "forms": ["occur"], "sublist": 1, "vi": "xảy ra", "context": "This is when sleep walking and talking can **occur**."},
+  {"word": "period", "forms": ["periods", "period"], "sublist": 1, "vi": "thời kỳ, giai đoạn", "context": "You usually have 3 to 5 **periods** of REM sleep each night, lasting…"},
+  {"word": "process", "forms": ["process", "processing"], "sublist": 1, "vi": "quá trình; xử lý", "context": "…medical professionals still have a lot to learn about the **process** of sleep."},
+  {"word": "required", "forms": ["required", "requires"], "sublist": 1, "vi": "cần, đòi hỏi", "context": "Hormones **required** for muscle development and growth, for instance, as well as the…"},
+  {"word": "research", "forms": ["research"], "sublist": 1, "vi": "nghiên cứu", "context": "**Research** has concluded that this sleep is most important for your brain."},
+  {"word": "similar", "forms": ["similar"], "sublist": 1, "vi": "tương tự", "context": "…brain waves measured during REM sleep are **similar** to those measured when awake."},
+  {"word": "affect", "forms": ["affect"], "sublist": 2, "vi": "ảnh hưởng đến", "context": "…likely to have medical conditions that **affect** their sleep, such as insomnia, sleep…"},
+  {"word": "conclusion", "forms": ["concluded"], "sublist": 2, "vi": "kết luận", "context": "Research has **concluded** that this sleep is most important for your brain."},
+  {"word": "distinction", "forms": ["distinct"], "sublist": 2, "vi": "riêng biệt, khác biệt", "context": "…broken down into two separate and **distinct** stages – REM and NREM sleep."},
+  {"word": "regulations", "forms": ["regulatory"], "sublist": 2, "vi": "thuộc quản lý, quy định", "context": "…that the body’s major organs and **regulatory** systems continue to work actively –…"},
+  {"word": "constant", "forms": ["constantly"], "sublist": 3, "vi": "liên tục, không ngừng", "context": "When you **constantly** get less sleep (even 1 hour less) than you need…"},
+  {"word": "instance", "forms": ["instance"], "sublist": 3, "vi": "ví dụ (for instance)", "context": "…for muscle development and growth, for **instance**, as well as the growth of…"},
+  {"word": "sufficient", "forms": ["insufficient"], "sublist": 3, "vi": "không đầy đủ", "context": "This is commonly why the body’s natural immunity is weakened with **insufficient** sleep."},
+  {"word": "concentration", "forms": ["concentrating"], "sublist": 4, "vi": "tập trung", "context": "…for it in daytime drowsiness, trouble **concentrating**, moodiness, lower productivity and increased risk…"},
+  {"word": "cycle", "forms": ["cycles", "cycle"], "sublist": 4, "vi": "chu kỳ", "context": "Your sleep goes in **cycles** throughout the night, moving back and forth between…"},
+  {"word": "professional", "forms": ["professionals"], "sublist": 4, "vi": "người có chuyên môn", "context": "…about your body, scientists and medical **professionals** still have a lot to learn…"},
+  {"word": "stress", "forms": ["stress"], "sublist": 4, "vi": "sự căng thẳng, áp lực", "context": "It is when it is most active, processing emotions and memories and relieving **stress**."},
+  {"word": "aware", "forms": ["aware", "unaware"], "sublist": 5, "vi": "nhận biết, ý thức được; không nhận ra", "context": "…stages, you become more relaxed, less **aware** of what is happening around you…"},
+  {"word": "medical", "forms": ["medical"], "sublist": 5, "vi": "thuộc y tế, y khoa", "context": "…things about your body, scientists and **medical** professionals still have a lot to…"},
+  {"word": "orientation", "forms": ["disorientation"], "sublist": 5, "vi": "sự mất phương hướng", "context": "…sleep often feel a sense of **disorientation**, which is why it is helpful…"},
+  {"word": "recovery", "forms": ["recovering"], "sublist": 6, "vi": "phục hồi, lấy lại", "context": "Your brain has slowed right down and is **recovering**."},
+  {"word": "adults", "forms": ["adults"], "sublist": 7, "vi": "người trưởng thành", "context": "…8 hours respectively for teenagers and **adults**, this does not mean that older…"},
+  {"word": "restore", "forms": ["restorative"], "sublist": 8, "vi": "có tác dụng phục hồi", "context": "…moving back and forth between deep **restorative** sleep and more alert stages with dreaming."},
+  {"word": "revision", "forms": ["revised"], "sublist": 8, "vi": "chỉnh sửa, xem lại", "context": "One earlier misconception that has now been **revised** is that the body completely slows…"},
+  {"word": "relaxed", "forms": ["relaxed"], "sublist": 9, "vi": "thư giãn", "context": "…through the stages, you become more **relaxed**, less aware of what is happening…"}
+ ],
+ "collocations": [
+  {"collocation": "become aware", "forms": ["become more relaxed, less aware"], "vi": "trở nên (ít) nhận biết"},
+  {"collocation": "increased risk", "forms": ["increased risk"], "vi": "nguy cơ tăng lên"}
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "awl": [
+  {"word": "approach", "forms": ["approached"], "sublist": 1, "vi": "tiếp cận, đến gần", "context": "…in the 1890s, and Cutty Sark **approached** the end of her life expectancy,…"},
+  {"word": "contract", "forms": ["contract"], "sublist": 1, "vi": "hợp đồng", "context": "…& Linton, and ensured that the **contract** with them put him in a…"},
+  {"word": "major", "forms": ["major"], "sublist": 1, "vi": "lớn, quan trọng", "context": "…in Britain, and for shipping the **major** changes were from wind to steam…"},
+  {"word": "period", "forms": ["period"], "sublist": 1, "vi": "thời kỳ, giai đoạn", "context": "The nineteenth century was a **period** of great technological development in Britain, and…"},
+  {"word": "required", "forms": ["required"], "sublist": 1, "vi": "cần, đòi hỏi", "context": "When she was no longer **required**, in 1954, she was transferred to dry…"},
+  {"word": "role", "forms": ["role"], "sublist": 1, "vi": "vai trò", "context": "…as a training ship, and she continued in this **role** after his death."},
+  {"word": "construction", "forms": ["construction"], "sublist": 2, "vi": "việc xây dựng, công trình", "context": "To carry out **construction**, Willis chose a new shipbuilding firm, Scott & Linton,…"},
+  {"word": "design", "forms": ["designed"], "sublist": 2, "vi": "thiết kế", "context": "…and prestige, so Cutty Sark was **designed** to make the journey more quickly…"},
+  {"word": "impact", "forms": ["impact"], "sublist": 2, "vi": "tác động", "context": "…1869, the same year that Cutty Sark was launched, had a serious **impact**."},
+  {"word": "previous", "forms": ["previous"], "sublist": 2, "vi": "trước đó", "context": "…took her further south than any **previous** captain, bringing her dangerously close to…"},
+  {"word": "transfer", "forms": ["transferred"], "sublist": 2, "vi": "chuyển, truyền sang", "context": "…longer required, in 1954, she was **transferred** to dry dock at Greenwich to…"},
+  {"word": "dominant", "forms": ["dominated"], "sublist": 3, "vi": "chi phối, thống trị", "context": "…Suez Canal opened and steam propulsion was replacing sail, clippers **dominated** world trade."},
+  {"word": "ensure", "forms": ["ensured"], "sublist": 3, "vi": "đảm bảo", "context": "…shipbuilding firm, Scott & Linton, and **ensured** that the contract with them put…"},
+  {"word": "task", "forms": ["task"], "sublist": 3, "vi": "nhiệm vụ, bài tập", "context": "The ship’s crew had the daunting **task** of repairing the rudder at sea,…"},
+  {"word": "technology", "forms": ["technological"], "sublist": 3, "vi": "thuộc công nghệ", "context": "…century was a period of great **technological** development in Britain, and for shipping…"},
+  {"word": "approximate", "forms": ["approximately"], "sublist": 4, "vi": "khoảng, xấp xỉ", "context": "Steam ships reduced the journey time between Britain and China by **approximately** two months."},
+  {"word": "capacity", "forms": ["capacity"], "sublist": 5, "vi": "sức chở", "context": "…posed a growing threat to clippers, as their speed and cargo **capacity** increased."},
+  {"word": "display", "forms": ["display"], "sublist": 6, "vi": "thể hiện, trưng bày", "context": "…more or less intact: Cutty Sark, now on **display** in Greenwich, southeast London."},
+  {"word": "transport", "forms": ["transport", "transporting"], "sublist": 6, "vi": "vận chuyển, giao thông", "context": "…were clippers, three-masted ships built to **transport** goods around the world, although some…"},
+  {"word": "survive", "forms": ["survived"], "sublist": 7, "vi": "sống sót, tồn tại", "context": "Although many were built, only one has **survived** more or less intact: Cutty Sark,…"},
+  {"word": "ultimately", "forms": ["ultimately"], "sublist": 7, "vi": "cuối cùng", "context": "In 1880, violence aboard the ship led **ultimately** to the replacement of the captain…"},
+  {"word": "restore", "forms": ["restored"], "sublist": 8, "vi": "khôi phục, phục hồi", "context": "…ship returned to Falmouth the following year and had her original name **restored**."},
+  {"word": "route", "forms": ["route"], "sublist": 9, "vi": "tuyến đường, lộ trình", "context": "…make use of the quick, direct **route** between the Mediterranean and the Red…"},
+  {"word": "suspended", "forms": ["suspended"], "sublist": 9, "vi": "bị đình chỉ", "context": "He was **suspended** from service, and a new captain appointed."},
+  {"word": "posed", "forms": ["posed"], "sublist": 10, "vi": "đặt ra, gây ra", "context": "Steam ships **posed** a growing threat to clippers, as their speed and cargo…"}
+ ],
+ "collocations": [
+  {"collocation": "high expectations", "forms": ["high expectations"], "vi": "kỳ vọng cao"},
+  {"collocation": "major change", "forms": ["major changes"], "vi": "thay đổi lớn"},
+  {"collocation": "pose (a) threat", "forms": ["posed a growing threat"], "vi": "gây ra mối đe dọa"},
+  {"collocation": "public display", "forms": ["public display"], "vi": "trưng bày cho công chúng"},
+  {"collocation": "technological development", "forms": ["technological development"], "vi": "sự phát triển công nghệ"}
+ ]
+}
