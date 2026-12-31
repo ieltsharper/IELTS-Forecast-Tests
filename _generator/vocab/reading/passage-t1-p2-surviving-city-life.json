@@ -1,0 +1,36 @@
+{
+ "awl": [
+  {"word": "area", "forms": ["areas", "area"], "sublist": 1, "vi": "khu vực", "context": "…species can survive in relatively small **areas**, mammals have been confined to patches…"},
+  {"word": "benefit", "forms": ["benefits"], "sublist": 1, "vi": "có lợi cho", "context": "…dogs and cats, and use the urban habitat that **benefits** them,’ she says."},
+  {"word": "environment", "forms": ["environment", "environments"], "sublist": 1, "vi": "môi trường", "context": "…Australia profoundly affected the continent’s natural **environment**, many plants and animals have actually…"},
+  {"word": "research", "forms": ["research"], "sublist": 1, "vi": "nghiên cứu", "context": "…laboratory of choice for a number of ecologists, and their **research** is timely."},
+  {"word": "affect", "forms": ["affected"], "sublist": 2, "vi": "ảnh hưởng đến", "context": "Although the colonisation of Australia profoundly **affected** the continent’s natural environment, many plants…"},
+  {"word": "complex", "forms": ["complex"], "sublist": 2, "vi": "phức tạp", "context": "…have turned their attention to the **complex** interactions of the wildlife that inhabits…"},
+  {"word": "resident", "forms": ["resides", "resident", "residential"], "sublist": 2, "vi": "cư trú, nằm ở; cư dân; thuộc khu dân cư", "context": "More than half the world’s human population **resides** in cities, and urban development continues…"},
+  {"word": "sought", "forms": ["sought"], "sublist": 2, "vi": "tìm kiếm, cố gắng", "context": "It’s not just native wildlife that has **sought** comfort in city living."},
+  {"word": "strategies", "forms": ["strategies"], "sublist": 2, "vi": "chiến lược", "context": "Non-native species such as black rodents, cockroaches and foxes have developed survival **strategies** too."},
+  {"word": "interaction", "forms": ["interactions"], "sublist": 3, "vi": "sự tương tác", "context": "…turned their attention to the complex **interactions** of the wildlife that inhabits concrete jungles."},
+  {"word": "location", "forms": ["locations"], "sublist": 3, "vi": "vị trí, địa điểm", "context": "…study plants and animals in exotic **locations**, but a growing number have turned…"},
+  {"word": "overall", "forms": ["overall"], "sublist": 4, "vi": "tổng thể, nhìn chung", "context": "…Australian Museum show that the city’s **overall** bird life has changed dramatically over…"},
+  {"word": "prior", "forms": ["prior"], "sublist": 4, "vi": "trước đó", "context": "**Prior** to urban development, Sydney’s native bushland was populated by large numbers of…"},
+  {"word": "project", "forms": ["projects"], "sublist": 4, "vi": "dự báo", "context": "By 2030, the United Nations **projects** five billion people will live in cities."},
+  {"word": "decline", "forms": ["decline"], "sublist": 5, "vi": "sự suy giảm", "context": "‘The predominant driver in the **decline** of small birds is that we’ve made…"},
+  {"word": "adaptation", "forms": ["adapting"], "sublist": 7, "vi": "thích nghi, điều chỉnh", "context": "…they are built on, and how plants and animals are **adapting** to them’."},
+  {"word": "chemical", "forms": ["chemicals"], "sublist": 7, "vi": "hóa chất", "context": "…over backyards and roadways, it collects **chemicals** which enter the stormwater system, where…"},
+  {"word": "survive", "forms": ["survive", "survival"], "sublist": 7, "vi": "sống sót, tồn tại; sự sống còn", "context": "While some species can **survive** in relatively small areas, mammals have been confined…"},
+  {"word": "dramatic", "forms": ["dramatically"], "sublist": 8, "vi": "một cách mạnh mẽ, đáng kể", "context": "…city’s overall bird life has changed **dramatically** over the two centuries since colonisation."},
+  {"word": "predominantly", "forms": ["predominant"], "sublist": 8, "vi": "chiếm ưu thế", "context": "‘The **predominant** driver in the decline of small birds is that we’ve made…"},
+  {"word": "confined", "forms": ["confined"], "sublist": 9, "vi": "bị giới hạn", "context": "…relatively small areas, mammals have been **confined** to patches of bushland scattered around…"},
+  {"word": "team", "forms": ["team"], "sublist": 9, "vi": "đội, nhóm", "context": "…found elsewhere and Professor Hochuli and his **team** are trying to understand why."},
+  {"word": "colleagues", "forms": ["colleagues"], "sublist": 10, "vi": "đồng nghiệp", "context": "Over 20 years, Leishman and her **colleagues** have shown how Sydney’s huge stretches…"},
+  {"word": "persistent", "forms": ["persist"], "sublist": 10, "vi": "kéo dài, tiếp tục", "context": "‘It’s remarkable how many things **persist** in city environments,’ he says."}
+ ],
+ "collocations": [
+  {"collocation": "change dramatically", "forms": ["changed dramatically"], "vi": "thay đổi mạnh"},
+  {"collocation": "complex interaction", "forms": ["complex interactions"], "vi": "sự tương tác phức tạp"},
+  {"collocation": "develop (a) strategy", "forms": ["developed survival strategies"], "vi": "xây dựng chiến lược, cách làm"},
+  {"collocation": "natural environment", "forms": ["natural environment"], "vi": "môi trường tự nhiên"},
+  {"collocation": "urban development", "forms": ["urban development"], "vi": "phát triển đô thị"},
+  {"collocation": "urban environment", "forms": ["urban environment", "urban environments"], "vi": "môi trường đô thị"}
+ ]
+}
